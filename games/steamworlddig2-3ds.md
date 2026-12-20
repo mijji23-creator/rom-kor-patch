@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-2-steamworld-dig-2-3ds.html) |
 | 실제 파일명 | `SteamWorldDig2_3DS_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `SteamWorldDig2_3DS_한글패치_v1.1.zip` |
-| 파일 크기 | 6.19 MiB (6,491,489 bytes) |
+| 파일 크기 | 6.19 MiB (6,491,463 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`a19040904692ea4d08daf5f0424b74a843d119844c69ed14d71369cc9eab4e89`
+`0e41bd162aa2eb882299ad3c6ba8c6988bbf2990ac382ea96f9e07f6b518470a`
 
 </details>
 

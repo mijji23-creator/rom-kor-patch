@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
 | 실제 파일명 | `AmazingSpiderMan2_3DS_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `AmazingSpiderMan2_3DS_한글패치_v1.2.zip` |
-| 파일 크기 | 16.54 MiB (17,341,339 bytes) |
+| 파일 크기 | 16.61 MiB (17,416,154 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`ef530b07276fb7ce143baebb2a7d3255c0cdd9837521c6e69ef228b6827b6eba`
+`116d85a582bb024acd9d2482d02fdc1ad768f118f4ee68bd696ecd2e02ace5d3`
 
 </details>
 

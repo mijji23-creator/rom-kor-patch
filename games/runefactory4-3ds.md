@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-4-rune-factory-4-3ds.html) |
 | 실제 파일명 | `RuneFactory4_3DS_KoreanPatch_Final.zip` |
 | 표시 이름 | `RuneFactory4_3DS_한글패치_Final.zip` |
-| 파일 크기 | 76.66 MiB (80,385,657 bytes) |
+| 파일 크기 | 76.73 MiB (80,455,673 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`b4fd06182cee99f135ee5ea1fe2f50a30cf1cbefed4bc8b077c3e4714a299455`
+`e389cfeb58516b3e57ec223664d3b28dc9803fdb11cf3fcdc1532e79c561a68b`
 
 </details>
 

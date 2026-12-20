@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-2-mighty-switch-force-2-3ds.html) |
 | 실제 파일명 | `MightySwitchForce2_3DS_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `MightySwitchForce2_3DS_한글패치_v1.1.zip` |
-| 파일 크기 | 2.17 MiB (2,278,777 bytes) |
+| 파일 크기 | 2.17 MiB (2,278,780 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`a24935304942d293c47eb0a94afe5d8647a83d54685b4b1eab1b97273c366050`
+`f82fd0ead9fc526178f71cc03646ea261031c0819c02b328b78e46489e9a224a`
 
 </details>
 
