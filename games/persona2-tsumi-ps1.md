@@ -1,25 +1,25 @@
-# PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치
+# PS1 페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi) 한글패치
 
 <!-- krpatch-release-info:start -->
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/persona2-tsumi-ps1-v1.1/Persona2_Tsumi_PS1_KoreanPatch_v1.1.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/persona2-tsumi-ps1-v1.2/Persona2_Tsumi_PS1_KoreanPatch_v1.2.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치 |
-| 버전 | v1.1 |
+| 게임 | PS1 페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi) 한글패치 |
+| 버전 | v1.2 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-2-innocent-sin-persona-2-tsumi.html) |
-| 실제 파일명 | `Persona2_Tsumi_PS1_KoreanPatch_v1.1.zip` |
-| 표시 이름 | `Persona2_Tsumi_PS1_한글패치_v1.1.zip` |
-| 파일 크기 | 24.56 MiB (25,748,476 bytes) |
+| 실제 파일명 | `Persona2_Tsumi_PS1_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `Persona2_Tsumi_PS1_한글패치_v1.2.zip` |
+| 파일 크기 | 24.55 MiB (25,747,405 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`fa40d1f093eb7f6b1c5ec575f9140a1048c8f281ccfa70625607235ffe1297b7`
+`98e4f859dcb44b6631a904c67186e94fa33ceaee2a1c43b94759facc68f194f8`
 
 </details>
 
@@ -78,3 +78,14 @@
 ## 추가 적용 안내
 
 이 글의 PS1 페르소나 2 죄 한글패치는 이벤트와 교섭 대사, 메뉴와 전투, 타이틀 로고와 영상 자막, 전투 음성 자막까지 한국어로 바꾼 것이고 일본판(Rev 1) BIN에 적용합니다.
+
+## 수정 내역
+
+2026-12-20 · v1.2 · 도시 지도에서 혼마루 공원·사카가미 빌딩 등 일부 장소 이름이 보이지 않던 문제와 AREA 지역 이름이 칸에 붙던 문제를 고쳤습니다.
+2026-12-20 · v1.2 · 마야를 비롯한 동료들의 전투 시작 대사가 얼굴 그림이 있는 대사 창으로 나오도록 고치고, 빠져 있던 승리 대사 자막을 넣었습니다.
+2026-12-20 · v1.2 · 벨벳 룸 페르소나 귀환 화면의 일본어 메뉴와 이고르 대사를 번역했습니다.
+2026-12-20 · v1.2 · 빠진 아이템 이름을 채우고 일부 아이템·인물 표기를 통일했으며, 문장 중간에서 넘어가던 대사의 쪽 나눔을 정리했습니다.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
