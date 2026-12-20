@@ -42,3 +42,12 @@ ZIP 파일은 약 63MB입니다.
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+- 원본 식별자 | T-27904G v1.00
+
+적용 완료 후에는 트랙 정보를 읽을 수 있도록 CUE로 실행합니다.
+
+RetroArch의 Beetle Saturn 코어는 원본 디스크에서도 영상이 끝난 뒤 화면이 멈춰 게임이 진행되지 않습니다. 그래서 이 문제를 고친 코어를 ZIP의 emulator_core 폴더에 함께 넣었습니다. Windows는 windows 폴더의 mednafen_saturn_libretro.dll을 RetroArch의 cores 폴더에 덮어쓰면 됩니다. RetroArch에서 코어 업데이트를 하면 원래 코어로 돌아가므로 다시 덮어써 주십시오. 자세한 폴더 위치는 ZIP의 읽어주세요.txt에 있습니다.
