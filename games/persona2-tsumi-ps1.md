@@ -1,4 +1,4 @@
-# PS1 페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi) 한글패치
+# PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치
 
 <!-- krpatch-release-info:start -->
 
@@ -8,7 +8,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | PS1 페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi) 한글패치 |
+| 게임 | PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-2-innocent-sin-persona-2-tsumi.html) |
