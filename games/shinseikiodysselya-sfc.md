@@ -1,4 +1,4 @@
-# SFC 신성기 오딧세리아 (Shinseiki (Odysselya) 한글패치
+# SFC 신성기 오딧세리아 (Shinseiki Odysselya) 한글패치
 
 <!-- krpatch-release-info:start -->
 
@@ -8,7 +8,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | SFC 신성기 오딧세리아 (Shinseiki (Odysselya) 한글패치 |
+| 게임 | SFC 신성기 오딧세리아 (Shinseiki Odysselya) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-shinseiki-odysselya.html) |
