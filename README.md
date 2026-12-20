@@ -14,12 +14,12 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [룬 팩토리 4 (Rune Factory 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/runefactory4-3ds-final) | Final | 76.66 MiB |
+| [룬 팩토리 4 (Rune Factory 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/runefactory4-3ds-final) | Final | 76.73 MiB |
 | [마이티 스위치 포스 2 (Mighty Switch Force! 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce2-3ds-v1.1) | v1.1 | 2.17 MiB |
-| [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 638.97 KiB |
-| [스팀월드 디그 (SteamWorld Dig)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig-3ds-v1.1) | v1.1 | 29.64 MiB |
+| [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 640.72 KiB |
+| [스팀월드 디그 (SteamWorld Dig)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig-3ds-v1.1) | v1.1 | 2.70 MiB |
 | [스팀월드 디그 2 (SteamWorld Dig 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig2-3ds-v1.1) | v1.1 | 6.19 MiB |
-| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 16.54 MiB |
+| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 16.61 MiB |
 
 ## DC
 
@@ -161,7 +161,7 @@
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.4) | v1.4 | 275.99 KiB |
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
-| [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 644.93 KiB |
+| [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 645.97 KiB |
 | [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.0) | v1.0 | 342.08 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
 | [사이버 나이트 (Cyber Knight)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknight-sfc-v1.0) | v1.0 | 178.45 KiB |
