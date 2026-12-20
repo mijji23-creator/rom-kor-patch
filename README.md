@@ -195,7 +195,7 @@
 | [파랜드 스토리 2 (Farland Story 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/farlandstory2-sfc-v1.0) | v1.0 | 222.96 KiB |
 | [파이널 판타지 USA 미스틱 퀘스트 (Final Fantasy USA: Mystic Quest)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/finalfantasymysticquest-sfc-v1.0) | v1.0 | 203.09 KiB |
 | [패왕대계 류나이트 로드 오브 팔라딘 (Haou Taikei Ryuu Knight Lord of Paladin)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ryuuknight-sfc-v1.0) | v1.0 | 436.79 KiB |
-| [페다 엠블렘 오브 저스티스 (Feda The Emblem of Justice)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/feda-sfc-v1.6) | v1.6 | 588.90 KiB |
+| [페다 엠블렘 오브 저스티스 (Feda The Emblem of Justice)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/feda-sfc-v1.7) | v1.7 | 589.32 KiB |
 | [프론트 미션 (Front Mission)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission-sfc-final) | Final | 445.41 KiB |
 | [피노키오 (Pinocchio)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/pinocchio-sfc-v1.0) | v1.0 | 203.03 KiB |
 | [헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hercules3-sfc-final) | Final | 478.46 KiB |
