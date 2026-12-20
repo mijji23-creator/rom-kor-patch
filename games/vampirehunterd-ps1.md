@@ -41,3 +41,10 @@ SHA-256: `5541566bae55a797507624ad6e86f370c77aa5fbc3faa923da0aa3c1efeb5aae`
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+일본판 Rev 1 원본 BIN에 적용합니다.
+
+SwanStation과 PCSX ReARMed에서 실행을 확인했습니다. 이 글의 사진은 SwanStation의 내부 해상도를 높여 찍은 화면입니다.
