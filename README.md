@@ -26,7 +26,7 @@
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
 | [가이아 마스터 결전! 세기왕 전설 (Gaia Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/gaiamaster-dc-v1.0) | v1.0 | 4.91 MiB |
-| [그란디아 2 (Grandia II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaii-dc-v1.3) | v1.3 | 60.17 MiB |
+| [그란디아 2 (Grandia II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaii-dc-v1.3) | v1.3 | 5.73 MiB |
 
 ## DSI
 

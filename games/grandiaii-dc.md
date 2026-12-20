@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/dc-22-grandia-ii.html) |
 | 실제 파일명 | `GrandiaII_DC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `GrandiaII_DC_한글패치_v1.3.zip` |
-| 파일 크기 | 60.17 MiB (63,094,563 bytes) |
+| 파일 크기 | 5.73 MiB (6,008,393 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`c6abd7ace36f1efabeb4b0c140a78495b6568e0aeb21fa41ee95ac6502ba8d00`
+`88126d0d2aa1ce81aa7e360b1dc2cd9e8d43b3272c3f276e89dda17a297531fa`
 
 </details>
 
@@ -51,20 +51,24 @@
 3. 일본판 트랙 3 BIN을 선택한 뒤 적용을 누릅니다.
 4. 저장한 BIN을 복사한 GDI의 트랙 3과 같은 이름으로 교체한 뒤 GDI를 실행합니다.
 
+적용기 크기는 약 2.9MB이며, 원본 확인과 적용에 Chrome 기준 1분 안팎이 걸립니다.
+
 ### CHD (Windows)
 
 1. ZIP을 풀고 `Grandia II (Japan).chd`를 압축을 푼 폴더에 넣습니다. CHD 또는 GDI를 `한글패치_적용.bat`에 끌어다 놓아도 됩니다.
-2. `한글패치_적용.bat`를 실행합니다. 동봉된 chdman 및 xdelta3가 사용됩니다.
-3. `Grandia II (Korean - 미지23).chd`가 생성될 때까지 기다립니다. Linux/macOS에서는 chdman과 xdelta3 설치 후 `apply.sh`를 이용할 수 있습니다.
+2. `한글패치_적용.bat`를 실행합니다. 동봉된 chdman, xdelta3, g2fix가 사용됩니다.
+3. `Grandia II (Korean - 미지23).chd`가 생성될 때까지 기다립니다. Linux/macOS에서는 chdman, xdelta3, C 컴파일러(cc) 설치 후 `apply.sh`를 이용할 수 있습니다.
 
 작업 공간은 약 2.4GB 이상 필요합니다. 북미판·유럽판·PS2판 및 PC판은 지원 대상이 아닙니다. 일본판 정상 덤프를 확인하십시오. 결과 트랙 3 SHA-256은 `cdd85955c8964c8e5535216858dcdaffb4cd9af1ec4008ed432acb7a3025e771`입니다.
+
+패치에는 원본 게임과 BIOS가 들어 있지 않으며 원본 대비 바뀐 부분만 담았습니다. 대사 데이터는 적용할 때 원본에서 풀어 한글 차분을 더한 뒤 다시 압축합니다.
 
 ## 이전 수정 내역
 
 - 2026-12-10 · v1.2 · 말풍선 및 선택 창 폭 자동 조정, 대사·아이템 번역 재검수
 - 2026-12-08 · v1.1 · 시레네 대사 줄바꿈 표시 오류, 류드 악몽 등 어색한 대사 및 누락 글리프 수정, GDI용 HTML 적용기 추가
 
-번역·한글패치 제작은 미지23입니다. 원작의 권리는 GAME ARTS에 있습니다. 동봉 도구는 chdman(MAME, GPL-2.0), xdelta3(Apache-2.0/GPL)이며 한글 글꼴은 나눔바른고딕·나눔고딕(SIL OFL)을 사용했습니다.
+번역·한글패치 제작은 미지23입니다. 원작의 권리는 GAME ARTS에 있습니다. 동봉 도구는 chdman(MAME, GPL-2.0), xdelta3(Apache-2.0/GPL), g2fix(대사 재압축 도구, 소스 동봉)이며 한글 글꼴은 나눔바른고딕·나눔고딕(SIL OFL)을 사용했습니다.
 
 ## 수정 내역
 
