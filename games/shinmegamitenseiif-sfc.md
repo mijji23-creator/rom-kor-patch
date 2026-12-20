@@ -1,4 +1,4 @@
-# SFC 진 여신전생 (if... Shin Megami Tensei if...) 한글패치
+# SFC 진 여신전생 if... (Shin Megami Tensei if...) 한글패치
 
 제작·번역: 미지23
 
