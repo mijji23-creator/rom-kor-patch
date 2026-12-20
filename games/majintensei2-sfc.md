@@ -1,0 +1,46 @@
+# SFC 마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis) 한글패치
+
+제작·번역: 미지23
+
+블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-2-ii-majin-tensei-ii-spiral-nemesis.html
+
+배포 버전: v1.2
+
+SHA-256: `409cdd5a8a3fef0675c48a5d3ead74e28ba2b04e1c5db68aad0ae75d4b77e3f9`
+
+- 패치 대상 | 일본판 Majin Tensei II - Spiral Nemesis (Japan), 3MB 롬 (헤더 있는 롬용 패치도 들어 있음)
+
+갖고 계신 원본 롬에 BPS·IPS 패치를 덮어 쓰시면 됩니다.
+
+## 준비물
+
+- 일본판 마신전생2 스파이럴 네메시스 롬 파일 (헤더 없는 3MB, CRC32 E0976A14 또는 31B2B1B4 )
+- 아래에서 받는 한글패치 압축 파일
+- 패치 프로그램: Floating IPS(Flips) 또는 웹에서 쓰는 Rom Patcher JS
+
+패치 파일에는 게임 데이터가 들어 있지 않습니다. 롬은 직접 가지고 계신 것을 쓰셔야 하고, 여기서는 롬을 올리거나 받는 곳을 안내하지 않습니다.
+
+## SFC 마신전생2 한글패치 적용 방법
+
+1. 아래 버튼으로 압축 파일을 받아서 풉니다.
+2. 롬 크기를 먼저 봅니다. 3,145,728바이트면 헤더 없는 롬이고, 3,146,240바이트(.smc 파일에 많음)면 앞에 512바이트 헤더가 붙은 롬입니다.
+3. 헤더 없는 롬은 MajinTensei2_한글.bps (CRC32 31B2B1B4 롬은 MajinTensei2_한글_31B2B1B4롬용.bps ), 헤더 있는 롬은 MajinTensei2_한글_헤더있는롬용.ips 를 Flips나 Rom Patcher JS로 적용합니다. BPS는 원본 롬이 맞는지 먼저 검사해 줍니다.
+4. 한글 글꼴과 문장을 넣느라 롬이 4MB로 늘어납니다. 다 된 롬(헤더 없는 쪽)의 CRC32는 B74B0CB0 입니다.
+
+롬을 직접 고치기 싫으면 RetroArch처럼 자동 패치를 지원하는 에뮬레이터를 쓰셔도 됩니다. 롬과 같은 폴더에 롬과 같은 이름으로 패치 파일을 두면 됩니다. 예를 들어 MajinTensei2.sfc 옆에 MajinTensei2.bps 를 두는 식입니다.
+
+MajinTensei2_한글.bps, MajinTensei2_한글_31B2B1B4롬용.bps, MajinTensei2_한글.ips, MajinTensei2_한글_헤더있는롬용.ips, 읽어주세요.txt, 글꼴 라이선스
+
+일본판 세이브를 그대로 쓰면 이름이 깨져 보이니 새로 시작하시는 것을 권합니다.
+
+## 패치가 안 될 때
+
+원본이 다르다고 나올 때 BPS 파일은 헤더 없는 롬에만 맞습니다. 롬 크기가 3,146,240바이트라면 헤더 있는 롬용 IPS를 쓰시거나, 헤더를 떼고 3,145,728바이트로 만든 다음 BPS를 적용해 주십시오.
+
+화면이 하얗거나 멈출 때 롬이 4MB로 늘어나므로 4MB 롬을 읽을 수 있는 에뮬레이터를 쓰셔야 합니다.
+
+배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
