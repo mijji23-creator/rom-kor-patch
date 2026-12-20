@@ -1,12 +1,31 @@
 # FC 비룡의 권 (Hiryuu no Ken) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/fc-hiryuu-no-ken.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/hiryuunoken-fc-v1.2/HiryuuNoKen_FC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `dbea8818163c9240874a7022d5fe18a5b0548aaac0f5ca1efc9d2874f68531fa`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 비룡의 권 (Hiryuu no Ken) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-hiryuu-no-ken.html) |
+| 실제 파일명 | `HiryuuNoKen_FC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `HiryuuNoKen_FC_한글패치_v1.2.zip` |
+| 파일 크기 | 27.93 KiB (28,596 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`dbea8818163c9240874a7022d5fe18a5b0548aaac0f5ca1efc9d2874f68531fa`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Hiryuu no Ken - Ougi no Sho (J), iNES 헤더 포함 131,088바이트
 

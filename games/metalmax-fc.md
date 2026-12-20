@@ -1,12 +1,31 @@
 # FC 메탈맥스 (Metal Max) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/fc-v10-metal-max.html
+## 배포 자료
 
-배포 버전: v1.3
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/metalmax-fc-v1.3/MetalMax_FC_KoreanPatch_v1.3.zip)**
 
-SHA-256: `24a0d47300db06ce84243589cb19b79a29c2c4e2749ab1430d534c3fdb411ea3`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 메탈맥스 (Metal Max) 한글패치 |
+| 버전 | v1.3 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/fc-v10-metal-max.html) |
+| 실제 파일명 | `MetalMax_FC_KoreanPatch_v1.3.zip` |
+| 표시 이름 | `MetalMax_FC_한글패치_v1.3.zip` |
+| 파일 크기 | 891.35 KiB (912,746 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`24a0d47300db06ce84243589cb19b79a29c2c4e2749ab1430d534c3fdb411ea3`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 롬 (iNES 헤더 포함 524,304바이트)
 

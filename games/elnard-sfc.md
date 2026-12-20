@@ -1,12 +1,31 @@
 # SFC 엘나드 (Elnard The 7th Saga) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-elnard-7th-saga.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/elnard-sfc-final/Elnard_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `bd9bb287603b808d994559acc9c6141c7fc2ff3229edb28f0c8908896c9342b9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 엘나드 (Elnard The 7th Saga) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-elnard-7th-saga.html) |
+| 실제 파일명 | `Elnard_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `Elnard_SFC_한글패치_Final.zip` |
+| 파일 크기 | 204.97 KiB (209,889 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`bd9bb287603b808d994559acc9c6141c7fc2ff3229edb28f0c8908896c9342b9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Elnard (Japan), 1.5MB 롬 (헤더 없는 롬·헤더 있는 롬용 패치가 모두 들어 있음)
 

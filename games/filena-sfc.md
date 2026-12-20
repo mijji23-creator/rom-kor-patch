@@ -1,12 +1,31 @@
 # SFC 영원의 피레나 (Eien no Filena) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-eien-no-filena.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/filena-sfc-v1.1/Filena_SFC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `b76f02e24429492f1d582872b5949d6caf4055c98edb52339466651d414acdaa`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 영원의 피레나 (Eien no Filena) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-eien-no-filena.html) |
+| 실제 파일명 | `Filena_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Filena_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 773.51 KiB (792,077 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`b76f02e24429492f1d582872b5949d6caf4055c98edb52339466651d414acdaa`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본어판 원본 롬(헤더 없는 1.5MB 파일)
 

@@ -1,12 +1,31 @@
 # SFC 사이버 나이트 (Cyber Knight) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-cyber-knight-korean-patch.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/cyberknight-sfc-v1.0/CyberKnight_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `714f14f661230b10b989576aff5edc2449e22da25cc7ed97435e6e7729e283a1`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 사이버 나이트 (Cyber Knight) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-cyber-knight-korean-patch.html) |
+| 실제 파일명 | `CyberKnight_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `CyberKnight_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 178.45 KiB (182,731 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`714f14f661230b10b989576aff5edc2449e22da25cc7ed97435e6e7729e283a1`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Cyber Knight 롬 (헤더 없는 롬·헤더 있는 롬용 패치가 모두 들어 있음)
 

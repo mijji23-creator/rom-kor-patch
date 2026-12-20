@@ -1,12 +1,29 @@
 # SFC 게임의 달인 (Game no Tatsujin) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-game-no-tatsujin.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/gamenotatsujin-sfc-v1.0/GameNoTatsujin_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `9e4f77f20f8c235815e678999c45481a19f27293455bcbe226098e3d2a1e6f5f`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 게임의 달인 (Game no Tatsujin) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-game-no-tatsujin.html) |
+| 실제 파일명 | `GameNoTatsujin_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `GameNoTatsujin_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 167.74 KiB (171,761 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`9e4f77f20f8c235815e678999c45481a19f27293455bcbe226098e3d2a1e6f5f`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 준비물과 적용 방법
 

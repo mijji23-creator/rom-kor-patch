@@ -1,12 +1,31 @@
 # GBA 마리오 테니스 어드밴스 (Mario Tennis Advance) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/gba-mario-tennis-advance.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/mariotennisadvance-gba-final/MarioTennisAdvance_GBA_KoreanPatch_Final.zip)**
 
-SHA-256: `65375e51d0b2d1bab390e2c16ab207cdb5be38d49930e3d1f1ae84de8319a87a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 마리오 테니스 어드밴스 (Mario Tennis Advance) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gba-mario-tennis-advance.html) |
+| 실제 파일명 | `MarioTennisAdvance_GBA_KoreanPatch_Final.zip` |
+| 표시 이름 | `MarioTennisAdvance_GBA_한글패치_Final.zip` |
+| 파일 크기 | 1.16 MiB (1,216,552 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`65375e51d0b2d1bab390e2c16ab207cdb5be38d49930e3d1f1ae84de8319a87a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 대상 | 일본판 Rev 0 · AGB-BTMJ
 

@@ -1,12 +1,31 @@
 # PS1 아콩카과 (Aconcagua) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/ps1-aconcagua.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/aconcagua-ps1-final/Aconcagua_PS1_KoreanPatch_Final.zip)**
 
-SHA-256: `bb3c51345481e218e50b0be44d4892805a41a33e7cb6991bf734d478397c1e87`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 아콩카과 (Aconcagua) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps1-aconcagua.html) |
+| 실제 파일명 | `Aconcagua_PS1_KoreanPatch_Final.zip` |
+| 표시 이름 | `Aconcagua_PS1_한글패치_Final.zip` |
+| 파일 크기 | 64.20 MiB (67,323,336 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`bb3c51345481e218e50b0be44d4892805a41a33e7cb6991bf734d478397c1e87`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 SCPS-10131 / SCPS-10132, Disc 1·2
 

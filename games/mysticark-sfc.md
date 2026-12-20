@@ -1,12 +1,31 @@
 # SFC 미스틱 아크 (Mystic Ark) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-mystic-ark.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/mysticark-sfc-final/MysticArk_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `474e63b1126d8ae04854badfe3b61819783bc47d8cb278a5bae6487be8755503`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 미스틱 아크 (Mystic Ark) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-mystic-ark.html) |
+| 실제 파일명 | `MysticArk_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `MysticArk_SFC_한글패치_Final.zip` |
+| 파일 크기 | 644.28 KiB (659,738 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`474e63b1126d8ae04854badfe3b61819783bc47d8cb278a5bae6487be8755503`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본어 원본 4MiB 파일
 

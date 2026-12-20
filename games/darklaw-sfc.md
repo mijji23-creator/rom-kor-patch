@@ -1,12 +1,31 @@
 # SFC 다크 로우 ~Meaning of Death~ (Dark Law) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-meaning-of-death-dark-law.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/darklaw-sfc-v1.0/DarkLaw_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `9e03ece218299a33f52d27edb62f98c3770d2e686fc65f292b3ac9024e112b3f`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 다크 로우 ~Meaning of Death~ (Dark Law) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-meaning-of-death-dark-law.html) |
+| 실제 파일명 | `DarkLaw_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `DarkLaw_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 540.97 KiB (553,956 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`9e03ece218299a33f52d27edb62f98c3770d2e686fc65f292b3ac9024e112b3f`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Dark Law - Meaning of Death (Japan), 4,194,304바이트, CRC32 125A0C22
 

@@ -1,12 +1,31 @@
 # WiiU 좀비U (ZombiU) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/wii-u-u-zombiu.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/zombiu-wiiu-v1.0/ZombiU_WiiU_KoreanPatch_v1.0.zip)**
 
-SHA-256: `0bf6f2b7141e4f42f21047bb1bef69d6adec3e409643b5705cd83534d865e08a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | WiiU 좀비U (ZombiU) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/wii-u-u-zombiu.html) |
+| 실제 파일명 | `ZombiU_WiiU_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `ZombiU_WiiU_한글패치_v1.0.zip` |
+| 파일 크기 | 233.13 MiB (244,451,650 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`0bf6f2b7141e4f42f21047bb1bef69d6adec3e409643b5705cd83534d865e08a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | ZombiU 북미판 v0 (타이틀 ID 00050000-1010DD00)
 
@@ -24,8 +43,6 @@ Wii U 에뮬레이터 Cemu 2.x와 북미판 ZombiU가 필요합니다. 디스크
 그래픽팩은 원본 게임 파일을 고치지 않고 실행할 때만 바꿔 읽게 하는 방식입니다. 체크를 끄면 바로 영어판으로 돌아갑니다.
 
 ## 적용이 안 될 때
-
-패치 파일이 커서 내려받을 때 구글 드라이브가 바이러스 검사를 할 수 없다는 안내를 띄웁니다. 이때는 무시하고 다운로드 를 누르면 받아집니다.
 
 그래픽팩 창에 Korean Translation이 보이지 않으면 ZombiU_KR 폴더가 graphicPacks 바로 아래에 있는지, 안에 rules.txt가 있는지 확인합니다. 폴더를 한 번 더 감싼 채로 복사하면 Cemu가 찾지 못합니다. 유럽판과 일본판은 타이틀 ID가 달라서 목록에 나오지 않습니다.
 

@@ -1,12 +1,29 @@
 # SFC 슈퍼 차이니즈 월드 3 ~초차원 대작전~ (Super Chinese World 3) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-3-super-chinese-world-3.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/superchineseworld3-sfc-v1.0/SuperChineseWorld3_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `92576ea8c60b1f4d0500cd040c2f100a75fc7986118b02769ec95aa1d7c5417a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 슈퍼 차이니즈 월드 3 ~초차원 대작전~ (Super Chinese World 3) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-3-super-chinese-world-3.html) |
+| 실제 파일명 | `SuperChineseWorld3_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SuperChineseWorld3_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 536.84 KiB (549,721 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`92576ea8c60b1f4d0500cd040c2f100a75fc7986118b02769ec95aa1d7c5417a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 준비물과 적용 방법
 

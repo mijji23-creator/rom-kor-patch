@@ -1,12 +1,31 @@
 # SS 솔로 크라이시스 (Solo Crisis) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ss-solo-crisis.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/solo-crisis-ss-v1.0/Solo_Crisis_SS_KoreanPatch_v1.0.zip)**
 
-SHA-256: `0d47c5145ff847c3af39997f102165d090b5c4e3a9f6eb4dfedcc9bdad2a5479`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SS 솔로 크라이시스 (Solo Crisis) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ss-solo-crisis.html) |
+| 실제 파일명 | `Solo_Crisis_SS_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `Solo_Crisis_SS_한글패치_v1.0.zip` |
+| 파일 크기 | 12.33 MiB (12,923,902 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`0d47c5145ff847c3af39997f102165d090b5c4e3a9f6eb4dfedcc9bdad2a5479`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 T-23501G V1.000 (BIN/CUE)
 

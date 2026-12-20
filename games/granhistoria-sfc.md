@@ -1,12 +1,29 @@
 # SFC 그란히스토리아 환사세계기 (Granhistoria) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-granhistoria.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/granhistoria-sfc-v1.1/Granhistoria_SFC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `baf4610a9abcca511056189ee79596996b9c77d12b08d169c3662b213faffbc9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 그란히스토리아 환사세계기 (Granhistoria) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-granhistoria.html) |
+| 실제 파일명 | `Granhistoria_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Granhistoria_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 504.95 KiB (517,069 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`baf4610a9abcca511056189ee79596996b9c77d12b08d169c3662b213faffbc9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## v1.1 업데이트 · 2026년 11월 8일
 

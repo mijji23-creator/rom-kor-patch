@@ -1,12 +1,29 @@
 # SFC 헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-heracles-3-korean-patch-v1-silence.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/hercules3-sfc-final/Hercules3_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `66dd9f4f45ac1d5b6b1c52cff006e6077e8ff8feea359a2c84addd1a1bc98145`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-heracles-3-korean-patch-v1-silence.html) |
+| 실제 파일명 | `Hercules3_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `Hercules3_SFC_한글패치_Final.zip` |
+| 파일 크기 | 478.46 KiB (489,939 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`66dd9f4f45ac1d5b6b1c52cff006e6077e8ff8feea359a2c84addd1a1bc98145`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 고친 점
 

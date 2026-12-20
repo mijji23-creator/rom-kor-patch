@@ -1,12 +1,31 @@
 # PS1 프론트 미션 2 (Front Mission 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html
+## 배포 자료
 
-배포 버전: v2.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.0/FrontMission2_PS1_KoreanPatch_v2.0.zip)**
 
-SHA-256: `a23ef1f1e283169aa85a4e3b00a2976a2bf9f4e9c8893963e5f84219b53f28e3`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
+| 버전 | v2.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html) |
+| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.0.zip` |
+| 표시 이름 | `FrontMission2_PS1_한글패치_v2.0.zip` |
+| 파일 크기 | 23.77 MiB (24,925,022 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`a23ef1f1e283169aa85a4e3b00a2976a2bf9f4e9c8893963e5f84219b53f28e3`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본·아시아 초판 SLPS-01000 / SCPS-45116
 

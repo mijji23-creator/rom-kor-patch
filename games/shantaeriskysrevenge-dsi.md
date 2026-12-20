@@ -1,12 +1,29 @@
 # DSi 샨테 리스키의 복수 (Shantae: Risky's Revenge) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/dsi-shantae-riskys-revenge-dsi.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/shantaeriskysrevenge-dsi-v1.2/ShantaeRiskysRevenge_DSI_KoreanPatch_v1.2.zip)**
 
-SHA-256: `32bf7535bd5e2c344df739588816460c42873df1fc401de212a8f6d8a17d0ad3`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | DSi 샨테 리스키의 복수 (Shantae: Risky's Revenge) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/dsi-shantae-riskys-revenge-dsi.html) |
+| 실제 파일명 | `ShantaeRiskysRevenge_DSI_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `ShantaeRiskysRevenge_DSI_한글패치_v1.2.zip` |
+| 파일 크기 | 3.17 MiB (3,323,916 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`32bf7535bd5e2c344df739588816460c42873df1fc401de212a8f6d8a17d0ad3`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

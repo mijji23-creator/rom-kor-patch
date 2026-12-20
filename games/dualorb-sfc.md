@@ -1,12 +1,29 @@
 # SFC 듀얼 오브 성령주 전설 (Dual Orb) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-dual-orb.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/dualorb-sfc-final/DualOrb_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `18c5572f20b739b252ed76ac079a3d630a1332a0f7fbd5c6653ea486ffc7d8a3`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 듀얼 오브 성령주 전설 (Dual Orb) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-dual-orb.html) |
+| 실제 파일명 | `DualOrb_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `DualOrb_SFC_한글패치_Final.zip` |
+| 파일 크기 | 345.47 KiB (353,762 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`18c5572f20b739b252ed76ac079a3d630a1332a0f7fbd5c6653ea486ffc7d8a3`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

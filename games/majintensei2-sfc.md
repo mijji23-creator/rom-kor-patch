@@ -1,12 +1,31 @@
 # SFC 마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-2-ii-majin-tensei-ii-spiral-nemesis.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/majintensei2-sfc-v1.2/MajinTensei2_SFC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `409cdd5a8a3fef0675c48a5d3ead74e28ba2b04e1c5db68aad0ae75d4b77e3f9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-2-ii-majin-tensei-ii-spiral-nemesis.html) |
+| 실제 파일명 | `MajinTensei2_SFC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `MajinTensei2_SFC_한글패치_v1.2.zip` |
+| 파일 크기 | 646.74 KiB (662,257 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`409cdd5a8a3fef0675c48a5d3ead74e28ba2b04e1c5db68aad0ae75d4b77e3f9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Majin Tensei II - Spiral Nemesis (Japan), 3MB 롬 (헤더 있는 롬용 패치도 들어 있음)
 

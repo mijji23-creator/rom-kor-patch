@@ -1,12 +1,29 @@
 # GBC 그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/gbc-grandia-parallel-trippers.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/grandiaparalleltrippers-gbc-v1.1/GrandiaParallelTrippers_GBC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `ea9800950b1c7332fcb7026df10d2a7be494ad2e7ab677ae919506c1d8c5f19a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBC 그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gbc-grandia-parallel-trippers.html) |
+| 실제 파일명 | `GrandiaParallelTrippers_GBC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `GrandiaParallelTrippers_GBC_한글패치_v1.1.zip` |
+| 파일 크기 | 226.30 KiB (231,728 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`ea9800950b1c7332fcb7026df10d2a7be494ad2e7ab677ae919506c1d8c5f19a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

@@ -1,12 +1,31 @@
 # SFC 레너스 ~고대기계의 기억~ (Lennus) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-lennus.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lennus-sfc-v1.2/Lennus_SFC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `1c68cb1adbb06fb835d2ab542c063477c79b83aa00e830e606edcec7458639be`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 레너스 ~고대기계의 기억~ (Lennus) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-lennus.html) |
+| 실제 파일명 | `Lennus_SFC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `Lennus_SFC_한글패치_v1.2.zip` |
+| 파일 크기 | 200.24 KiB (205,048 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`1c68cb1adbb06fb835d2ab542c063477c79b83aa00e830e606edcec7458639be`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 ### 수정 사항 (v1.2)
 

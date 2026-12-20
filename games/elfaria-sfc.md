@@ -1,12 +1,31 @@
 # SFC 엘파리아 (Elfaria) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc_0420529186.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/elfaria-sfc-v1.1/Elfaria_SFC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `c9109847d5c378d3cc287b62b0d1f35712dcd491dfdb574dd6023128a2f24461`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 엘파리아 (Elfaria) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc_0420529186.html) |
+| 실제 파일명 | `Elfaria_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Elfaria_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 215.75 KiB (220,927 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`c9109847d5c378d3cc287b62b0d1f35712dcd491dfdb574dd6023128a2f24461`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판, 헤더 없는 원본 CRC32 75993355
 

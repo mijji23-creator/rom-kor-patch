@@ -1,12 +1,31 @@
 # SFC 메탈맥스2 (Metal Max 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-2-metal-max-2.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/metalmax2-sfc-v1.2/MetalMax2_SFC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `d036cd73e76022db2d3b2dc7799ad70654fe67ed1c4a1fa65f11487125ed4ed1`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 메탈맥스2 (Metal Max 2) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-2-metal-max-2.html) |
+| 실제 파일명 | `MetalMax2_SFC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `MetalMax2_SFC_한글패치_v1.2.zip` |
+| 파일 크기 | 415.49 KiB (425,457 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`d036cd73e76022db2d3b2dc7799ad70654fe67ed1c4a1fa65f11487125ed4ed1`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Metal Max 2 (Japan), 1MB 롬 (헤더 있는 롬용 패치도 들어 있음)
 

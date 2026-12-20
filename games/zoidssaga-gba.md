@@ -1,12 +1,31 @@
 # GBA 조이드 사가 (Zoids Saga) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/gba-zoids-saga.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/zoidssaga-gba-v1.0/ZoidsSaga_GBA_KoreanPatch_v1.0.zip)**
 
-SHA-256: `f446df62a94d33765051dcc9ccb98acc5be55349d2faacd2939b23ca303ac8ba`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 조이드 사가 (Zoids Saga) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/gba-zoids-saga.html) |
+| 실제 파일명 | `ZoidsSaga_GBA_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `ZoidsSaga_GBA_한글패치_v1.0.zip` |
+| 파일 크기 | 2.86 MiB (3,002,526 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f446df62a94d33765051dcc9ccb98acc5be55349d2faacd2939b23ca303ac8ba`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 초판 · 게임 코드 ATZJ · CRC32 5975DDA8
 

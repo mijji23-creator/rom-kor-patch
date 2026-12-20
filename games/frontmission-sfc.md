@@ -1,12 +1,29 @@
 # SFC 프론트 미션 (Front Mission) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-front-mission.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission-sfc-final/FrontMission_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `85a024fd519b8f9a04085cf362d2af1db5549108851845e054593923d9cf24ec`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 프론트 미션 (Front Mission) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-front-mission.html) |
+| 실제 파일명 | `FrontMission_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `FrontMission_SFC_한글패치_Final.zip` |
+| 파일 크기 | 445.41 KiB (456,098 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`85a024fd519b8f9a04085cf362d2af1db5549108851845e054593923d9cf24ec`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## final 수정 사항
 

@@ -1,12 +1,29 @@
 # FC 비룡의 권 스페셜 파이팅 워즈 (Hiryuu no Ken Special Fighting Wars) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/fc-hiryuu-no-ken-special-fighting-wars.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/hiryuunokenspecial-fc-v1.2/HiryuuNoKenSpecial_FC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `e46f71d985c58eb029d6cb534971bc136a45d49897d33998dde3d69720d2e34c`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 비룡의 권 스페셜 파이팅 워즈 (Hiryuu no Ken Special Fighting Wars) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-hiryuu-no-ken-special-fighting-wars.html) |
+| 실제 파일명 | `HiryuuNoKenSpecial_FC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `HiryuuNoKenSpecial_FC_한글패치_v1.2.zip` |
+| 파일 크기 | 141.60 KiB (145,002 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`e46f71d985c58eb029d6cb534971bc136a45d49897d33998dde3d69720d2e34c`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

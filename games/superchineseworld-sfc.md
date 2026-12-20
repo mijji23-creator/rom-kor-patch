@@ -1,12 +1,31 @@
 # SFC 슈퍼 차이니즈 월드 (Super Chinese World) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-super-chinese-world.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/superchineseworld-sfc-v1.0/SuperChineseWorld_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `c31419e1009b674089edd56ce8ded3890b21441227f4684cc5a87cf702d9d050`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 슈퍼 차이니즈 월드 (Super Chinese World) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-super-chinese-world.html) |
+| 실제 파일명 | `SuperChineseWorld_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SuperChineseWorld_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 178.22 KiB (182,498 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`c31419e1009b674089edd56ce8ded3890b21441227f4684cc5a87cf702d9d050`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | Super Chinese World 1편 일본판
 

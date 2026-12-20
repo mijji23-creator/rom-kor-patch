@@ -1,12 +1,29 @@
 # 3DS 마이티 스위치 포스 2 (Mighty Switch Force! 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/3ds-2-mighty-switch-force-2-3ds.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/mightyswitchforce2-3ds-v1.1/MightySwitchForce2_3DS_KoreanPatch_v1.1.zip)**
 
-SHA-256: `7722cb775000c87ea3f6b4361bfab1ee893f41be6cdb0f3f728ae181e070122c`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | 3DS 마이티 스위치 포스 2 (Mighty Switch Force! 2) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-2-mighty-switch-force-2-3ds.html) |
+| 실제 파일명 | `MightySwitchForce2_3DS_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `MightySwitchForce2_3DS_한글패치_v1.1.zip` |
+| 파일 크기 | 2.98 MiB (3,124,432 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`7722cb775000c87ea3f6b4361bfab1ee893f41be6cdb0f3f728ae181e070122c`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 패치 준비물과 적용 방법
 

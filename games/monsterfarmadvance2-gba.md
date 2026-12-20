@@ -1,12 +1,31 @@
 # GBA 몬스터팜 어드밴스 2 (Monster Farm Advance 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/gba-2-monster-farm-advance-2.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/monsterfarmadvance2-gba-final/MonsterFarmAdvance2_GBA_KoreanPatch_Final.zip)**
 
-SHA-256: `552d06df59507911cf03fbe7566533b0c43cb3965c1b79440bec00fc83576968`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 몬스터팜 어드밴스 2 (Monster Farm Advance 2) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/gba-2-monster-farm-advance-2.html) |
+| 실제 파일명 | `MonsterFarmAdvance2_GBA_KoreanPatch_Final.zip` |
+| 표시 이름 | `MonsterFarmAdvance2_GBA_한글패치_Final.zip` |
+| 파일 크기 | 479.65 KiB (491,162 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`552d06df59507911cf03fbe7566533b0c43cb3965c1b79440bec00fc83576968`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 AGB-A2QJ, 수정하지 않은 원본
 

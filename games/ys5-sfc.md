@@ -1,12 +1,29 @@
 # SFC 이스5 잃어버린 모래도시 케핀 (Ys V) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-ys5-korean-patch-v1.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/ys5-sfc-final/Ys5_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `a098dd333c30ffd24b4c8c8b28d6563f7ed0d6007b27526e899a3c2ecda77018`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 이스5 잃어버린 모래도시 케핀 (Ys V) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-ys5-korean-patch-v1.html) |
+| 실제 파일명 | `Ys5_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `Ys5_SFC_한글패치_Final.zip` |
+| 파일 크기 | 641.09 KiB (656,481 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`a098dd333c30ffd24b4c8c8b28d6563f7ed0d6007b27526e899a3c2ecda77018`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

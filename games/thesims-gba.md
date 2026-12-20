@@ -1,12 +1,31 @@
 # GBA 심즈 (The Sims Bustin' Out) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/gba-sims-bustin-out.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/thesims-gba-v1.1/TheSims_GBA_KoreanPatch_v1.1.zip)**
 
-SHA-256: `f9b9431580e71961ad63cc75dd65efa0b9a7e498a3c06cc39a015262907183cb`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 심즈 (The Sims Bustin' Out) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gba-sims-bustin-out.html) |
+| 실제 파일명 | `TheSims_GBA_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `TheSims_GBA_한글패치_v1.1.zip` |
+| 파일 크기 | 626.38 KiB (641,408 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f9b9431580e71961ad63cc75dd65efa0b9a7e498a3c06cc39a015262907183cb`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 수정하지 않은 일본판 게임 파일과 아래의 패치 압축 파일이 필요합니다. 대상 게임 코드는 B4PJ이며 원본 크기는 16,777,216바이트, CRC32는 89956199 입니다. 북미판이나 유럽판, 이미 다른 수정이 들어간 파일은 대상이 아닙니다. 파일 이름이 같더라도 내용이 다를 수 있으므로, 적용기가 원본 확인을 통과하는지 확인해야 합니다.
 

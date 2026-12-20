@@ -1,12 +1,31 @@
 # FC 헤라클레스의 영광 2 ~타이탄의 멸망~ (Heracles no Eikou II) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/fc-2-v10.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/heracles2-fc-v1.1/Heracles2_FC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `df15e41e9fb7ab9e889f1807d2756b2367592b28311dcaf7097d1203128a76fb`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 헤라클레스의 영광 2 ~타이탄의 멸망~ (Heracles no Eikou II) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/fc-2-v10.html) |
+| 실제 파일명 | `Heracles2_FC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Heracles2_FC_한글패치_v1.1.zip` |
+| 파일 크기 | 110.53 KiB (113,181 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`df15e41e9fb7ab9e889f1807d2756b2367592b28311dcaf7097d1203128a76fb`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 롬 (iNES 헤더 포함 262,160바이트)
 

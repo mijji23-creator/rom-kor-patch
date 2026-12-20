@@ -1,12 +1,31 @@
 # SFC 슈퍼 패미컴 워즈 (Super Famicom Wars) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-super-famicom-wars.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/superfamicomwars-sfc-v1.0/SuperFamicomWars_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `d643c01bd8dacfea902d71bdeb9f748536c3aadc3dabfa56bc11ae34ca23b3cd`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 슈퍼 패미컴 워즈 (Super Famicom Wars) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-super-famicom-wars.html) |
+| 실제 파일명 | `SuperFamicomWars_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SuperFamicomWars_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 383.19 KiB (392,389 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`d643c01bd8dacfea902d71bdeb9f748536c3aadc3dabfa56bc11ae34ca23b3cd`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Super Famicom Wars (Japan), 2MB 롬 (헤더 있는 롬용 패치도 들어 있음)
 

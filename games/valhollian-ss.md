@@ -1,12 +1,31 @@
 # SS 참마초오의 발홀리언 (Valhollian) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ss-valhollian.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/valhollian-ss-v1.0/Valhollian_SS_KoreanPatch_v1.0.zip)**
 
-SHA-256: `84990a6f3487c72757cdd81bb18e8ec9e67b85f81ac452167f63c021c273fa03`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SS 참마초오의 발홀리언 (Valhollian) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ss-valhollian.html) |
+| 실제 파일명 | `Valhollian_SS_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `Valhollian_SS_한글패치_v1.0.zip` |
+| 파일 크기 | 1.23 MiB (1,286,705 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`84990a6f3487c72757cdd81bb18e8ec9e67b85f81ac452167f63c021c273fa03`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 세가 새턴 일본판 T-38201G V1.004 · 단일 BIN/CUE(데이터 1트랙 + 오디오 25트랙)
 

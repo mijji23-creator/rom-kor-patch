@@ -1,12 +1,29 @@
 # SFC SD 비룡의 권 (SD Hiryuu no Ken) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-sd-sd-hiryuu-no-ken.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/sdhiryuunoken-sfc-v1.0/SDHiryuuNoKen_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `40f07bfd6f60d9941a0ec91f53d802db9d7beba8672af15cbd54d36ca27b68d4`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC SD 비룡의 권 (SD Hiryuu no Ken) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-sd-sd-hiryuu-no-ken.html) |
+| 실제 파일명 | `SDHiryuuNoKen_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SDHiryuuNoKen_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 169.32 KiB (173,382 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`40f07bfd6f60d9941a0ec91f53d802db9d7beba8672af15cbd54d36ca27b68d4`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 사항
 

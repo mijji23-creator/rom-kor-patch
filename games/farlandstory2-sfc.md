@@ -1,12 +1,31 @@
 # SFC 파랜드 스토리 2 (Farland Story 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-22-farland-story-2.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/farlandstory2-sfc-v1.0/FarlandStory2_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `4a8c3d900eadfebb6d7a745bd15f5fd4b8f1c9787e816ca67fb7bae058139a09`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 파랜드 스토리 2 (Farland Story 2) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-22-farland-story-2.html) |
+| 실제 파일명 | `FarlandStory2_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `FarlandStory2_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 222.96 KiB (228,310 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`4a8c3d900eadfebb6d7a745bd15f5fd4b8f1c9787e816ca67fb7bae058139a09`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 타이틀 배경의 용과 숫자 2, 영문 제목은 원본 그래픽을 사용하고 일본어 제목의 글자층을 한글로 다시 그렸습니다.
 

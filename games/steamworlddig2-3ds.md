@@ -1,12 +1,31 @@
 # 3DS 스팀월드 디그 2 (SteamWorld Dig 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/3ds-2-steamworld-dig-2-3ds.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/steamworlddig2-3ds-v1.1/SteamWorldDig2_3DS_KoreanPatch_v1.1.zip)**
 
-SHA-256: `f3940d2e74eee3d2fc96dfc2b848097c666c0e0b4ff291651102c321dc2c4d1d`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | 3DS 스팀월드 디그 2 (SteamWorld Dig 2) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-2-steamworld-dig-2-3ds.html) |
+| 실제 파일명 | `SteamWorldDig2_3DS_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `SteamWorldDig2_3DS_한글패치_v1.1.zip` |
+| 파일 크기 | 8.31 MiB (8,717,277 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f3940d2e74eee3d2fc96dfc2b848097c666c0e0b4ff291651102c321dc2c4d1d`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 미국 eShop판 · CTR-N-KW4E Title ID 00040000001B2D00
 

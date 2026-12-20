@@ -1,12 +1,31 @@
 # PS1 뱀파이어 헌터 D (Vampire Hunter D) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/ps1-d-d-vampire-hunter-d.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/vampirehunterd-ps1-v1.0/VampireHunterD_PS1_KoreanPatch_v1.0.zip)**
 
-SHA-256: `5541566bae55a797507624ad6e86f370c77aa5fbc3faa923da0aa3c1efeb5aae`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 뱀파이어 헌터 D (Vampire Hunter D) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-d-d-vampire-hunter-d.html) |
+| 실제 파일명 | `VampireHunterD_PS1_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `VampireHunterD_PS1_한글패치_v1.0.zip` |
+| 파일 크기 | 44.35 MiB (46,500,026 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`5541566bae55a797507624ad6e86f370c77aa5fbc3faa923da0aa3c1efeb5aae`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | Vampire Hunter D (Japan) (Rev 1), 단일 트랙 BIN/CUE
 

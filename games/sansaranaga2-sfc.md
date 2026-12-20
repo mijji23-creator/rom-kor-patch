@@ -1,12 +1,31 @@
 # SFC 산사라 나가 2 (Sansara Naga 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-22-sansara-naga-2.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/sansaranaga2-sfc-v1.0/SansaraNaga2_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `544c21563592d92d0a09cbdbd2e09bdb815f2c97cb3d17abb25c00727ec8ce20`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 산사라 나가 2 (Sansara Naga 2) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-22-sansara-naga-2.html) |
+| 실제 파일명 | `SansaraNaga2_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SansaraNaga2_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 328.85 KiB (336,741 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`544c21563592d92d0a09cbdbd2e09bdb815f2c97cb3d17abb25c00727ec8ce20`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본어판 원본 롬(헤더 없는 1.5MB 파일)
 

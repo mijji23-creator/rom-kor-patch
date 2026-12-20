@@ -1,12 +1,31 @@
 # SFC 리틀 마스터 ~무지개색의 마석~ (Little Master) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-little-master.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/littlemaster-sfc-v1.0/LittleMaster_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `6d07eb19ea3705e2ecd9e0f4d3e8be26663c8e546b5443c5bce15a62ac8e0cbe`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 리틀 마스터 ~무지개색의 마석~ (Little Master) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-little-master.html) |
+| 실제 파일명 | `LittleMaster_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `LittleMaster_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 1003.86 KiB (1,027,956 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`6d07eb19ea3705e2ecd9e0f4d3e8be26663c8e546b5443c5bce15a62ac8e0cbe`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Little Master - Nijiiro no Maseki (Japan), 2,097,152바이트, CRC32 B916334C
 

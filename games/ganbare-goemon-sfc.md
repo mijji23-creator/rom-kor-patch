@@ -1,12 +1,31 @@
 # SFC 힘내라 고에몽 유키 공주 구출기 (Ganbare Goemon) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-ganbare-goemon.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/ganbare-goemon-sfc-v1.1/Ganbare_Goemon_SFC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `425db0fa1e1cf6f4488d0ef80dad2189514347cdf8549675d08f01503377a2c0`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 힘내라 고에몽 유키 공주 구출기 (Ganbare Goemon) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-ganbare-goemon.html) |
+| 실제 파일명 | `Ganbare_Goemon_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Ganbare_Goemon_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 577.16 KiB (591,012 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`425db0fa1e1cf6f4488d0ef80dad2189514347cdf8549675d08f01503377a2c0`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 V1.2, 헤더 없는 1MiB 원본
 

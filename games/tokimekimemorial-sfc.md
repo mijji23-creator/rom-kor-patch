@@ -1,12 +1,31 @@
 # SFC 두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-v10-tokimeki-memorial.html
+## 배포 자료
 
-배포 버전: v1.01
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/tokimekimemorial-sfc-v1.01/TokimekiMemorial_SFC_KoreanPatch_v1.01.zip)**
 
-SHA-256: `c02035c4815677d430455caf475a31cd32b6b6421abf5dd148fd530a4312625d`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial) 한글패치 |
+| 버전 | v1.01 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-v10-tokimeki-memorial.html) |
+| 실제 파일명 | `TokimekiMemorial_SFC_KoreanPatch_v1.01.zip` |
+| 표시 이름 | `TokimekiMemorial_SFC_한글패치_v1.01.zip` |
+| 파일 크기 | 1.04 MiB (1,093,389 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`c02035c4815677d430455caf475a31cd32b6b6421abf5dd148fd530a4312625d`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 4MB 롬 (헤더 있는 롬용 패치도 들어 있음)
 

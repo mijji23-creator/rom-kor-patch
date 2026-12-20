@@ -1,12 +1,31 @@
 # SS 루나2 이터널 블루 (Lunar2 Eternal Blue) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ss-2-lunar2-eternal-blue.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lunar2-ss-v1.2/Lunar2_SS_KoreanPatch_v1.2.zip)**
 
-SHA-256: `85e8fe0922e5392703d21e4153e6f47e942882a8b967adc1d5c02cea9d1313be`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SS 루나2 이터널 블루 (Lunar2 Eternal Blue) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ss-2-lunar2-eternal-blue.html) |
+| 실제 파일명 | `Lunar2_SS_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `Lunar2_SS_한글패치_v1.2.zip` |
+| 파일 크기 | 8.30 MiB (8,700,620 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`85e8fe0922e5392703d21e4153e6f47e942882a8b967adc1d5c02cea9d1313be`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 세가 새턴 일본판 T-27906G · 두 디스크 · 단일 BIN/CUE 덤프
 

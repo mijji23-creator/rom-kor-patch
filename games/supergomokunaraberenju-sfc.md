@@ -1,12 +1,31 @@
 # SFC 슈퍼 오목 두기 렌주 (Super Gomoku Narabe - Renju) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-super-gomoku-narabe-renju.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/supergomokunaraberenju-sfc-v1.0/SuperGomokuNarabeRenju_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `6f74d53136245f4d2d40a0a396f0ee1171e247a639efd16680c63c226239b42e`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 슈퍼 오목 두기 렌주 (Super Gomoku Narabe - Renju) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-super-gomoku-narabe-renju.html) |
+| 실제 파일명 | `SuperGomokuNarabeRenju_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SuperGomokuNarabeRenju_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 122.35 KiB (125,282 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`6f74d53136245f4d2d40a0a396f0ee1171e247a639efd16680c63c226239b42e`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 헤더 없는 원본은 524,288바이트이며 CRC32는 5621000D 입니다.
 

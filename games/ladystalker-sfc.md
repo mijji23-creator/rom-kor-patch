@@ -1,12 +1,31 @@
 # SFC 레이디 스토커 ~과거로부터의 도전~ (Lady Stalker) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-lady-stalker.html
+## 배포 자료
 
-배포 버전: v1.3
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/ladystalker-sfc-v1.3/LadyStalker_SFC_KoreanPatch_v1.3.zip)**
 
-SHA-256: `f8e06df0e7c8014a640208281af9276658d20dd50d1151f268554792fe40dfc9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 레이디 스토커 ~과거로부터의 도전~ (Lady Stalker) 한글패치 |
+| 버전 | v1.3 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-lady-stalker.html) |
+| 실제 파일명 | `LadyStalker_SFC_KoreanPatch_v1.3.zip` |
+| 표시 이름 | `LadyStalker_SFC_한글패치_v1.3.zip` |
+| 파일 크기 | 245.12 KiB (251,007 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f8e06df0e7c8014a640208281af9276658d20dd50d1151f268554792fe40dfc9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판, CRC32 4390D719
 

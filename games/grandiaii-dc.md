@@ -1,12 +1,31 @@
 # DC 그란디아 2 (Grandia II) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/dc-22-grandia-ii.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/grandiaii-dc-v1.2/GrandiaII_DC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `87858cdb7145a704de1dd544d54ca3c540186f24964dfd4b9a2b3a5a94854c3c`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | DC 그란디아 2 (Grandia II) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/dc-22-grandia-ii.html) |
+| 실제 파일명 | `GrandiaII_DC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `GrandiaII_DC_한글패치_v1.2.zip` |
+| 파일 크기 | 60.18 MiB (63,104,151 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`87858cdb7145a704de1dd544d54ca3c540186f24964dfd4b9a2b3a5a94854c3c`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 드림캐스트 일본판 T-4503M V1.001 · Grandia II (Japan) CHD/GDI
 

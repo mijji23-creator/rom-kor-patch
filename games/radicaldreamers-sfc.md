@@ -1,12 +1,31 @@
 # SFC BS 래디컬 드리머즈 ~훔칠 수 없는 보석~ (Radical Dreamers) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-bs-radical-dreamers.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/radicaldreamers-sfc-v1.0/RadicalDreamers_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `b1412a4593c098b1239facfe7909fabe43b703e73f6526f28e7e44f0b38d49f6`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC BS 래디컬 드리머즈 ~훔칠 수 없는 보석~ (Radical Dreamers) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-bs-radical-dreamers.html) |
+| 실제 파일명 | `RadicalDreamers_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `RadicalDreamers_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 3.12 MiB (3,272,738 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`b1412a4593c098b1239facfe7909fabe43b703e73f6526f28e7e44f0b38d49f6`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 이 패치를 적용한 파일은 일반 슈퍼패미컴 파일처럼 실행되고, 저장은 에뮬레이터의 세이브 파일(.srm)에 기록됩니다.
 

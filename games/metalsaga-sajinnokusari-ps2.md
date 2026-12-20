@@ -1,12 +1,31 @@
 # PS2 메탈 사가 ~모래먼지의 사슬~ (Metal Saga) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/ps2-metal-saga-sajin-no-kusari-korean.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/metalsaga-sajinnokusari-ps2-v1.1/MetalSaga_SajinNoKusari_PS2_KoreanPatch_v1.1.zip)**
 
-SHA-256: `17c24b972f923ee4d1d37bfc128bc80cbe101df70b912467ee67f95f3d943996`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS2 메탈 사가 ~모래먼지의 사슬~ (Metal Saga) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps2-metal-saga-sajin-no-kusari-korean.html) |
+| 실제 파일명 | `MetalSaga_SajinNoKusari_PS2_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `MetalSaga_SajinNoKusari_PS2_한글패치_v1.1.zip` |
+| 파일 크기 | 2.49 MiB (2,608,421 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`17c24b972f923ee4d1d37bfc128bc80cbe101df70b912467ee67f95f3d943996`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 디스크 이미지 (SLPM-65868)
 

@@ -1,12 +1,31 @@
 # SCD 윙 커맨더 (Wing Commander) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/scd-wing-commander-cd.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/wingcommander-scd-v1.0/WingCommander_SCD_KoreanPatch_v1.0.zip)**
 
-SHA-256: `e1ccc5d3cd5b7dce6a8580c44f331719f915b7f044fbcd98d3f4e831c885f809`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SCD 윙 커맨더 (Wing Commander) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/scd-wing-commander-cd.html) |
+| 실제 파일명 | `WingCommander_SCD_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `WingCommander_SCD_한글패치_v1.0.zip` |
+| 파일 크기 | 5.60 MiB (5,873,839 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`e1ccc5d3cd5b7dce6a8580c44f331719f915b7f044fbcd98d3f4e831c885f809`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 세가 CD 미국판의 원본 BIN 파일 하나를 준비합니다. 원본 BIN의 크기는 404,177,264바이트이고 CRC32는 00E9A4A3 입니다. ZIP의 압축을 푼 뒤 한글패치 적용기.html 을 웹 브라우저에서 엽니다. 적용기에는 원본 BIN과 패치 파일을 각각 선택하는 칸이 있습니다. 두 번째 칸에는 같은 ZIP에 있는 .xdelta 파일을 넣습니다. 원본 CUE는 적용기 입력으로 선택할 필요가 없습니다.
 

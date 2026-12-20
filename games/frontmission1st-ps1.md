@@ -1,12 +1,31 @@
 # PS1 프론트 미션 1st (Front Mission 1st) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ps1-1st-front-mission-1st.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission1st-ps1-final/FrontMission1st_PS1_KoreanPatch_Final.zip)**
 
-SHA-256: `97106e859d476b3a21c88326fa49134bb53e78dd2357dcb6e8af55ade70c8688`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 프론트 미션 1st (Front Mission 1st) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-1st-front-mission-1st.html) |
+| 실제 파일명 | `FrontMission1st_PS1_KoreanPatch_Final.zip` |
+| 표시 이름 | `FrontMission1st_PS1_한글패치_Final.zip` |
+| 파일 크기 | 1.49 MiB (1,562,028 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`97106e859d476b3a21c88326fa49134bb53e78dd2357dcb6e8af55ade70c8688`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | Front Mission 1st (Japan), 단일 트랙 BIN/CUE
 

@@ -1,12 +1,31 @@
 # SS 루나 실버스타 스토리 컴플리트 (Lunar Silver Star Story Complete) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/ss-lunar-silver-star-story-complete.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lunarsilverstarstorycomplete-ss-final/LunarSilverStarStoryComplete_SS_KoreanPatch_Final.zip)**
 
-SHA-256: `563cd37c6c2dc6d26ebc7957abc2497961cbbdf435cd89fee345541267edab35`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SS 루나 실버스타 스토리 컴플리트 (Lunar Silver Star Story Complete) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ss-lunar-silver-star-story-complete.html) |
+| 실제 파일명 | `LunarSilverStarStoryComplete_SS_KoreanPatch_Final.zip` |
+| 표시 이름 | `LunarSilverStarStoryComplete_SS_한글패치_Final.zip` |
+| 파일 크기 | 60.42 MiB (63,357,660 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`563cd37c6c2dc6d26ebc7957abc2497961cbbdf435cd89fee345541267edab35`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 게임 패키지에 같은 이름이 적혀 있어도 디스크 번호는 다를 수 있으므로 적용 전 원본 식별자를 확인해 주십시오.
 

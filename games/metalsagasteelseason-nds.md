@@ -1,12 +1,31 @@
 # NDS 메탈 사가 ~강철의 계절~ (Metal Saga) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/nds-metal-saga-korean-patch-season-of.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/metalsagasteelseason-nds-v1.0/MetalSagaSteelSeason_NDS_KoreanPatch_v1.0.zip)**
 
-SHA-256: `b0f27c4e514d2ae4774a70526201c718fe0323292817e448d6c1f5e7633d1254`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | NDS 메탈 사가 ~강철의 계절~ (Metal Saga) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/nds-metal-saga-korean-patch-season-of.html) |
+| 실제 파일명 | `MetalSagaSteelSeason_NDS_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `MetalSagaSteelSeason_NDS_한글패치_v1.0.zip` |
+| 파일 크기 | 360.60 KiB (369,252 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`b0f27c4e514d2ae4774a70526201c718fe0323292817e448d6c1f5e7633d1254`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 롬 (게임 코드 AMSJ)
 

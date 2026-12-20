@@ -1,12 +1,31 @@
 # FC 비룡의 권 2 (Hiryuu no Ken II Dragon no Tsubasa) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/fc-2-hiryuu-no-ken-ii-dragon-no-tsubasa.html
+## 배포 자료
 
-배포 버전: v1.4
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/hiryuunoken2-fc-v1.4/HiryuuNoKen2_FC_KoreanPatch_v1.4.zip)**
 
-SHA-256: `ac3ca8444fb0e1b15a35ea8d551ad062b9c28b75506e2662b2a39a0b80bf0022`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 비룡의 권 2 (Hiryuu no Ken II Dragon no Tsubasa) 한글패치 |
+| 버전 | v1.4 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-2-hiryuu-no-ken-ii-dragon-no-tsubasa.html) |
+| 실제 파일명 | `HiryuuNoKen2_FC_KoreanPatch_v1.4.zip` |
+| 표시 이름 | `HiryuuNoKen2_FC_한글패치_v1.4.zip` |
+| 파일 크기 | 59.06 KiB (60,474 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`ac3ca8444fb0e1b15a35ea8d551ad062b9c28b75506e2662b2a39a0b80bf0022`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 원본 NES 파일 · CRC32 19D51349
 

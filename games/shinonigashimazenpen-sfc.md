@@ -1,12 +1,31 @@
 # SFC 신 귀신섬 전편 (Heisei Shin Onigashima Zenpen) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-heisei-shin-onigashima-zenpen.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/shinonigashimazenpen-sfc-v1.2/ShinOnigashimaZenpen_SFC_KoreanPatch_v1.2.zip)**
 
-SHA-256: `c992088d562ca879c87f85272a2d4d3d1158ae97a956d3b324413afe4ca5a668`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 신 귀신섬 전편 (Heisei Shin Onigashima Zenpen) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-heisei-shin-onigashima-zenpen.html) |
+| 실제 파일명 | `ShinOnigashimaZenpen_SFC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `ShinOnigashimaZenpen_SFC_한글패치_v1.2.zip` |
+| 파일 크기 | 476.71 KiB (488,147 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`c992088d562ca879c87f85272a2d4d3d1158ae97a956d3b324413afe4ca5a668`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 출시 | 1997년 12월 1일 닌텐도 파워판 1998년 5월 23일 ROM 카트리지판
 

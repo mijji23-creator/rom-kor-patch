@@ -1,12 +1,31 @@
 # SFC 길 잃은 바이킹 2 (The Lost Vikings II) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-2-2-lost-vikings-ii.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lostvikings2-sfc-final/LostVikings2_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `5bb54b3e0da3f8faa99b7c866b6171b863d2470de1144a8e256398032943c281`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 길 잃은 바이킹 2 (The Lost Vikings II) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-2-2-lost-vikings-ii.html) |
+| 실제 파일명 | `LostVikings2_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `LostVikings2_SFC_한글패치_Final.zip` |
+| 파일 크기 | 434.33 KiB (444,755 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`5bb54b3e0da3f8faa99b7c866b6171b863d2470de1144a8e256398032943c281`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 기준 | 미국판, 헤더 제외 1,048,576바이트, CRC32 3AA01DBD
 

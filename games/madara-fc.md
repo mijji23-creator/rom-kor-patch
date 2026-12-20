@@ -1,12 +1,31 @@
 # FC 망량전기 마다라 (Mouryou Senki Madara) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/fc-madara-mouryou-senki-madara.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/madara-fc-v1.1/Madara_FC_KoreanPatch_v1.1.zip)**
 
-SHA-256: `c5dbeb05a29d4c206dc15586df6cb8fc02f145de6e0141b7aca40c8485a3c648`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 망량전기 마다라 (Mouryou Senki Madara) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/fc-madara-mouryou-senki-madara.html) |
+| 실제 파일명 | `Madara_FC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `Madara_FC_한글패치_v1.1.zip` |
+| 파일 크기 | 132.00 KiB (135,167 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`c5dbeb05a29d4c206dc15586df6cb8fc02f145de6e0141b7aca40c8485a3c648`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 원본 NES 파일 · CRC32 8CF5A006
 

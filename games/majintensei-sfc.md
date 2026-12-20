@@ -1,12 +1,31 @@
 # SFC 마신전생 (Majin Tensei) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-majin-tensei.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/majintensei-sfc-final/MajinTensei_SFC_KoreanPatch_Final.zip)**
 
-SHA-256: `a566c226a4afdd30c65180d9c37579f33a20d0714e751dcb01eb5e3a9f73cfaa`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 마신전생 (Majin Tensei) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-majin-tensei.html) |
+| 실제 파일명 | `MajinTensei_SFC_KoreanPatch_Final.zip` |
+| 표시 이름 | `MajinTensei_SFC_한글패치_Final.zip` |
+| 파일 크기 | 572.57 KiB (586,314 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`a566c226a4afdd30c65180d9c37579f33a20d0714e751dcb01eb5e3a9f73cfaa`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Majin Tensei (Japan) (Rev 2) 1.2판, 1.5MB 롬 (헤더 있는 롬용 패치도 들어 있음)
 

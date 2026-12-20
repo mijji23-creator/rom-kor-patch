@@ -1,12 +1,31 @@
 # GG 여신전생 외전 라스트 바이블 스페셜 (Megami Tensei Gaiden Last Bible Special) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/gg-megami-tensei-gaiden-last-bible.html
+## 배포 자료
 
-배포 버전: v1.2
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lastbiblespecial-gg-v1.2/LastBibleSpecial_GG_KoreanPatch_v1.2.zip)**
 
-SHA-256: `91f14c315b5b7cebb42151b2599e4e3ccead6ec31001868ed1fc68d92d1461b0`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GG 여신전생 외전 라스트 바이블 스페셜 (Megami Tensei Gaiden Last Bible Special) 한글패치 |
+| 버전 | v1.2 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gg-megami-tensei-gaiden-last-bible.html) |
+| 실제 파일명 | `LastBibleSpecial_GG_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `LastBibleSpecial_GG_한글패치_v1.2.zip` |
+| 파일 크기 | 199.45 KiB (204,235 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`91f14c315b5b7cebb42151b2599e4e3ccead6ec31001868ed1fc68d92d1461b0`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 영문 패치가 적용된 일반판 및 Modded판
 

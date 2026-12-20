@@ -1,12 +1,31 @@
 # PS1 더 킹 오브 파이터즈 '99 (The King of Fighters '99) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/ps1-99-king-of-fighters-99.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/kof99-ps1-v1.0/KOF99_PS1_KoreanPatch_v1.0.zip)**
 
-SHA-256: `5580c6b099a66ad73fb56615dabbcc601416cd9637051054b1c28776bcc5910d`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 더 킹 오브 파이터즈 '99 (The King of Fighters '99) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-99-king-of-fighters-99.html) |
+| 실제 파일명 | `KOF99_PS1_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `KOF99_PS1_한글패치_v1.0.zip` |
+| 파일 크기 | 164.93 KiB (168,888 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`5580c6b099a66ad73fb56615dabbcc601416cd9637051054b1c28776bcc5910d`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 SLPM-86462
 

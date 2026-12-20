@@ -1,12 +1,31 @@
 # PCE 초시공요새 마크로스 영원의 러브송 (Choujikuu Yousai Macross Eien no Love Song) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/pce-choujikuu-yousai-macross-eien-no.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/macrosseiennolovesong-pce-final/MacrossEienNoLoveSong_PCE_KoreanPatch_Final.zip)**
 
-SHA-256: `3521aaff1ce7833842b5cc740b2d56b04f74695b620e5ebf9a6413df5b7b70c2`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PCE 초시공요새 마크로스 영원의 러브송 (Choujikuu Yousai Macross Eien no Love Song) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/pce-choujikuu-yousai-macross-eien-no.html) |
+| 실제 파일명 | `MacrossEienNoLoveSong_PCE_KoreanPatch_Final.zip` |
+| 표시 이름 | `MacrossEienNoLoveSong_PCE_한글패치_Final.zip` |
+| 파일 크기 | 201.76 KiB (206,601 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`3521aaff1ce7833842b5cc740b2d56b04f74695b620e5ebf9a6413df5b7b70c2`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 단일 BIN/CUE (데이터 트랙 CRC32 1EEEAB6F)
 

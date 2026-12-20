@@ -1,12 +1,31 @@
 # SFC 바운티 소드 (Bounty Sword) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-bounty-sword.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bountysword-sfc-v1.0/BountySword_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `fe919762246efa8a5ed5c46d16ad8f3b4b15d867ccabe52f420e5eac92f7e1a9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 바운티 소드 (Bounty Sword) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-bounty-sword.html) |
+| 실제 파일명 | `BountySword_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `BountySword_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 342.08 KiB (350,292 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`fe919762246efa8a5ed5c46d16ad8f3b4b15d867ccabe52f420e5eac92f7e1a9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 편성창의 능력치와 직업명 간격을 조정하고, 상태창에서 ‘현상금 사냥꾼’이 끝까지 보이도록 직업명 칸을 넓혔습니다. 야영지와 전투, 상점, 파일 메뉴에서 방향키를 눌러 항목을 바꿀 때도 글자 표시를 확인했습니다.
 

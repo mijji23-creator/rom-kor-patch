@@ -1,12 +1,31 @@
 # SFC 사이버 나이트 2 ~지구 제국의 야망~ (Cyber Knight II) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-2-ii-cyber-knight-ii.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/cyberknightii-sfc-v1.0/CyberKnightII_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `9747dd76e1f9db4a84cf17417963d232d2ce7bc1859556b90343253ad553718d`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 사이버 나이트 2 ~지구 제국의 야망~ (Cyber Knight II) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-2-ii-cyber-knight-ii.html) |
+| 실제 파일명 | `CyberKnightII_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `CyberKnightII_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 443.26 KiB (453,895 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`9747dd76e1f9db4a84cf17417963d232d2ce7bc1859556b90343253ad553718d`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본어판, CRC32 ED8BCBF4
 

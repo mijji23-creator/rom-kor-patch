@@ -1,12 +1,31 @@
 # GBA 심즈 2 (The Sims 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/gba-2-22-sims-2.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/sims2-gba-v1.0/Sims2_GBA_KoreanPatch_v1.0.zip)**
 
-SHA-256: `3db21e7c50da2d6f7ab0bf36d5bedc447d0aa09bbf8f325c447b2f9aeb4cdb8f`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 심즈 2 (The Sims 2) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/gba-2-22-sims-2.html) |
+| 실제 파일명 | `Sims2_GBA_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `Sims2_GBA_한글패치_v1.0.zip` |
+| 파일 크기 | 332.98 KiB (340,974 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`3db21e7c50da2d6f7ab0bf36d5bedc447d0aa09bbf8f325c447b2f9aeb4cdb8f`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl), 32MB, CRC32 8B1BC7DF
 

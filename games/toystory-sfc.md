@@ -1,12 +1,31 @@
 # SFC 토이 스토리 (Disney's Toy Story) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-disneys-toy-story.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/toystory-sfc-v1.0/ToyStory_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `8efc22b3208f73023d82d48ead787925b133cb359051a1f1ae46e49bd468ed01`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 토이 스토리 (Disney's Toy Story) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-disneys-toy-story.html) |
+| 실제 파일명 | `ToyStory_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `ToyStory_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 321.19 KiB (328,895 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`8efc22b3208f73023d82d48ead787925b133cb359051a1f1ae46e49bd468ed01`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Toy Story (J), 4,194,304바이트, CRC32 D4AF7724
 

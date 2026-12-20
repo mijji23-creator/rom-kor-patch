@@ -1,12 +1,31 @@
 # GBA 반지의 제왕 서드 에이지 (The Lord of the Rings: The Third Age) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/gba-3-lord-of-rings-third-age.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lotrthirdage-gba-v1.0/LOTRThirdAge_GBA_KoreanPatch_v1.0.zip)**
 
-SHA-256: `ae6c47135be3e9d0415cfbd4a135aed1c6ff890ab1501526ef1259f442932376`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | GBA 반지의 제왕 서드 에이지 (The Lord of the Rings: The Third Age) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/gba-3-lord-of-rings-third-age.html) |
+| 실제 파일명 | `LOTRThirdAge_GBA_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `LOTRThirdAge_GBA_한글패치_v1.0.zip` |
+| 파일 크기 | 344.81 KiB (353,088 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`ae6c47135be3e9d0415cfbd4a135aed1c6ff890ab1501526ef1259f442932376`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 압축된 파일을 준비했다면 먼저 압축을 풀어 .gba 파일을 꺼냅니다.
 

@@ -1,12 +1,31 @@
 # 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html
+## 배포 자료
 
-배포 버전: v1.1
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/amazingspiderman2-3ds-v1.1/AmazingSpiderMan2_3DS_KoreanPatch_v1.1.zip)**
 
-SHA-256: `d521273c408efe8177e8eec2abeed301d695643ec284cc07fc9060366a350416`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치 |
+| 버전 | v1.1 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
+| 실제 파일명 | `AmazingSpiderMan2_3DS_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `AmazingSpiderMan2_3DS_한글패치_v1.1.zip` |
+| 파일 크기 | 41.10 MiB (43,100,617 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`d521273c408efe8177e8eec2abeed301d695643ec284cc07fc9060366a350416`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 북미판 CTR-P-AXYE / 00040000000F4800
 

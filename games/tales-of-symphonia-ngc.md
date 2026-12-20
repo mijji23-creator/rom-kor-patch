@@ -1,12 +1,29 @@
 # NGC 테일즈 오브 심포니아 (Tales of Symphonia) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/ngc-tales-of-symphonia.html
+## 배포 자료
 
-배포 버전: v1.4
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/tales-of-symphonia-ngc-v1.4/Tales_of_Symphonia_NGC_KoreanPatch_v1.4.zip)**
 
-SHA-256: `234d41a1d8f94c87c402f196570835a4df61c50b25f2f88d9d74f14489aa01a9`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | NGC 테일즈 오브 심포니아 (Tales of Symphonia) 한글패치 |
+| 버전 | v1.4 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ngc-tales-of-symphonia.html) |
+| 실제 파일명 | `Tales_of_Symphonia_NGC_KoreanPatch_v1.4.zip` |
+| 표시 이름 | `Tales_of_Symphonia_NGC_한글패치_v1.4.zip` |
+| 파일 크기 | 719.67 MiB (754,632,169 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`234d41a1d8f94c87c402f196570835a4df61c50b25f2f88d9d74f14489aa01a9`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 이전 업데이트 — 글꼴 정렬·미번역 및 번역 품질 개선
 

@@ -1,12 +1,31 @@
 # SFC 패왕대계 류나이트 로드 오브 팔라딘 (Haou Taikei Ryuu Knight Lord of Paladin) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-haou-taikei-ryuu-knight-lord-of.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/ryuuknight-sfc-v1.0/RyuuKnight_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `f078f1a64c1011311317f96c74233d731683608b2842db34dafc9d87f0103f13`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 패왕대계 류나이트 로드 오브 팔라딘 (Haou Taikei Ryuu Knight Lord of Paladin) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-haou-taikei-ryuu-knight-lord-of.html) |
+| 실제 파일명 | `RyuuKnight_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `RyuuKnight_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 436.79 KiB (447,275 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f078f1a64c1011311317f96c74233d731683608b2842db34dafc9d87f0103f13`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Rev 1, 1,572,864바이트, CRC32 2740560B
 

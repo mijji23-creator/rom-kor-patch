@@ -1,12 +1,31 @@
 # PS1 어드밴스드 V.G. 2 (Advanced VG2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/ps1-advanced-vg2-korean-patch-v1.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/avg2-ps1-v1.0/AVG2_PS1_KoreanPatch_v1.0.zip)**
 
-SHA-256: `8511fb951784e9c61c3243807460114736ea65a50bb9e05742adcea8e2382f7a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | PS1 어드밴스드 V.G. 2 (Advanced VG2) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps1-advanced-vg2-korean-patch-v1.html) |
+| 실제 파일명 | `AVG2_PS1_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `AVG2_PS1_한글패치_v1.0.zip` |
+| 파일 크기 | 10.89 MiB (11,422,036 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`8511fb951784e9c61c3243807460114736ea65a50bb9e05742adcea8e2382f7a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 SLPS-01318, 2트랙 bin/cue
 

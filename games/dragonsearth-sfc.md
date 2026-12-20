@@ -1,12 +1,31 @@
 # SFC 드래곤즈 어스 (Dragon's Earth) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-dragons-earth.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/dragonsearth-sfc-v1.0/DragonsEarth_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `41fa565e4a35f556b9b767b42c5680a5ab0d0170f90e88c91bd256bdadb41f11`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 드래곤즈 어스 (Dragon's Earth) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-dragons-earth.html) |
+| 실제 파일명 | `DragonsEarth_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `DragonsEarth_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 112.00 KiB (114,687 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`41fa565e4a35f556b9b767b42c5680a5ab0d0170f90e88c91bd256bdadb41f11`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 (CRC32 81BF8718)
 

@@ -1,12 +1,31 @@
 # 3DS 룬 팩토리 4 (Rune Factory 4) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/3ds-4-rune-factory-4-3ds.html
+## 배포 자료
 
-배포 버전: Final
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/runefactory4-3ds-final/RuneFactory4_3DS_KoreanPatch_Final.zip)**
 
-SHA-256: `d6a188e8b45f3f22746e12890506ccdac15f3f1d516087324fcebacc046a0937`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | 3DS 룬 팩토리 4 (Rune Factory 4) 한글패치 |
+| 버전 | Final |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-4-rune-factory-4-3ds.html) |
+| 실제 파일명 | `RuneFactory4_3DS_KoreanPatch_Final.zip` |
+| 표시 이름 | `RuneFactory4_3DS_한글패치_Final.zip` |
+| 파일 크기 | 79.68 MiB (83,549,571 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`d6a188e8b45f3f22746e12890506ccdac15f3f1d516087324fcebacc046a0937`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 아래에 적힌 일본판 원본 파일에 바로 적용합니다.
 

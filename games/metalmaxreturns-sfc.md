@@ -1,12 +1,29 @@
 # SFC 메탈맥스 리턴즈 (Metal Max Returns) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html
+## 배포 자료
 
-배포 버전: v1.8
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/metalmaxreturns-sfc-v1.8/MetalMaxReturns_SFC_KoreanPatch_v1.8.zip)**
 
-SHA-256: `f58222c46ed246a93e6081e36499bbbe95f5cff3345c00820b5dbc8045cbb047`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 메탈맥스 리턴즈 (Metal Max Returns) 한글패치 |
+| 버전 | v1.8 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html) |
+| 실제 파일명 | `MetalMaxReturns_SFC_KoreanPatch_v1.8.zip` |
+| 표시 이름 | `MetalMaxReturns_SFC_한글패치_v1.8.zip` |
+| 파일 크기 | 317.47 KiB (325,091 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`f58222c46ed246a93e6081e36499bbbe95f5cff3345c00820b5dbc8045cbb047`
+
+</details>
+
+<!-- krpatch-release-info:end -->
 
 ## 변경 내역
 

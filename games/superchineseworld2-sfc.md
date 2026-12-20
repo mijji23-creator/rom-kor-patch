@@ -1,12 +1,31 @@
 # SFC 슈퍼 차이니즈 월드 2 우주 제일 무도회 (Super Chinese World 2) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/sfc-2-super-chinese-world-2.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/superchineseworld2-sfc-v1.0/SuperChineseWorld2_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `3fb6b53cdc20d7794ac9977803edae10f6f043d79c23e29bfec0a5f603d65d5c`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 슈퍼 차이니즈 월드 2 우주 제일 무도회 (Super Chinese World 2) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-2-super-chinese-world-2.html) |
+| 실제 파일명 | `SuperChineseWorld2_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `SuperChineseWorld2_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 402.86 KiB (412,531 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`3fb6b53cdc20d7794ac9977803edae10f6f043d79c23e29bfec0a5f603d65d5c`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | Super Chinese World 2 일본판
 

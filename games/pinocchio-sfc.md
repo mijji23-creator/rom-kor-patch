@@ -1,12 +1,31 @@
 # SFC 피노키오 (Pinocchio) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/12/sfc-pinocchio.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/pinocchio-sfc-v1.0/Pinocchio_SFC_KoreanPatch_v1.0.zip)**
 
-SHA-256: `719a1e9a54bb5b974a0881aa9b552f79f5cc67aa05bd4f148e072ddaf86ebf9a`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | SFC 피노키오 (Pinocchio) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-pinocchio.html) |
+| 실제 파일명 | `Pinocchio_SFC_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `Pinocchio_SFC_한글패치_v1.0.zip` |
+| 파일 크기 | 203.03 KiB (207,901 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`719a1e9a54bb5b974a0881aa9b552f79f5cc67aa05bd4f148e072ddaf86ebf9a`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 일본판 Pinocchio (J), 3,145,728바이트, CRC32 D9F5A47A
 

@@ -1,12 +1,31 @@
 # Xbox360 메리다와 마법의 숲 (Brave: The Video Game) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/xbox360-brave-video-game-360.html
+## 배포 자료
 
-배포 버전: v1.0
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/brave-xbox360-v1.0/Brave_XBOX360_KoreanPatch_v1.0.zip)**
 
-SHA-256: `1100509f4e764a7483399a32aa6fa9fcb19d24faf81650598da41079bd11ad37`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | Xbox360 메리다와 마법의 숲 (Brave: The Video Game) 한글패치 |
+| 버전 | v1.0 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/xbox360-brave-video-game-360.html) |
+| 실제 파일명 | `Brave_XBOX360_KoreanPatch_v1.0.zip` |
+| 표시 이름 | `Brave_XBOX360_한글패치_v1.0.zip` |
+| 파일 크기 | 8.12 MiB (8,510,202 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`1100509f4e764a7483399a32aa6fa9fcb19d24faf81650598da41079bd11ad37`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 - 패치 대상 | 미국판 Xbox 360 원본 ISO · 7,838,695,424바이트
 

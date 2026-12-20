@@ -1,12 +1,31 @@
 # FC 비룡의 권 3 (Hiryuu no Ken III 5 Nin no Ryuu Senshi) 한글패치
 
-제작·번역: 미지23
+<!-- krpatch-release-info:start -->
 
-블로그: https://rom-kor-patch.blogspot.com/2026/11/fc-3-hiryuu-no-ken-iii-5-nin-no-ryuu.html
+## 배포 자료
 
-배포 버전: v1.6
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/hiryuunoken3-fc-v1.6/HiryuuNoKen3_FC_KoreanPatch_v1.6.zip)**
 
-SHA-256: `2529bd3f948d2ed23491448b80f65ec88057d6777d0ade6c7413cac962e7bee2`
+| 항목 | 내용 |
+| --- | --- |
+| 게임 | FC 비룡의 권 3 (Hiryuu no Ken III 5 Nin no Ryuu Senshi) 한글패치 |
+| 버전 | v1.6 |
+| 제작·번역 | 미지23 |
+| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-3-hiryuu-no-ken-iii-5-nin-no-ryuu.html) |
+| 실제 파일명 | `HiryuuNoKen3_FC_KoreanPatch_v1.6.zip` |
+| 표시 이름 | `HiryuuNoKen3_FC_한글패치_v1.6.zip` |
+| 파일 크기 | 178.75 KiB (183,036 bytes) |
+
+<details>
+<summary>파일 무결성 확인 · SHA-256</summary>
+
+`2529bd3f948d2ed23491448b80f65ec88057d6777d0ade6c7413cac962e7bee2`
+
+</details>
+
+<!-- krpatch-release-info:end -->
+
+## 패치 안내
 
 ### 수정 사항
 
