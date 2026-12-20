@@ -49,3 +49,8 @@ BPS·IPS 패치, 오프라인 HTML 적용기, 파이썬 적용기, 읽어주세�
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+![한글화 화면  동봉한 오프라인 한글패치 적용기](https://lh3.googleusercontent.com/d/1KZUeRBdYZqVW4E-Sd4U5Ed41Qk1NG3RP=s0)
