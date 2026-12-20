@@ -19,7 +19,7 @@
 | [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 1.01 MiB |
 | [스팀월드 디그 (SteamWorld Dig)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig-3ds-v1.1) | v1.1 | 29.64 MiB |
 | [스팀월드 디그 2 (SteamWorld Dig 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig2-3ds-v1.1) | v1.1 | 8.31 MiB |
-| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.1) | v1.1 | 41.10 MiB |
+| [어메이징 스파이더맨 2 (The (Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 41.10 MiB |
 
 ## DC
 
