@@ -1,25 +1,25 @@
-# PS1 프론트 미션 2 (Front Mission 2) 한글패치
+# PS1 프론트 미션 2 (Front (Mission 2) 한글패치
 
 <!-- krpatch-release-info:start -->
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.0/FrontMission2_PS1_KoreanPatch_v2.0.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.1/FrontMission2_PS1_KoreanPatch_v2.1.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
-| 버전 | v2.0 |
+| 게임 | PS1 프론트 미션 2 (Front (Mission 2) 한글패치 |
+| 버전 | v2.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html) |
-| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.0.zip` |
-| 표시 이름 | `FrontMission2_PS1_한글패치_v2.0.zip` |
-| 파일 크기 | 23.77 MiB (24,925,022 bytes) |
+| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.1.zip` |
+| 표시 이름 | `FrontMission2_PS1_한글패치_v2.1.zip` |
+| 파일 크기 | 23.77 MiB (24,925,568 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`a23ef1f1e283169aa85a4e3b00a2976a2bf9f4e9c8893963e5f84219b53f28e3`
+`b5d3421338c09436f7bd8e7e4b67d747e4f0bdff21b86cf31c4cdcc5ef824aea`
 
 </details>
 
@@ -82,6 +82,10 @@
 배포 파일에는 패치와 적용기만 들어 있습니다.
 
 배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 수정 내역
+
+2026-12-20 · v2.1 · 지도 화면 왼쪽 작은 기록창에서 적·아군이 수리나 탄약 보충 아이템을 쓸 때 제목과 부위 이름이 깨지던 문제를 고쳤습니다. 이 창은 원작처럼 영문(H.POINT GAIN, BULLET GAIN, Body 등)으로 표시되고, 유닛 상태 창 등의 부위 이름은 한글 그대로입니다.
 
 ## 오류 제보
 
