@@ -4,11 +4,11 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (124개)
+## 기종별 배포 목록 (122개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
-[3DS](#3ds) · [DC](#dc) · [DSI](#dsi) · [FC](#fc) · [GBA](#gba) · [GBC](#gbc) · [GG](#gg) · [MD](#md) · [NDS](#nds) · [NGC](#ngc) · [PCE](#pce) · [PS1](#ps1) · [PS2](#ps2) · [SCD](#scd) · [SFC](#sfc) · [SS](#ss) · [WIIU](#wiiu) · [XBOX360](#xbox360)
+[3DS](#3ds) · [DC](#dc) · [DSI](#dsi) · [FC](#fc) · [GBA](#gba) · [GBC](#gbc) · [GG](#gg) · [MD](#md) · [NDS](#nds) · [NGC](#ngc) · [PCE](#pce) · [PS1](#ps1) · [PS2](#ps2) · [SCD](#scd) · [SFC](#sfc) · [SS](#ss) · [XBOX360](#xbox360)
 
 ## 3DS
 
@@ -130,7 +130,6 @@
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
 | [메탈 사가 ~모래먼지의 사슬~ (Metal Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalsaga-sajinnokusari-ps2-v1.1) | v1.1 | 2.49 MiB |
-| [신기환상 스펙트럴 소울즈 (Spectral Souls)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/spectralsouls-ps2-v1.0) | v1.0 | 1001.35 MiB |
 
 ## SCD
 
@@ -211,12 +210,6 @@
 | [루나2 이터널 블루 (Lunar2 Eternal Blue)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lunar2-ss-v1.2) | v1.2 | 8.30 MiB |
 | [솔로 크라이시스 (Solo Crisis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/solo-crisis-ss-v1.0) | v1.0 | 12.33 MiB |
 | [참마초오의 발홀리언 (Valhollian)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/valhollian-ss-v1.0) | v1.0 | 1.23 MiB |
-
-## WIIU
-
-| 게임 | 버전 | 파일 크기 |
-| --- | --- | ---: |
-| [좀비U (ZombiU)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/zombiu-wiiu-v1.0) | v1.0 | 233.13 MiB |
 
 ## XBOX360
 
