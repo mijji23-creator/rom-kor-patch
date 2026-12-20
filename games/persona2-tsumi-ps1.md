@@ -1,0 +1,43 @@
+# PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치
+
+제작·번역: 미지23
+
+블로그: https://rom-kor-patch.blogspot.com/2026/12/ps1-2-innocent-sin-persona-2-tsumi.html
+
+배포 버전: v1.1
+
+SHA-256: `fa40d1f093eb7f6b1c5ec575f9140a1048c8f281ccfa70625607235ffe1297b7`
+
+- 패치 대상 | Persona 2 - Tsumi - Innocent Sin (Japan) (Rev 1), 단일 트랙 BIN/CUE
+
+## 준비물과 적용 방법
+
+일본판 Rev 1의 BIN 파일이 필요합니다. 한 트랙으로 된 BIN/CUE 구성이고 CRC32는 9293194D입니다. 다른 판본과 이미 패치한 파일에는 적용되지 않습니다. 적용기가 파일 이름 대신 내용을 검사해서 맞지 않으면 안내 문구를 띄웁니다.
+
+1. 아래 파일을 받아 새 폴더에 압축을 풉니다.
+2. 한글패치 적용기.html 을 PC의 Chrome이나 Edge에서 엽니다.
+3. 일본판 원본 BIN을 고르고 한글 패치 적용 을 누릅니다.
+4. 완성된 BIN 저장 과 실행용 CUE 저장 을 눌러 같은 폴더에 저장합니다. 파일 이름은 바꾸지 않습니다.
+5. 저장한 CUE를 에뮬레이터에서 엽니다.
+
+원본 BIN을 고르고 적용을 마친 한글패치 적용기
+
+![안내 화면](https://lh3.googleusercontent.com/d/1nlRf8f74Vufuk51ZQCXobo9rjIDOybms=s0)
+
+적용기는 파일을 인터넷으로 보내지 않고 원본도 덮어쓰지 않습니다. 브라우저 메모리가 부족하면 다른 프로그램을 닫고 다시 시도하거나 압축 파일에 든 apply_patch.py를 쓰면 됩니다. 이 방법에는 Python 3.11 이상과 xdelta3가 따로 필요합니다.
+
+에뮬레이터의 강제 저장 파일도 패치 전에 만든 것은 쓰지 않습니다.
+
+## 적용이 안 될 때
+
+판본이 맞지 않는다는 안내가 나오면 CUE가 아니라 BIN을 골랐는지, 일본판 Rev 1이 맞는지 봅니다. 압축 파일 안의 읽어주세요.txt에 원본과 결과 파일의 해시가 적혀 있습니다. 원래대로 돌아가려면 보관해 둔 일본판 CUE를 실행하면 됩니다.
+
+번역·패치: 미지23 글꼴: Galmuri(OFL) 적용기: RomPatcher.js · Marc Robledo
+
+패치 파일만 포함하며 원본 게임은 제공하지 않습니다.
+
+배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
