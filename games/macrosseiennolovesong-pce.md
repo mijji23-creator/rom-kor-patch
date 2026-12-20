@@ -41,3 +41,10 @@ SHA-256: `3521aaff1ce7833842b5cc740b2d56b04f74695b620e5ebf9a6413df5b7b70c2`
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+- 기종·장르 | PC엔진 SUPER CD-ROM²(PCE) / 턴제 전략 시뮬레이션
+
+PC엔진 SUPER CD-ROM²로 나온 초시공요새 마크로스 영원의 러브송(超時空要塞マクロス 永遠のラヴソング, Choujikuu Yousai Macross: Eien no Love Song)의 한글패치입니다.
