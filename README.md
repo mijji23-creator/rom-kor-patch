@@ -177,7 +177,7 @@
 | [신 귀신섬 전편 (Heisei Shin Onigashima Zenpen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimazenpen-sfc-v1.2) | v1.2 | 476.71 KiB |
 | [신 귀신섬 후편 (Heisei Shin Onigashima Kouhen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimakouhen-sfc-v1.2) | v1.2 | 366.99 KiB |
 | [신 모모타로 전설 (Shin Momotarou Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmomotaro-sfc-v1.0) | v1.0 | 734.68 KiB |
-| [신성기 오딧세리아 (Shinseiki Odysselya)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinseikiodysselya-sfc-v1.0) | v1.0 | 493.55 KiB |
+| [신성기 오딧세리아 (Shinseiki (Odysselya)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinseikiodysselya-sfc-v1.1) | v1.1 | 493.53 KiB |
 | [아레사 (ARETHA)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-sfc-v1.3) | v1.3 | 787.70 KiB |
 | [아레사2 아레사Ⅱ 아리엘의 신비한 여행 (Aretha II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-ii-sfc-v1.0) | v1.0 | 761.14 KiB |
 | [아쿠스 스피리츠 (Arcus Spirits)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/arcusspirits-sfc-v1.0) | v1.0 | 166.43 KiB |
