@@ -51,3 +51,10 @@ SHA-256: `91f14c315b5b7cebb42151b2599e4e3ccead6ec31001868ed1fc68d92d1461b0`
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+![라스트 바이블 스페셜 한글 패치 별도 설치 없이 사용하는 오프라인 한글 패처  별도 설치 없이 사용하는 오프라인 한글 패처](https://lh3.googleusercontent.com/d/1VpQMcBF-KOEyLDqDKNKQF1up02lgllGI)
+
+이 패치는 원본 게임과 별도로 적용하는 비공식 한글화 자료입니다.
