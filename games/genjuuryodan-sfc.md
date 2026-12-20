@@ -43,3 +43,8 @@ SHA-256: `44baea53d0a0f4a6c238d2a9fb93009eb3fc54f1fcbd868a443ef31a2b39b1e9`
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+Mesen과 Snes9x에서 부팅과 화면 표시를 확인했습니다.
