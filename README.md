@@ -121,7 +121,7 @@
 | [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.7) | v1.7 | 118.06 MiB |
 | [파이팅 일루전 K-1 GP 2000 (Fighting Illusion K-1 GP 2000)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/k1gp2000-ps1-v1.0) | v1.0 | 6.55 MiB |
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.0) | v1.0 | 27.56 MiB |
-| [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.1) | v1.1 | 24.56 MiB |
+| [페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.2) | v1.2 | 24.55 MiB |
 | [프론트 미션 1st (Front Mission 1st)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission1st-ps1-final) | Final | 1.49 MiB |
 | [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.0) | v2.0 | 23.77 MiB |
 
