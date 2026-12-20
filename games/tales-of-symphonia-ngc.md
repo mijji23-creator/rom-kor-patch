@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ngc-tales-of-symphonia.html) |
 | 실제 파일명 | `Tales_of_Symphonia_NGC_KoreanPatch_v1.4.zip` |
 | 표시 이름 | `Tales_of_Symphonia_NGC_한글패치_v1.4.zip` |
-| 파일 크기 | 719.67 MiB (754,632,169 bytes) |
+| 파일 크기 | 8.27 MiB (8,674,655 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`234d41a1d8f94c87c402f196570835a4df61c50b25f2f88d9d74f14489aa01a9`
+`ef676b0f169136880615b5f555baacf0933c7656ba1cbd3b8ad986b77351e1eb`
 
 </details>
 
@@ -118,6 +118,8 @@ Chrome 또는 Edge에서 한글패치 적용기.html 을 엽니다. 파일 저�
 디스크 2 원본과 disc2.vcdiff도 같은 순서로 적용합니다. 두 한글 ISO를 함께 게임 목록에 넣습니다.
 
 원본과 같은 번호의 패치를 선택합니다.
+
+적용에는 디스크당 약 5~10분이 걸립니다. 맵 데이터를 이 컴퓨터에서 다시 압축하는 과정이므로 완료 메시지가 나올 때까지 기다려 주십시오.
 
 Dolphin에서 새 게임 설정과 초반 대사, 스킷, 게임 내 저장과 불러오기, 디스크 교체를 확인했습니다.
 

@@ -102,7 +102,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [테일즈 오브 심포니아 (Tales of Symphonia)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/tales-of-symphonia-ngc-v1.4) | v1.4 | 719.67 MiB |
+| [테일즈 오브 심포니아 (Tales of Symphonia)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/tales-of-symphonia-ngc-v1.4) | v1.4 | 8.27 MiB |
 
 ## PCE
 
