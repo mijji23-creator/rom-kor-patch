@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-shin-momotarou-densetsu-korean-patch.html) |
 | 실제 파일명 | `ShinMomotaro_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `ShinMomotaro_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 734.68 KiB (752,312 bytes) |
+| 파일 크기 | 734.67 KiB (752,298 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`b912b26cf5dd1fe5e0739b4ece7a2e13d2be310ed4e0bd5be3009d91261eacd6`
+`dcf80535b2074cae02a1f2771cf0d8fe1574d49f696cd1d871614198a417d212`
 
 </details>
 

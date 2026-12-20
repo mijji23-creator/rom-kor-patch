@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ss-lunar-silver-star-story-complete.html) |
 | 실제 파일명 | `LunarSilverStarStoryComplete_SS_KoreanPatch_Final.zip` |
 | 표시 이름 | `LunarSilverStarStoryComplete_SS_한글패치_Final.zip` |
-| 파일 크기 | 60.42 MiB (63,357,660 bytes) |
+| 파일 크기 | 60.44 MiB (63,378,215 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`563cd37c6c2dc6d26ebc7957abc2497961cbbdf435cd89fee345541267edab35`
+`a291a92f400ca2dd677990116f47b5a2963f2b11c022750687ded9ae296d1118`
 
 </details>
 

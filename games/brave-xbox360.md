@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/xbox360-brave-video-game-360.html) |
 | 실제 파일명 | `Brave_XBOX360_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Brave_XBOX360_한글패치_v1.0.zip` |
-| 파일 크기 | 8.12 MiB (8,510,202 bytes) |
+| 파일 크기 | 8.12 MiB (8,510,246 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`1100509f4e764a7483399a32aa6fa9fcb19d24faf81650598da41079bd11ad37`
+`d4fdef09debf9024eb034d4043510578973071f4499a03804145ac2e2ab48483`
 
 </details>
 
@@ -79,7 +79,7 @@ Linux용 Xenia Canary와 Vulkan, 내부 렌더링 2배 환경에서 검수했습
 
 ## 오류 제보
 
-게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+문의·오류 제보: 블로그 https://rom-kor-patch.blogspot.com/ 댓글로 게임명, 문제 상황, 사용 버전을 남겨 주세요.
 
 
 ## 추가 적용 안내
