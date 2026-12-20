@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `SD Hiryuu no Ken (J).smc` | 2,097,152 bytes (2.00 MiB) | CRC32 `323438EB` | No-Intro 검색명: SD Hiryuu no Ken (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 변경 사항
 
 대사와 설명, 메뉴 및 그림 글자의 한국어 번역을 추가한 첫 배포입니다. 한글 타이틀과 토너먼트 이름표, 일시정지 문구, 무대 간판을 포함합니다. 원본 확인 기능이 있는 오프라인 HTML 적용기와 BPS 패치, 사용 안내, 글꼴 라이선스를 함께 넣었습니다.

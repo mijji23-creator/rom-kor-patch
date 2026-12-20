@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Tokimeki Memorial - Densetsu no Ki no Shita de (Japan) (Rev 1).sfc` | 4,194,304 bytes (4.00 MiB) | CRC32 `AE9F3602` | Rev 1. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본판 4MB 롬 (헤더 있는 롬용 패치도 들어 있음)

@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Grandia II (Japan).chd` | 871,784,911 bytes (831.40 MiB) | SHA-256 `09ecbf3242a2357da0819d4d5230029f5dabcfcd773c59949ff4c1b5dac76538` | 일본판 CHD |
+| `grandia203.bin` | 1,185,760,800 bytes (1.10 GiB) | SHA-1 `86266f9d8895db524b4c0434813491e34c654922` | CHD 추출 GDI 트랙 3, 작업 당시 이름. 오프라인 적용기 입력 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 드림캐스트 일본판 T-4503M V1.001 · Grandia II (Japan) CHD/GDI

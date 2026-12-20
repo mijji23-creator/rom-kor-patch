@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Mighty Switch Force! (USA) (eShop).3ds` | 536,870,912 bytes (512.00 MiB) | SHA-256 `d2bc5c91b325d8f593efe42392ff3794e27a17f6e500070abf9c389f6f4c6b2d` | 북미판 eShop 원본, LayeredFS 사용 가능 |
+| `msf.Main.ncch` | 235,401,216 bytes (224.50 MiB) | SHA-256 `1402adef99003915ddedfbfd738919562e97b5fea233e14f1f5029d8a47282a0` | 복호화 본편, 방법 2 기준 원본 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 미국 eShop판 · CTR-N-JMFE 적용기 입력: 본편 CXI/NCCH 또는 3DS 파일

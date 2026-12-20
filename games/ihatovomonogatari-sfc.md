@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Ihatovo Monogatari (Japan) [원본-C588CD17].sfc` | 1,048,576 bytes (1.00 MiB) | CRC32 `C588CD17` | No-Intro 검색명: Ihatovo Monogatari (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 ### 수정 전 1.0 파일에서 업데이트할 때

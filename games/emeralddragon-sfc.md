@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Emerald Dragon (J).smc` | 2,097,152 bytes (2.00 MiB) | CRC32 `9D0F5F98` | No-Intro 검색명: Emerald Dragon (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 일본판 SFC 롬의 이야기 대사와 지역 안내, 아이템·장비 명칭, 메뉴, 전투 메시지와 엔딩 크레딧을 한국어로 옮겼습니다.

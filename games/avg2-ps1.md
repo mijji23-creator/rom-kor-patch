@@ -25,6 +25,20 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Advanced V.G. 2 (Japan) (Track 1).bin` | 567,688,128 bytes (541.39 MiB) | CRC32 `7AFDC65D` | 패치 대상인 데이터 트랙 |
+| `Advanced V.G. 2 (Japan) (Track 2).bin` | 58,668,288 bytes (55.95 MiB) | CRC32 `F9C23D68` | 원본 오디오 트랙 보존. 작업 기록의 MD5 34602d39a3a7e092731a25cf08b0876f와 Redump 계열 메타데이터 일치 |
+| `Advanced V.G. 2 (Japan).cue` | 216 bytes (216 B) | MD5 `070dff10ad7e5e1341d457425d048ca6` | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본판 SLPS-01318, 2트랙 bin/cue

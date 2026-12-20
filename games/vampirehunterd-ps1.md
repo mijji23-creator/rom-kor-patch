@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Vampire Hunter D (Japan) (Rev 1).bin` | 552,362,496 bytes (526.77 MiB) | CRC32 `5BD215C4` | 일본판 Rev 1 |
+| `Vampire Hunter D (Japan) (Rev 1).cue` | 98 bytes (98 B) |  | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | Vampire Hunter D (Japan) (Rev 1), 단일 트랙 BIN/CUE

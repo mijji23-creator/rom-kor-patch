@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Super Chinese World 3 (J).smc` | 1,572,864 bytes (1.50 MiB) | CRC32 `758A0322` | No-Intro 검색명: Super Chinese World 3 - Chou Jigen Daisakusen (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 준비물과 적용 방법
 
 일본판 슈퍼 차이니즈 월드 3 원본 파일과 아래의 한글패치 ZIP이 필요합니다. ZIP을 풀면 인터넷 없이 브라우저에서 여는 HTML 적용기와 BPS 패치가 나옵니다. 적용기가 원본 파일을 확인하고 한글판을 새 파일로 저장하므로, 저장 위치에 원본을 그대로 둘 수 있습니다. 이미 BPS 적용 도구를 사용하고 있다면 함께 들어 있는 BPS 파일을 선택해도 됩니다.

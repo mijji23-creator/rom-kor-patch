@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Majin Tensei II - Spiral Nemesis (Japan).sfc` | 3,145,728 bytes (3.00 MiB) | CRC32 `31B2B1B4` | 실제 작업 파일명: mt2_31b2b1b4.sfc. 작업 파일명. 동봉 전용 BPS. |
+| `mt2.sfc` | 3,145,728 bytes (3.00 MiB) | CRC32 `E0976A14` | 작업 파일명. 별도 지원 덤프(일반 BPS). 원본 마신전생2(J).smc는 헤더 포함 3,146,240바이트. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본판 Majin Tensei II - Spiral Nemesis (Japan), 3MB 롬 (헤더 있는 롬용 패치도 들어 있음)

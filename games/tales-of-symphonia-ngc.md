@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Tales of Symphonia (Disc 1).iso` | 1,385,263,104 bytes (1.29 GiB) | CRC32 `0943D08B` | 일본판 GTOJAF Rev 0, 작업 당시 NKit ISO. 일반 ISO 1459978240바이트도 지원 |
+| `Tales of Symphonia (Disc 2).iso` | 1,408,448,512 bytes (1.31 GiB) | CRC32 `072D9D7C` | 일본판 GTOJAF Rev 0, 작업 당시 NKit ISO. 일반 ISO 1459978240바이트도 지원 |
+
+<!-- krpatch-original-files:end -->
+
 ## 이전 업데이트 — 글꼴 정렬·미번역 및 번역 품질 개선
 
 2026년 11월 10일 업데이트입니다.

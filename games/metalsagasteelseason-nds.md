@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Metal Saga - Hagane no Kisetsu (Japan).nds` | 67,108,864 bytes (64.00 MiB) | CRC32 `09D9E5F1` | 실제 작업 파일명 metalsaga.nds, 검색용 No-Intro 판명과 CRC32 일치 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본판 롬 (게임 코드 AMSJ)

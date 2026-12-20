@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Zanma_Chouougi_Valhollian_JAP.bin` | 508,925,760 bytes (485.35 MiB) | MD5 `6b546ae807228343c04ad4a95a52fc78` | 일본판 단일 BIN |
+| `Zanma_Chouougi_Valhollian_JAP.cue` | 1,120 bytes (1.09 KiB) |  | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 세가 새턴 일본판 T-38201G V1.004 · 단일 BIN/CUE(데이터 1트랙 + 오디오 25트랙)

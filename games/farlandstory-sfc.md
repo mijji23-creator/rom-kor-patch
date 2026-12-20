@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Farland Story (J).smc` | 2,097,152 bytes (2.00 MiB) | CRC32 `0ED3DCF2` | No-Intro 검색명: Farland Story (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 일본판 원본을 갖고 있다면 동봉된 HTML 적용기로 새 SFC 파일을 만들어 실행하면 됩니다.

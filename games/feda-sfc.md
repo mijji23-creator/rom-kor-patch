@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Feda - The Emblem of Justice (J).smc` | 2,621,440 bytes (2.50 MiB) | CRC32 `EDA70F8A` | No-Intro 검색명: Feda - The Emblem of Justice (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본어판 원본 롬(헤더 없는 2.5MB 파일)

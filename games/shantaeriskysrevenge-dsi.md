@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Shantae - Riskys Revenge (USA).zip` | 6,971,241 bytes (6.65 MiB) | CRC32 `33A5D6E4` | 미국판 DSiWare KS3E. ZIP 그대로 선택 가능 |
+| `00000001` | 16,728,064 bytes (15.95 MiB) | CRC32 `D479B709` | 위 ZIP 내부 게임 본체. 원본 롬으로 직접 선택 가능 |
+
+<!-- krpatch-original-files:end -->
+
 ## 변경 내역
 
 대사와 메뉴, 아이템 설명, 크레딧 번역 및 주요 그림 글자 한글화를 적용했습니다.

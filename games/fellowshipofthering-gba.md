@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Lord of the Rings, The - The Fellowship of the Ring (USA).gba` | 8,388,608 bytes (8.00 MiB) | CRC32 `EE0C58BC` |  |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 타이틀은 ROM 안에 따로 들어 있는 원래의 무문자 배경에 금색 한글 로고를 얹었습니다.

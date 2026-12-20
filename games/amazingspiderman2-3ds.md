@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Amazing Spider-Man 2 The (USA).cia` | 877,831,168 bytes (837.17 MiB) | CRC32 `8CCCC410` | 북미판 CTR-P-AXYE, Title ID 00040000000F4800, TMD 버전 0. LayeredFS 적용 가능 |
+| `main.cxi` | 877,715,456 bytes (837.05 MiB) | CRC32 `E9B8F071` | 위 CIA에서 복호화한 본편, 방법 2 기준 원본 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 북미판 CTR-P-AXYE / 00040000000F4800

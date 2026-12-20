@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Lunar_Silver_Star_Story_Complete_JAP.bin` | 602,502,432 bytes (574.59 MiB) | SHA-256 `f05d1ee55f3b922940bd0b1bb93911e98423d025db21255784b1eae21231963e` | 일본판 완전판 단일 BIN |
+| `Lunar_Silver_Star_Story_Complete_JAP.cue` | 295 bytes (295 B) |  | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 게임 패키지에 같은 이름이 적혀 있어도 디스크 번호는 다를 수 있으므로 적용 전 원본 식별자를 확인해 주십시오.

@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Front Mission 1st (Japan).bin` | 94,639,776 bytes (90.26 MiB) | CRC32 `15581A1E` | 일본판 BIN |
+| `Front Mission 1st (Japan).cue` | 91 bytes (91 B) |  | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | Front Mission 1st (Japan), 단일 트랙 BIN/CUE

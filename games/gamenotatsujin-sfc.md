@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Game no Tatsujin (J).smc` | 2,097,152 bytes (2.00 MiB) | CRC32 `A3203356` | No-Intro 검색명: Game no Tatsujin (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 준비물과 적용 방법
 
 사용할 원본은 슈퍼패미컴용 Game no Tatsujin 일본 초판입니다. 헤더 없는 원본은 2,097,152바이트이며 CRC32는 A3203356 입니다. 압축 파일에는 오프라인 한글패치 적용기, BPS 패치, 읽어주세요 파일이 들어 있습니다.

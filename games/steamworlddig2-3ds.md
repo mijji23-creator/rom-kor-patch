@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `SteamWorld Dig 2 (USA) (eShop).cia` | 170,506,560 bytes (162.61 MiB) | SHA-256 `f64bb7e63bf7a0cec30cd3fc682f637465a244305014a179fc1b2d9818c230f0` | 북미판 eShop, LayeredFS 사용 가능 |
+| `steamworld-dig-2.0.ncch` | 170,446,848 bytes (162.55 MiB) | SHA-256 `9e9e9949364a0673f9b105b8edc7c35d4d30abbdfe34b6ec0bfa7314a740e9f7` | 복호화 본편, 방법 2 기준 원본 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 미국 eShop판 · CTR-N-KW4E Title ID 00040000001B2D00

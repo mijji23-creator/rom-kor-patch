@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Super Gomoku Narabe - Renju (J).smc` | 524,288 bytes (512.00 KiB) | CRC32 `5621000D` | No-Intro 검색명: Super Gomoku Narabe - Renju (Japan).sfc. |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 헤더 없는 원본은 524,288바이트이며 CRC32는 5621000D 입니다.

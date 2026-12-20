@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Gaia Master Kessen! Seikiou Densetsu (JAP).chd` | 288,955,750 bytes (275.57 MiB) | SHA-256 `3933801dbedf6f2ea60fe8bb6332d4c0832d7fd757e1f1b7e4c4b0b25c02c72c` | 일본판 CHD |
+| `gaia03.bin` | 1,185,760,800 bytes (1.10 GiB) | SHA-1 `e551c26058ef1ad290ca4fe09c8e9e2ecdb9980d` | CHD 추출 GDI 트랙 3, 작업 당시 이름. GDI 사용 시 해당 트랙 내용 확인 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 드림캐스트 일본판 T-1212M V1.002 · Gaia Master Kessen! Seikiou Densetsu (Japan) CHD/GDI

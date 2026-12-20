@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Wing_Commander_USA.bin` | 404,177,264 bytes (385.45 MiB) | CRC32 `00E9A4A3` | 미국판 단일 BIN |
+| `Wing_Commander_USA.cue` | 376 bytes (376 B) |  | 디스크 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 세가 CD 미국판의 원본 BIN 파일 하나를 준비합니다. 원본 BIN의 크기는 404,177,264바이트이고 CRC32는 00E9A4A3 입니다. ZIP의 압축을 푼 뒤 한글패치 적용기.html 을 웹 브라우저에서 엽니다. 적용기에는 원본 BIN과 패치 파일을 각각 선택하는 칸이 있습니다. 두 번째 칸에는 같은 ZIP에 있는 .xdelta 파일을 넣습니다. 원본 CUE는 적용기 입력으로 선택할 필요가 없습니다.

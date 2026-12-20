@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Megaten Gaiden - Last Bible Special (Japan) [T-En by MrRichard999 & SSTranslations & Tom v1.02] [n].gg` | 524,288 bytes (512.00 KiB) | CRC32 `1C839FFC` | 영문 선행 번역 일반판. 원본 ZIP명: Megaten Gaiden - Last Bible Special (Japan) (T-En by MrRichard999 and SSTranslations and Tom v1.02) (n).zip (318921 bytes) |
+| `Megaten Gaiden - Last Bible Special (Japan) [T-En by MrRichard999 & SSTranslations & Tom v1.02] [n] [Modded].gg` | 524,288 bytes (512.00 KiB) | CRC32 `B4DA1DA8` | 영문 선행 번역 Modded판. 원본 ZIP명: Megaten Gaiden - Last Bible Special (Japan) (T-En by MrRichard999 and SSTranslations and Tom v1.02) (n) (Modded).zip (318932 bytes) |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 영문 패치가 적용된 일반판 및 Modded판

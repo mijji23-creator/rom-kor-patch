@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Lord of the Rings, The - Nakatsukuni Daisanki (Japan).gba` | 16,777,216 bytes (16.00 MiB) | CRC32 `CF0534F8` |  |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 압축된 파일을 준비했다면 먼저 압축을 풀어 .gba 파일을 꺼냅니다.

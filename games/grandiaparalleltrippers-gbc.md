@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Grandia - Parallel Trippers (Japan).gbc` | 4,194,304 bytes (4.00 MiB) | CRC32 `23223670` |  |
+
+<!-- krpatch-original-files:end -->
+
 ## 변경 내역
 
 대사와 메뉴, 카드·아이템 설명, 전투 메시지, 타이틀과 엔딩 크레딧 번역 및 메뉴 그림 글자 한글화를 적용했습니다.

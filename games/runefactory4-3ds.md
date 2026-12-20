@@ -25,6 +25,18 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Rune Factory 4.3ds` | 1,494,643,200 bytes (1.39 GiB) | SHA-256 `0de0244d03790e76169d19b6fff76f50bc579eaf0a369ea7b87e231841466c8f` | 일본판, 작업 시작 당시 파일명. 보관 파일명 Rune Factory 4 (Japan) [original-0de0244d].3ds. LayeredFS 권장, 방법 2는 배포 manifest와 일치해야 함 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 아래에 적힌 일본판 원본 파일에 바로 적용합니다.

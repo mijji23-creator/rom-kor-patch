@@ -25,6 +25,21 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Lunar_2_Eternal_Blue_Disc-1_JAP.bin` | 657,543,936 bytes (627.08 MiB) | SHA-256 `3471716aa8fe1031410a259a371a6e91140fbdd4fa5449a5d81a2d10b3f03dd5` | 일본판 Disc 1 |
+| `Lunar_2_Eternal_Blue_Disc-1_JAP.cue` | 138 bytes (138 B) |  | Disc 1 구성 정보 |
+| `Lunar_2_Eternal_Blue_Disc-2_JAP.bin` | 662,788,896 bytes (632.08 MiB) | SHA-256 `acead6eeb77b5bfb1d0d7372abba8f19a1b5d7e2234405d139a3e703636d8929` | 일본판 Disc 2 |
+| `Lunar_2_Eternal_Blue_Disc-2_JAP.cue` | 138 bytes (138 B) |  | Disc 2 구성 정보 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 세가 새턴 일본판 T-27906G · 두 디스크 · 단일 BIN/CUE 덤프

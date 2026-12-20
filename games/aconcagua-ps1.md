@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Aconcagua (Japan) (Disc 1).bin` | 665,006,832 bytes (634.20 MiB) | SHA-256 `c130bb563cd5758055344e5f641155d1d39087392f13d23510b8e71306cafe25` | 일본판 SCPS-10131, 단일 트랙 BIN/CUE |
+| `Aconcagua (Japan) (Disc 2).bin` | 725,476,752 bytes (691.87 MiB) | SHA-256 `0b2b5448d30d2c7c37a68208f7bc75527de752a2cae7450bca33403b368d6775` | 일본판 SCPS-10132, 단일 트랙 BIN/CUE. 기존 CUE 사용 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 안내
 
 - 패치 대상 | 일본판 SCPS-10131 / SCPS-10132, Disc 1·2

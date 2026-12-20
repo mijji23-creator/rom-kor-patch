@@ -25,6 +25,19 @@
 
 <!-- krpatch-release-info:end -->
 
+<!-- krpatch-original-files:start -->
+
+## 지원 원본 파일
+
+패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
+
+| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
+| --- | ---: | --- | --- |
+| `Mighty Switch Force! 2 (USA) (eShop).3ds` | 134,217,728 bytes (128.00 MiB) | CRC32 `22B84361` | 북미판 eShop 원본, LayeredFS 사용 가능 |
+| `msf2.Main.ncch` | 39,813,120 bytes (37.97 MiB) | SHA-256 `57d38c5aa840335bcb6600f15b2b57d5bcc84bc136d974d0901c0f4ce9b66b78` | 복호화 본편, 방법 2 기준 원본 |
+
+<!-- krpatch-original-files:end -->
+
 ## 패치 준비물과 적용 방법
 
 북미 eShop판 Mighty Switch Force! 2 (USA) (eShop) 을 준비합니다. 게임 제품 코드는 CTR-N-JMGE 이며 이 배포본은 별도 Rev 표기가 없는 판을 기준으로 만들었습니다. 패치 방법은 두 가지입니다. 원본 파일의 종류와 상관없이 쓸 수 있는 LayeredFS 방식 을 먼저 권장합니다. 한국어 글꼴은 패치 파일에 들어 있어 따로 설치할 글꼴이 없습니다.
