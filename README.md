@@ -161,7 +161,7 @@
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.4) | v1.4 | 275.99 KiB |
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
-| [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 646.55 KiB |
+| [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 646.88 KiB |
 | [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.0) | v1.0 | 342.08 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
 | [사이버 나이트 (Cyber Knight)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknight-sfc-v1.0) | v1.0 | 178.45 KiB |
@@ -176,7 +176,7 @@
 | [슈퍼 패미컴 워즈 (Super Famicom Wars)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/superfamicomwars-sfc-v1.0) | v1.0 | 383.19 KiB |
 | [신 귀신섬 전편 (Heisei Shin Onigashima Zenpen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimazenpen-sfc-v1.2) | v1.2 | 476.71 KiB |
 | [신 귀신섬 후편 (Heisei Shin Onigashima Kouhen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimakouhen-sfc-v1.2) | v1.2 | 366.99 KiB |
-| [신 모모타로 전설 (Shin Momotarou Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmomotaro-sfc-v1.0) | v1.0 | 734.68 KiB |
+| [신 모모타로 전설 (Shin Momotarou Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmomotaro-sfc-v1.0) | v1.0 | 734.67 KiB |
 | [신성기 오딧세리아 (Shinseiki Odysselya)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinseikiodysselya-sfc-v1.1) | v1.1 | 493.53 KiB |
 | [아레사 (ARETHA)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-sfc-v1.3) | v1.3 | 787.70 KiB |
 | [아레사2 아레사Ⅱ 아리엘의 신비한 여행 (Aretha II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-ii-sfc-v1.0) | v1.0 | 761.14 KiB |
@@ -206,7 +206,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [루나 실버스타 스토리 컴플리트 (Lunar Silver Star Story Complete)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lunarsilverstarstorycomplete-ss-final) | Final | 60.42 MiB |
+| [루나 실버스타 스토리 컴플리트 (Lunar Silver Star Story Complete)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lunarsilverstarstorycomplete-ss-final) | Final | 60.44 MiB |
 | [루나2 이터널 블루 (Lunar2 Eternal Blue)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lunar2-ss-v1.2) | v1.2 | 8.30 MiB |
 | [솔로 크라이시스 (Solo Crisis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/solo-crisis-ss-v1.0) | v1.0 | 12.33 MiB |
 | [참마초오의 발홀리언 (Valhollian)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/valhollian-ss-v1.0) | v1.0 | 1.23 MiB |
