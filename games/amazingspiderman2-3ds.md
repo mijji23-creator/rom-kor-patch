@@ -1,4 +1,4 @@
-# 3DS 어메이징 스파이더맨 2 (The (Amazing Spider-Man 2) 한글패치
+# 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치
 
 <!-- krpatch-release-info:start -->
 
@@ -8,7 +8,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | 3DS 어메이징 스파이더맨 2 (The (Amazing Spider-Man 2) 한글패치 |
+| 게임 | 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
