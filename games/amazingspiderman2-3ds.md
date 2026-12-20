@@ -1,48 +1,40 @@
-# 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치
+# 3DS 어메이징 스파이더맨 2 (The (Amazing Spider-Man 2) 한글패치
 
 <!-- krpatch-release-info:start -->
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/amazingspiderman2-3ds-v1.1/AmazingSpiderMan2_3DS_KoreanPatch_v1.1.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/amazingspiderman2-3ds-v1.2/AmazingSpiderMan2_3DS_KoreanPatch_v1.2.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치 |
-| 버전 | v1.1 |
+| 게임 | 3DS 어메이징 스파이더맨 2 (The (Amazing Spider-Man 2) 한글패치 |
+| 버전 | v1.2 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
-| 실제 파일명 | `AmazingSpiderMan2_3DS_KoreanPatch_v1.1.zip` |
-| 표시 이름 | `AmazingSpiderMan2_3DS_한글패치_v1.1.zip` |
-| 파일 크기 | 41.10 MiB (43,100,617 bytes) |
+| 실제 파일명 | `AmazingSpiderMan2_3DS_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `AmazingSpiderMan2_3DS_한글패치_v1.2.zip` |
+| 파일 크기 | 41.10 MiB (43,100,721 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`d521273c408efe8177e8eec2abeed301d695643ec284cc07fc9060366a350416`
+`38cc18788c2216367e0f4c90525abbf458eaba7aef7e0082ba84edfc46ae38ed`
 
 </details>
 
 <!-- krpatch-release-info:end -->
-
-<!-- krpatch-original-files:start -->
-
-## 지원 원본 파일
-
-패치 제작에 사용했거나 지원을 확인한 기준 파일입니다. 이름과 크기, 기재된 체크섬을 대조해 판본을 확인하십시오.
-
-| 파일 이름 | 정확한 크기 | 원본 식별 정보 | 비고 |
-| --- | ---: | --- | --- |
-| `Amazing Spider-Man 2 The (USA).cia` | 877,831,168 bytes (837.17 MiB) | CRC32 `8CCCC410` | 북미판 CTR-P-AXYE, Title ID 00040000000F4800, TMD 버전 0. LayeredFS 적용 가능 |
-| `main.cxi` | 877,715,456 bytes (837.05 MiB) | CRC32 `E9B8F071` | 위 CIA의 본편, 방법 2 기준 원본 |
-
-<!-- krpatch-original-files:end -->
 
 ## 패치 안내
 
 - 패치 대상 | 북미판 CTR-P-AXYE / 00040000000F4800
 
 영상과 음성은 원본을 사용합니다.
+
+## 변경 내역
+
+- 2026-12-20 (v1.2): 인물 이름 표기 통일 (목표 문구의 "애티카"를 "캐러딘"으로 수정)
+- 2026-12-06 (v1.1): 원본 파일의 종류와 상관없이 적용되는 LayeredFS 방식 추가
 
 ## 준비물과 패치 방법
 
@@ -97,3 +89,11 @@ LayeredFS 폴더를 넣었는데 영어로 나옵니다. 폴더 이름이 000400
 ## 추가 적용 안내
 
 사용한 Noto Sans KR 글꼴의 라이선스는 ZIP의 OFL.txt에 담았습니다.
+
+## 수정 내역
+
+2026-12-20 · v1.2 · 목표 문구의 인물 이름 표기 통일(애티카 → 캐러딘)
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
