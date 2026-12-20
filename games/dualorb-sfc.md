@@ -49,3 +49,8 @@ SHA-256: `18c5572f20b739b252ed76ac079a3d630a1332a0f7fbd5c6653ea486ffc7d8a3`
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+![한글화 화면  동봉한 한글패치 적용기](https://lh3.googleusercontent.com/d/13R5bEQ0_GMMD9BJU9I9-yHAH0UwOkOiT)
