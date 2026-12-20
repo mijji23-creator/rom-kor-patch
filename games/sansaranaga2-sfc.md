@@ -31,3 +31,8 @@ BPS·IPS 패치 파일도 함께 넣어 두었습니다. 평소 쓰시던 패치
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+
+## 추가 적용 안내
+
+![산사라 나가 2 한글패치 패치하기.html에서 패치를 적용한 화면  패치하기.html에서 패치를 적용한 화면](https://lh3.googleusercontent.com/d/18wUy74h0CqfuOfRY2IULInxktOr9TzIX)
