@@ -19,7 +19,7 @@
 | [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 1.01 MiB |
 | [스팀월드 디그 (SteamWorld Dig)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig-3ds-v1.1) | v1.1 | 29.64 MiB |
 | [스팀월드 디그 2 (SteamWorld Dig 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig2-3ds-v1.1) | v1.1 | 8.31 MiB |
-| [어메이징 스파이더맨 2 (The (Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 41.10 MiB |
+| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 41.10 MiB |
 
 ## DC
 
@@ -121,9 +121,9 @@
 | [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.7) | v1.7 | 118.06 MiB |
 | [파이팅 일루전 K-1 GP 2000 (Fighting Illusion K-1 GP 2000)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/k1gp2000-ps1-v1.0) | v1.0 | 6.55 MiB |
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.0) | v1.0 | 27.56 MiB |
-| [페르소나 2 죄 (Innocent (Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.2) | v1.2 | 24.55 MiB |
+| [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.2) | v1.2 | 24.55 MiB |
 | [프론트 미션 1st (Front Mission 1st)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission1st-ps1-final) | Final | 1.49 MiB |
-| [프론트 미션 2 (Front (Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.1) | v2.1 | 23.77 MiB |
+| [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.1) | v2.1 | 23.77 MiB |
 
 ## PS2
 
@@ -161,7 +161,7 @@
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.4) | v1.4 | 275.99 KiB |
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
-| [미스틱 아크 (Mystic (Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 644.93 KiB |
+| [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 644.93 KiB |
 | [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.0) | v1.0 | 342.08 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
 | [사이버 나이트 (Cyber Knight)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknight-sfc-v1.0) | v1.0 | 178.45 KiB |
@@ -177,7 +177,7 @@
 | [신 귀신섬 전편 (Heisei Shin Onigashima Zenpen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimazenpen-sfc-v1.2) | v1.2 | 476.71 KiB |
 | [신 귀신섬 후편 (Heisei Shin Onigashima Kouhen)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinonigashimakouhen-sfc-v1.2) | v1.2 | 366.99 KiB |
 | [신 모모타로 전설 (Shin Momotarou Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmomotaro-sfc-v1.0) | v1.0 | 734.68 KiB |
-| [신성기 오딧세리아 (Shinseiki (Odysselya)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinseikiodysselya-sfc-v1.1) | v1.1 | 493.53 KiB |
+| [신성기 오딧세리아 (Shinseiki Odysselya)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinseikiodysselya-sfc-v1.1) | v1.1 | 493.53 KiB |
 | [아레사 (ARETHA)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-sfc-v1.3) | v1.3 | 787.70 KiB |
 | [아레사2 아레사Ⅱ 아리엘의 신비한 여행 (Aretha II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-ii-sfc-v1.0) | v1.0 | 761.14 KiB |
 | [아쿠스 스피리츠 (Arcus Spirits)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/arcusspirits-sfc-v1.0) | v1.0 | 166.43 KiB |
