@@ -1,4 +1,4 @@
-# SFC 미스틱 아크 (Mystic (Ark) 한글패치
+# SFC 미스틱 아크 (Mystic Ark) 한글패치
 
 <!-- krpatch-release-info:start -->
 
@@ -8,7 +8,7 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | SFC 미스틱 아크 (Mystic (Ark) 한글패치 |
+| 게임 | SFC 미스틱 아크 (Mystic Ark) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-mystic-ark.html) |
