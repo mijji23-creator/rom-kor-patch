@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-mystic-ark.html) |
 | 실제 파일명 | `MysticArk_SFC_KoreanPatch_Final.zip` |
 | 표시 이름 | `MysticArk_SFC_한글패치_Final.zip` |
-| 파일 크기 | 644.59 KiB (660,059 bytes) |
+| 파일 크기 | 644.81 KiB (660,287 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`f63ec507e24b7539f7cf2174c7756f9c2a2e48697d75b9eb7afb47c8f0a1c747`
+`3e3482031e7c0b28d67291733a4003a8bca856ffd0a4bce4136670c237695e8d`
 
 </details>
 
@@ -75,7 +75,7 @@
 
 ## 수정 내역
 
-2026-12-20 · Final · 대사 글꼴에서 「야」「냐」「갸」「샤」 등 ㅑ 글자가 「아」「나」「가」「사」처럼 보이던 문제를 고쳤습니다.
+2026-12-20 · Final · 대사 글꼴에서 「야」「냐」「갸」 등 ㅑ 글자와 「얘」「걔」「예」「계」「향」이 「아」「애」「에」「항」처럼 보이던 문제를 고쳤습니다.
 
 ## 오류 제보
 
