@@ -1,4 +1,4 @@
-# SFC 미스틱 아크 (Mystic Ark) 한글패치
+# SFC 미스틱 아크 (Mystic (Ark) 한글패치
 
 <!-- krpatch-release-info:start -->
 
@@ -8,18 +8,18 @@
 
 | 항목 | 내용 |
 | --- | --- |
-| 게임 | SFC 미스틱 아크 (Mystic Ark) 한글패치 |
+| 게임 | SFC 미스틱 아크 (Mystic (Ark) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-mystic-ark.html) |
 | 실제 파일명 | `MysticArk_SFC_KoreanPatch_Final.zip` |
 | 표시 이름 | `MysticArk_SFC_한글패치_Final.zip` |
-| 파일 크기 | 644.28 KiB (659,738 bytes) |
+| 파일 크기 | 644.59 KiB (660,059 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`474e63b1126d8ae04854badfe3b61819783bc47d8cb278a5bae6487be8755503`
+`f63ec507e24b7539f7cf2174c7756f9c2a2e48697d75b9eb7afb47c8f0a1c747`
 
 </details>
 
@@ -73,7 +73,9 @@
 
 디버그 기능이 포함되어 있습니다. 일반 진행 중 디버그 지역 이동을 사용하면 필요한 사건을 건너뛰어 진행 플래그가 맞지 않을 수 있습니다. 검증을 위한 장면 진입과 일반 플레이는 구분해 사용해 주십시오. 사용법에는 실제로 실행한 검사와 확인하지 않은 범위를 적어 두었습니다.
 
-배포 ZIP의 동봉 설명서도 확인해 주세요.
+## 수정 내역
+
+2026-12-20 · Final · 대사 글꼴에서 「야」「냐」「갸」「샤」 등 ㅑ 글자가 「아」「나」「가」「사」처럼 보이던 문제를 고쳤습니다.
 
 ## 오류 제보
 
