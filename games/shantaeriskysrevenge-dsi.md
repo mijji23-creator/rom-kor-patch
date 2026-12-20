@@ -1,4 +1,4 @@
-# DSi 샨테 리스키의 복수 Shantae: Risky's Revenge 한글 패치 한글패치
+# DSi 샨테 리스키의 복수 (Shantae: Risky's Revenge) 한글패치
 
 제작·번역: 미지23
 
