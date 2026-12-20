@@ -14,19 +14,19 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [룬 팩토리 4 (Rune Factory 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/runefactory4-3ds-final) | Final | 79.68 MiB |
-| [마이티 스위치 포스 2 (Mighty Switch Force! 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce2-3ds-v1.1) | v1.1 | 2.98 MiB |
-| [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 1.01 MiB |
+| [룬 팩토리 4 (Rune Factory 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/runefactory4-3ds-final) | Final | 76.66 MiB |
+| [마이티 스위치 포스 2 (Mighty Switch Force! 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce2-3ds-v1.1) | v1.1 | 2.17 MiB |
+| [마이티 스위치 포스! (Mighty Switch Force!)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightyswitchforce-3ds-v1.1) | v1.1 | 638.97 KiB |
 | [스팀월드 디그 (SteamWorld Dig)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig-3ds-v1.1) | v1.1 | 29.64 MiB |
-| [스팀월드 디그 2 (SteamWorld Dig 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig2-3ds-v1.1) | v1.1 | 8.31 MiB |
-| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 41.10 MiB |
+| [스팀월드 디그 2 (SteamWorld Dig 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/steamworlddig2-3ds-v1.1) | v1.1 | 6.19 MiB |
+| [어메이징 스파이더맨 2 (The Amazing Spider-Man 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/amazingspiderman2-3ds-v1.2) | v1.2 | 16.54 MiB |
 
 ## DC
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
 | [가이아 마스터 결전! 세기왕 전설 (Gaia Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/gaiamaster-dc-v1.0) | v1.0 | 4.91 MiB |
-| [그란디아 2 (Grandia II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaii-dc-v1.2) | v1.2 | 60.18 MiB |
+| [그란디아 2 (Grandia II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaii-dc-v1.3) | v1.3 | 60.17 MiB |
 
 ## DSI
 
