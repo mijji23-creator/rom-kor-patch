@@ -1,0 +1,38 @@
+# GBA 나니아 연대기 사자, 마녀 그리고 옷장 (The Chronicles of Narnia: The Lion, the Witch and the Wardrobe) 한글패치
+
+제작·번역: 미지23
+
+블로그: https://rom-kor-patch.blogspot.com/2026/12/gba-chronicles-of-narnia-lion-witch-and.html
+
+배포 버전: v1.0
+
+SHA-256: `71e14dd3d07cc524f651f006979e1c52dc03c79d2b031d56a391753e3b498d2b`
+
+- 패치 대상 | Chronicles of Narnia, The - The Lion, the Witch and the Wardrobe (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,Da), CRC32 7E198522
+
+## 준비물과 적용 방법
+
+북미·유럽 통합판 롬이 필요합니다. 파일 이름이 (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,Da)로 끝나는 16MB 판이며, CRC32는 7E198522입니다. 적용기는 이 판인지 먼저 확인하고, 다른 판을 고르면 안내 문구를 띄웁니다.
+
+1. 아래 파일을 받아 새 폴더에 압축을 풉니다.
+2. 한글패치 적용기.html 을 Chrome이나 Edge에서 엽니다.
+3. 원본 .gba 파일을 고르고 한글패치 적용 을 누릅니다.
+4. 저장된 한글판 .gba 파일을 에뮬레이터에서 엽니다.
+
+원본 파일을 고르는 한글패치 적용기
+
+![안내 화면](https://lh3.googleusercontent.com/d/1CR6o_Qnvr5iSNPShoRK1dOarOpeAm-EG)
+
+적용기는 파일을 인터넷으로 보내지 않고 PC 안에서 처리합니다. 다른 패처를 쓰고 싶다면 함께 넣은 BPS나 IPS 가운데 하나만 적용합니다.
+
+에뮬레이터의 저장 형식이 자동이 아니라면 EEPROM으로 맞춥니다.
+
+## 적용이 안 될 때
+
+원본과 다르다는 안내가 나오면 북미·유럽 통합판인지, 압축을 푼 .gba 파일을 골랐는지 확인합니다. 다른 패치가 이미 적용된 롬이나 다른 지역 판에는 붙지 않습니다.
+
+배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
