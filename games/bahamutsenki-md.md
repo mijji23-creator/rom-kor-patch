@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bahamutsenki-md-v1.0/BahamutSenki_MD_KoreanPatch_v1.0.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bahamutsenki-md-v1.1/BahamutSenki_MD_KoreanPatch_v1.1.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | MD 바하무트 전기 (War History in BAHAMUT Bahamut Senki) 한글패치 |
-| 버전 | v1.0 |
+| 버전 | v1.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/md-war-history-in-bahamut-bahamut-senki.html) |
-| 실제 파일명 | `BahamutSenki_MD_KoreanPatch_v1.0.zip` |
-| 표시 이름 | `BahamutSenki_MD_한글패치_v1.0.zip` |
-| 파일 크기 | 255.13 KiB (261,257 bytes) |
+| 실제 파일명 | `BahamutSenki_MD_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `BahamutSenki_MD_한글패치_v1.1.zip` |
+| 파일 크기 | 255.37 KiB (261,496 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`1baf7b6ee36878aaa214c231e6044417a7941596ab1cab40fd923ee7f07be3f7`
+`d8397d9d97fe78be6ad0f37b2a05c9b6d67ddb0015aad054a15f87ea0e60d8fc`
 
 </details>
 
@@ -67,17 +67,18 @@
 
 일본판에서 만든 에뮬레이터 순간 저장(세이브 스테이트)은 한국어판과 내부 구조가 달라서 쓸 수 없습니다.
 
-### 메가드라이브(MD) 새 글
-
-메가드라이브(MD) 글 모아 보기
-
 배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+한글 글꼴은 Galmuri11이며 글꼴 이용 조건은 패치 ZIP에 들어 있습니다.
+
+## 수정 내역
+
+2026-12-22 · v1.1 · 전술 지도 전투에서 공격측 유닛 그림이 글자 조각으로 깨지던 문제를 고쳤습니다.
+2026-12-22 · v1.1 · 전투 중 마법 목록을 열면 명령 메뉴와 턴 표시가 다른 글자로 바뀌던 문제를 고쳤습니다.
+2026-12-22 · v1.1 · 마법 효과 이름이 유닛 이름과 겹쳐 보이던 문제를 고쳤습니다.
+2026-12-22 · v1.1 · 전투 승리 창에서 글자가 테두리를 덮던 문제를 고쳤습니다.
+2026-12-22 · v1.1 · 전투 안내 문구 일부를 짧게 다듬었습니다.
 
 ## 오류 제보
 
 게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
-
-
-## 추가 적용 안내
-
-한글 글꼴은 Galmuri11이며 글꼴 이용 조건은 패치 ZIP에 들어 있습니다.
