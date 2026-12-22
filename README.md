@@ -88,7 +88,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [바하무트 전기 (War History in BAHAMUT Bahamut Senki)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bahamutsenki-md-v1.0) | v1.0 | 255.13 KiB |
+| [바하무트 전기 (War History in BAHAMUT Bahamut Senki)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bahamutsenki-md-v1.1) | v1.1 | 255.37 KiB |
 | [하이브리드 프론트 (The Hybrid Front)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hybridfront-md-v1.0) | v1.0 | 699.17 KiB |
 
 ## NDS
