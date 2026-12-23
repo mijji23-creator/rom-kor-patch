@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bountysword-sfc-v1.0/BountySword_SFC_KoreanPatch_v1.0.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bountysword-sfc-v1.1/BountySword_SFC_KoreanPatch_v1.1.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | SFC 바운티 소드 (Bounty Sword) 한글패치 |
-| 버전 | v1.0 |
+| 버전 | v1.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-bounty-sword.html) |
-| 실제 파일명 | `BountySword_SFC_KoreanPatch_v1.0.zip` |
-| 표시 이름 | `BountySword_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 342.08 KiB (350,292 bytes) |
+| 실제 파일명 | `BountySword_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `BountySword_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 342.55 KiB (350,767 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`fe919762246efa8a5ed5c46d16ad8f3b4b15d867ccabe52f420e5eac92f7e1a9`
+`4f7c88cf7e24492ca5f7289507cdcfbe473341b277e60734a22ef84fccd79f46`
 
 </details>
 
@@ -68,6 +68,16 @@ HTML 적용은 브라우저 안에서 진행됩니다. 인터넷 연결이나 �
 원본 스크립트 분석에는 mtlgames의 Bounty Sword 도구 를 사용했습니다. 글꼴은 Galmuri11과 나눔명조이며, 라이선스는 각각 압축 파일에 넣었습니다.
 
 배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 수정 내역
+
+2026-12-23 · v1.1 · 전직 비교 화면에서 능력치 글자의 오른쪽이 잘리던 문제를 고쳤습니다.
+2026-12-23 · v1.1 · 전직 물건을 쓸 때 나오는 안내 문구가 단어 중간에서 갈라지지 않습니다.
+2026-12-23 · v1.1 · 파우스트가 말하는 악기 이름을 실제 물건 이름인 ‘류트’로 맞췄습니다.
+2026-12-23 · v1.1 · 아프로디테 링의 이름을 대사와 물건 목록에서 하나로 통일했습니다.
+2026-12-23 · v1.1 · 파도바 아가씨의 대사 줄바꿈을 자연스럽게 다듬었습니다.
+2026-12-23 · v1.1 · 이동 지시 중 부대와 땅 가운데 하나를 고르는 창의 글자가 깨지던 문제를 고쳤습니다.
+2026-12-23 · v1.1 · 물건 교환 창에서 동료 이름의 끝 글자가 잘리던 문제를 고쳤습니다.
 
 ## 오류 제보
 
