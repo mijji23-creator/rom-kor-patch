@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (123개)
+## 기종별 배포 목록 (122개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -159,7 +159,7 @@
 | [리틀 마스터 ~무지개색의 마석~ (Little Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/littlemaster-sfc-v1.0) | v1.0 | 1003.86 KiB |
 | [마신전생 (Majin Tensei)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei-sfc-final) | Final | 572.57 KiB |
 | [마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei2-sfc-v1.2) | v1.2 | 646.74 KiB |
-| [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.4) | v1.4 | 275.99 KiB |
+| [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.5) | v1.5 | 275.83 KiB |
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
 | [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 646.88 KiB |
@@ -186,7 +186,6 @@
 | [엘나드 (Elnard The 7th Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elnard-sfc-final) | Final | 204.97 KiB |
 | [엘파리아 (Elfaria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria-sfc-v1.1) | v1.1 | 215.75 KiB |
 | [엘파리아2 (Elfaria II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria2-sfc-v1.0) | v1.0 | 525.02 KiB |
-| [영원의 피레나 (Eien no Filena)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/filena-sfc-v1.1) | v1.1 | 773.51 KiB |
 | [위저드리 VI 금단의 마필 (Wizardry VI Bane of the Cosmic Forge)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/wizardry6-sfc-v1.0) | v1.0 | 310.07 KiB |
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
