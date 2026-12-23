@@ -163,7 +163,7 @@
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
 | [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 647.13 KiB |
-| [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.0) | v1.0 | 342.08 KiB |
+| [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.1) | v1.1 | 342.55 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
 | [사이버 나이트 (Cyber Knight)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknight-sfc-v1.0) | v1.0 | 178.45 KiB |
 | [사이버 나이트 2 ~지구 제국의 야망~ (Cyber Knight II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknightii-sfc-v1.0) | v1.0 | 443.26 KiB |
