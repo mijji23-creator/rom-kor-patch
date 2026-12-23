@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (122개)
+## 기종별 배포 목록 (123개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -150,7 +150,7 @@
 | [다크 로우 ~Meaning of Death~ (Dark Law)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/darklaw-sfc-v1.0) | v1.0 | 540.97 KiB |
 | [다크 킹덤 (Dark Kingdom)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/darkkingdom-sfc-v1.0) | v1.0 | 522.07 KiB |
 | [두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/tokimekimemorial-sfc-v1.01) | v1.01 | 1.04 MiB |
-| [듀얼 오브 성령주 전설 (Dual Orb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dualorb-sfc-final) | Final | 345.47 KiB |
+| [듀얼 오브 성령주 전설 (Dual Orb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dualorb-sfc-final) | Final | 345.55 KiB |
 | [드래곤즈 어스 (Dragon's Earth)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonsearth-sfc-v1.0) | v1.0 | 112.00 KiB |
 | [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.2) | v1.2 | 651.47 KiB |
 | [레너스 ~고대기계의 기억~ (Lennus)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus-sfc-v1.2) | v1.2 | 200.24 KiB |
@@ -186,6 +186,7 @@
 | [엘나드 (Elnard The 7th Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elnard-sfc-final) | Final | 204.97 KiB |
 | [엘파리아 (Elfaria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria-sfc-v1.1) | v1.1 | 215.75 KiB |
 | [엘파리아2 (Elfaria II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria2-sfc-v1.0) | v1.0 | 525.02 KiB |
+| [영원의 피레나 (Eien no Filena)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/filena-sfc-v1.1) | v1.1 | 773.51 KiB |
 | [위저드리 VI 금단의 마필 (Wizardry VI Bane of the Cosmic Forge)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/wizardry6-sfc-v1.0) | v1.0 | 310.07 KiB |
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
