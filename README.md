@@ -124,7 +124,7 @@
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.0) | v1.0 | 27.56 MiB |
 | [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.2) | v1.2 | 24.55 MiB |
 | [프론트 미션 1st (Front Mission 1st)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission1st-ps1-final) | Final | 1.49 MiB |
-| [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.2) | v2.2 | 23.77 MiB |
+| [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.3) | v2.3 | 23.77 MiB |
 
 ## PS2
 
