@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (126개)
+## 기종별 배포 목록 (127개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -190,6 +190,7 @@
 | [엘파리아 (Elfaria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria-sfc-v1.1) | v1.1 | 215.75 KiB |
 | [엘파리아2 (Elfaria II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria2-sfc-v1.0) | v1.0 | 525.02 KiB |
 | [영원의 피레나 (Eien no Filena)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/filena-sfc-v1.1) | v1.1 | 773.51 KiB |
+| [용기병단 단잘브 (Ryuukihei Dan Danzarb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/danzarb-sfc-v1.0) | v1.0 | 1.03 MiB |
 | [위저드리 VI 금단의 마필 (Wizardry VI Bane of the Cosmic Forge)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/wizardry6-sfc-v1.0) | v1.0 | 310.07 KiB |
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
