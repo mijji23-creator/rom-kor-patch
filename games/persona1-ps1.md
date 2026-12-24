@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/persona1-ps1-v1.7/Persona1_PS1_KoreanPatch_v1.7.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/persona1-ps1-v1.8/Persona1_PS1_KoreanPatch_v1.8.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | PS1 여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona) 한글패치 |
-| 버전 | v1.7 |
+| 버전 | v1.8 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-1-be-your-true-mind-megami-ibunroku.html) |
-| 실제 파일명 | `Persona1_PS1_KoreanPatch_v1.7.zip` |
-| 표시 이름 | `Persona1_PS1_한글패치_v1.7.zip` |
-| 파일 크기 | 118.06 MiB (123,794,512 bytes) |
+| 실제 파일명 | `Persona1_PS1_KoreanPatch_v1.8.zip` |
+| 표시 이름 | `Persona1_PS1_한글패치_v1.8.zip` |
+| 파일 크기 | 118.06 MiB (123,796,160 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`29b2e4ddb6f3f2eefb7c6ed8d86e71796ae5752e1e0ad66a3cef633941471efd`
+`0bbd6e6d45bb0e3e6fe31bab830e2ebfefa3942c13b337feec91aa982075dc19`
 
 </details>
 
@@ -78,3 +78,13 @@
 ## 추가 적용 안내
 
 이 글의 PS1 여신이문록 페르소나 한글패치는 이벤트와 악마 교섭 대사, 전투와 메뉴, 던전 간판, 영상 음성까지 한국어로 바꾼 것이고 일본판 Rev 1 BIN에 적용합니다.
+
+## 수정 내역
+
+2026-12-25 · v1.8 · - 대사와 소지품에서 서로 다르게 나오던 물건 이름을 통일했습니다. (시큐리티 카드, 로제타 석비, 버팔로 비츠, 풀바 대거, 보름달 석판, 거울 조각, 대모테 안경, 가글 드링크)
+2026-12-25 · v1.8 · - 이세계 학교 안뜰 보스의 이름을 대사와 전투에서 모두 「텟소」로 맞췄습니다.
+2026-12-25 · v1.8 · - 난조와 마키의 어색한 대사 두 곳을 고쳤습니다.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
