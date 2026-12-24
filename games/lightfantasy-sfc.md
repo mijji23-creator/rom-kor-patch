@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lightfantasy-sfc-v1.0/LightFantasy_SFC_KoreanPatch_v1.0.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/lightfantasy-sfc-v1.1/LightFantasy_SFC_KoreanPatch_v1.1.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | SFC 라이트 판타지 (Light Fantasy) 한글패치 |
-| 버전 | v1.0 |
+| 버전 | v1.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
-| 실제 파일명 | `LightFantasy_SFC_KoreanPatch_v1.0.zip` |
-| 표시 이름 | `LightFantasy_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 306.96 KiB (314,331 bytes) |
+| 실제 파일명 | `LightFantasy_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `LightFantasy_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 310.41 KiB (317,859 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`a08fdd9ab383b8426a1db9363679b49f14090170b2d18955c7b8c9f883b4b2c2`
+`c8e9ff48ac5eb4b1aaa5ebfdaa5124bb9f4562b8fc0bcc3d04b1602bf92cf74b`
 
 </details>
 
@@ -45,7 +45,7 @@
 
 적용기는 인터넷 연결 없이 작동합니다. 일본판 리비전 0의 헤더 없는 1,048,576바이트 파일과 512바이트 복사기 헤더가 붙은 파일을 지원합니다. 별도 BPS·IPS 도구를 사용한다면 헤더 없는 원본에 둘 중 하나만 적용하세요.
 
-원본 CRC32 `17BBF914` · 한글판 2,097,152바이트 · CRC32 `16B9B22E` · SHA-256 `62b9f024a47a03840aad17b69723475de3483cf073e95506d89366d60baebf51`
+원본 CRC32 `17BBF914` · 한글판 2,097,152바이트 · CRC32 `B2F5ED3E` · SHA-256 `d5ea5af0eeade2ce70972026326e01089ba3a947c2b046cc781883bf43736daa`
 
 ## 변경 내역
 
@@ -62,6 +62,10 @@
 SNES9x와 Mesen 2에서 부팅과 대사를 확인했습니다. 최종전과 후일담은 디버그로 해당 구간에 진입해 확인했습니다. 마룡전에서 승리 조건을 설정해 후속 대사를 확인하고 엔딩 이벤트에서 크레딧과 마지막 화면까지 진행했습니다.
 
 원본이 일치하지 않는다는 안내가 뜨면 압축을 풀고 위의 원본 크기와 CRC32를 확인하세요. 이미 한글패치가 적용된 파일에는 다시 적용할 필요가 없습니다. 기존 즉시저장 데이터를 불러왔을 때 표시가 어긋나면 새로 부팅한 뒤 게임 내 저장 데이터로 이어서 진행하세요.
+
+## 수정 내역
+
+2026-12-25 · v1.1 · 상태창의 종족·특징·상태와 전투 중 “대상이 없습니다” 안내를 12픽셀 높이로 키웠습니다. 이름·레벨·상태 항목을 한글로 표시하고 전투 안내창의 여백을 넓혔습니다.
 
 ## 오류 제보
 
