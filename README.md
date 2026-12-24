@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (125개)
+## 기종별 배포 목록 (126개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -159,6 +159,7 @@
 | [레이디 스토커 ~과거로부터의 도전~ (Lady Stalker)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ladystalker-sfc-v1.3) | v1.3 | 245.12 KiB |
 | [로스트 바이킹 (The Lost Vikings)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings-sfc-final) | Final | 368.53 KiB |
 | [리틀 마스터 ~무지개색의 마석~ (Little Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/littlemaster-sfc-v1.0) | v1.0 | 1003.86 KiB |
+| [마녀들의 잠 (Majotachi no Nemuri)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majotachinonemuri-sfc-v1.0) | v1.0 | 1003.90 KiB |
 | [마신전생 (Majin Tensei)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei-sfc-final) | Final | 572.57 KiB |
 | [마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei2-sfc-v1.2) | v1.2 | 646.74 KiB |
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.5) | v1.5 | 275.83 KiB |
