@@ -110,7 +110,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [초시공요새 마크로스 영원의 러브송 (Choujikuu Yousai Macross Eien no Love Song)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/macrosseiennolovesong-pce-final) | Final | 201.76 KiB |
+| [초시공요새 마크로스 영원의 러브송 (Choujikuu Yousai Macross Eien no Love Song)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/macrosseiennolovesong-pce-final) | Final | 202.09 KiB |
 
 ## PS1
 
