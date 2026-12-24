@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/emeralddragon-sfc-v1.7/EmeraldDragon_SFC_KoreanPatch_v1.7.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/emeralddragon-sfc-v1.8/EmeraldDragon_SFC_KoreanPatch_v1.8.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | SFC 에메랄드 드래곤 (Emerald Dragon) 한글패치 |
-| 버전 | v1.7 |
+| 버전 | v1.8 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-emerald-dragon.html) |
-| 실제 파일명 | `EmeraldDragon_SFC_KoreanPatch_v1.7.zip` |
-| 표시 이름 | `EmeraldDragon_SFC_한글패치_v1.7.zip` |
-| 파일 크기 | 800.58 KiB (819,792 bytes) |
+| 실제 파일명 | `EmeraldDragon_SFC_KoreanPatch_v1.8.zip` |
+| 표시 이름 | `EmeraldDragon_SFC_한글패치_v1.8.zip` |
+| 파일 크기 | 809.27 KiB (828,697 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`8ae0e78d7843827feb57a3f2eaa2c4c17440826e8d69a1aa4766d4e1713fc55d`
+`a751740df82ab6106ef04221fd8bccf3a2f221631794273484e0df56ea90b9f0`
 
 </details>
 
@@ -76,3 +76,12 @@ ZIP에는 한글패치 적용기, BPS 패치, 사용 안내, 글꼴 라이선스
 ## 추가 적용 안내
 
 패치를 적용하기 전에 원본과 진행 중인 게임 내 저장은 다른 폴더에 보관하십시오.
+
+## 수정 내역
+
+2026-12-25 · v1.8 · 카지노에서 버니들과 겨루는 다섯 가지 미니게임(두더지 잡기, 짝 맞추기, 슬롯, 15퍼즐, 룰렛)의 설명과 대사를 한글로 옮겼습니다.
+2026-12-25 · v1.8 · 마왕전에서 싸우는 간부의 이름을 '골리아스'로 통일했습니다.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
