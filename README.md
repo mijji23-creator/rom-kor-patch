@@ -153,7 +153,7 @@
 | [두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/tokimekimemorial-sfc-v1.01) | v1.01 | 1.04 MiB |
 | [듀얼 오브 성령주 전설 (Dual Orb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dualorb-sfc-final) | Final | 345.55 KiB |
 | [드래곤즈 어스 (Dragon's Earth)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonsearth-sfc-v1.0) | v1.0 | 112.00 KiB |
-| [라이트 판타지 (Light Fantasy)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lightfantasy-sfc-v1.2) | v1.2 | 302.10 KiB |
+| [라이트 판타지 (Light Fantasy)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lightfantasy-sfc-v1.0) | v1.0 | 321.36 KiB |
 | [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.2) | v1.2 | 651.47 KiB |
 | [레너스 ~고대기계의 기억~ (Lennus)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus-sfc-v1.2) | v1.2 | 200.24 KiB |
 | [레이디 스토커 ~과거로부터의 도전~ (Lady Stalker)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ladystalker-sfc-v1.3) | v1.3 | 245.12 KiB |
