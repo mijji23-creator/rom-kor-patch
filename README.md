@@ -120,7 +120,7 @@
 | [뱀파이어 헌터 D (Vampire Hunter D)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/vampirehunterd-ps1-v1.0) | v1.0 | 44.35 MiB |
 | [아콩카과 (Aconcagua)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aconcagua-ps1-final) | Final | 64.20 MiB |
 | [어드밴스드 V.G. 2 (Advanced VG2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/avg2-ps1-v1.0) | v1.0 | 10.89 MiB |
-| [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.7) | v1.7 | 118.06 MiB |
+| [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.8) | v1.8 | 118.06 MiB |
 | [파이팅 일루전 K-1 GP 2000 (Fighting Illusion K-1 GP 2000)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/k1gp2000-ps1-v1.0) | v1.0 | 6.55 MiB |
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.0) | v1.0 | 27.56 MiB |
 | [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.2) | v1.2 | 24.55 MiB |
