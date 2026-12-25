@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
 | 실제 파일명 | `EyeOfTheBeholder_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `EyeOfTheBeholder_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 564.91 KiB (578,471 bytes) |
+| 파일 크기 | 564.92 KiB (578,479 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`86ae2e600de5f025727ffeb3863a7e9810040c27ddfdd3d48984926074c24ccf`
+`65ea377e86adade7aa0af250bd7eb2959dd480145c6d3313b4ce187c03abad9a`
 
 </details>
 
