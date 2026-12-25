@@ -14,12 +14,12 @@
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-vi-vi-wizardry-vi-bane-of-cosmic.html) |
 | 실제 파일명 | `Wizardry6_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Wizardry6_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 310.07 KiB (317,514 bytes) |
+| 파일 크기 | 311.82 KiB (319,305 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`642dda31aaac9f3b348f8f7555b414c200b873843c30e3a156979c441a4649ca`
+`6abaae315d9d16f0dc5f11a03c5a5358d6400ae53c45e6f88b0a9b96be667744`
 
 </details>
 
@@ -69,11 +69,10 @@
 
 배포 ZIP의 동봉 설명서도 확인해 주세요.
 
-## 오류 제보
-
-게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
-
-
 ## 추가 적용 안내
 
 Snes9x에서 오프닝과 타이틀, 캐릭터 만들기와 상태·아이템·주문·스킬 화면, 캠프 메뉴, 던전 이동과 전투, 대화와 선택지, 엔딩 대사까지 확인했습니다.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
