@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (126개)
+## 기종별 배포 목록 (128개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -145,12 +145,14 @@
 | --- | --- | ---: |
 | [BS 래디컬 드리머즈 ~훔칠 수 없는 보석~ (Radical Dreamers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/radicaldreamers-sfc-v1.0) | v1.0 | 3.12 MiB |
 | [SD 비룡의 권 (SD Hiryuu no Ken)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/sdhiryuunoken-sfc-v1.0) | v1.0 | 169.32 KiB |
+| [게임의 달인 (Game no Tatsujin)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/gamenotatsujin-sfc-v1.0) | v1.0 | 167.74 KiB |
 | [그란히스토리아 환사세계기 (Granhistoria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/granhistoria-sfc-v1.1) | v1.1 | 504.95 KiB |
 | [길 잃은 바이킹 2 (The Lost Vikings II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings2-sfc-final) | Final | 434.33 KiB |
 | [다크 로우 ~Meaning of Death~ (Dark Law)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/darklaw-sfc-v1.0) | v1.0 | 540.97 KiB |
 | [다크 킹덤 (Dark Kingdom)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/darkkingdom-sfc-v1.0) | v1.0 | 522.07 KiB |
 | [두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/tokimekimemorial-sfc-v1.01) | v1.01 | 1.04 MiB |
 | [듀얼 오브 성령주 전설 (Dual Orb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dualorb-sfc-final) | Final | 345.55 KiB |
+| [드래곤 나이트 4 (Dragon Knight 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonknight4-sfc-v1.0) | v1.0 | 1.23 MiB |
 | [드래곤즈 어스 (Dragon's Earth)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonsearth-sfc-v1.0) | v1.0 | 112.00 KiB |
 | [라이트 판타지 (Light Fantasy)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lightfantasy-sfc-v1.0) | v1.0 | 321.36 KiB |
 | [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.2) | v1.2 | 651.47 KiB |
