@@ -229,7 +229,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [아이 오브 비홀더 (SFC)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/eyeofthebeholder-sfc-v1.0) | v1.0 | 564.91 KiB |
+| [아이 오브 비홀더 (SFC)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/eyeofthebeholder-sfc-v1.0) | v1.0 | 564.92 KiB |
 
 ## 오류 제보 및 문의
 
