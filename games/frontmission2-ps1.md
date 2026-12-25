@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.3/FrontMission2_PS1_KoreanPatch_v2.3.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.4/FrontMission2_PS1_KoreanPatch_v2.4.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
-| 버전 | v2.3 |
+| 버전 | v2.4 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html) |
-| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.3.zip` |
-| 표시 이름 | `FrontMission2_PS1_한글패치_v2.3.zip` |
-| 파일 크기 | 23.77 MiB (24,925,966 bytes) |
+| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.4.zip` |
+| 표시 이름 | `FrontMission2_PS1_한글패치_v2.4.zip` |
+| 파일 크기 | 23.77 MiB (24,926,000 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`01d539142cd6ca26eb59bb9c74e62ba30b75ccec404d71e66229a1ece63d5697`
+`9205533486e40a4549db7fce8828e933f917980fb456d07e7f517cf8830c0d1f`
 
 </details>
 
@@ -89,12 +89,16 @@
 
 2026-12-23 · v2.2 · 스토리 투기장 상대 이름이 전투 화면과 공격 안내 지도에서 깨지던 문제를 고쳤습니다. 이 이름들은 원작처럼 영문(PYTHON, JAN, MEAT 등)으로 표시되며, 같은 문제가 생길 수 있던 다른 마을 투기장의 상대 이름(MINE, DINE, PINE)도 함께 고쳤습니다. 작은 메뉴에서 알아보기 어렵던 술집·아지트·파츠 등의 글자 모양을 다듬고, 전체 대사를 원문과 다시 대조해 어색하거나 빠진 번역과 서로 다른 표기를 바로잡았습니다.
 
-## 수정 내역
+### v2.3 수정 내역
 
 2026-12-23 · v2.3 · 숨겨진 임무 「국경」에서 적을 전멸시킨 뒤 조이스의 대사 앞에 +002b라는 글자가 나오던 문제를 고쳤습니다. 원작에 있던 표정 지정 오타였고, 이제 조이스의 표정도 바르게 바뀝니다.
 2026-12-23 · v2.3 · 등장인물 이름 헨셸을 헨셀로 모두 바로잡았습니다.
 2026-12-23 · v2.3 · 대사 중간에 잠깐 멈추는 자리에서 띄어쓰기가 빠져 앞뒤 낱말이 붙던 곳을 고쳤습니다.
 2026-12-23 · v2.3 · 뜻이 다르거나 말투가 어색한 대사와 지명 표기를 다듬었습니다.
+
+## 수정 내역
+
+2026-12-25 · v2.4 · 사유리의 대사를 비롯해 모든 대사에서 CIU의 U가 떨어져 보이던 문제를 고쳤습니다. 대문자 I의 위아래에 가로획을 넣고, 소문자 i와 l, 숫자 1도 글자 간격이 고르게 보이도록 다듬었습니다.
 
 ## 오류 제보
 
