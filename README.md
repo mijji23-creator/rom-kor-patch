@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (126개)
+## 기종별 배포 목록 (127개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -122,7 +122,7 @@
 | [어드밴스드 V.G. 2 (Advanced VG2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/avg2-ps1-v1.0) | v1.0 | 10.89 MiB |
 | [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.8) | v1.8 | 118.06 MiB |
 | [파이팅 일루전 K-1 GP 2000 (Fighting Illusion K-1 GP 2000)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/k1gp2000-ps1-v1.0) | v1.0 | 6.55 MiB |
-| [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.0) | v1.0 | 27.56 MiB |
+| [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.1) | v1.1 | 27.57 MiB |
 | [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.3) | v1.3 | 24.57 MiB |
 | [프론트 미션 1st (Front Mission 1st)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission1st-ps1-final) | Final | 1.49 MiB |
 | [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.3) | v2.3 | 23.77 MiB |
@@ -145,6 +145,7 @@
 | --- | --- | ---: |
 | [BS 래디컬 드리머즈 ~훔칠 수 없는 보석~ (Radical Dreamers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/radicaldreamers-sfc-v1.0) | v1.0 | 3.12 MiB |
 | [SD 비룡의 권 (SD Hiryuu no Ken)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/sdhiryuunoken-sfc-v1.0) | v1.0 | 169.32 KiB |
+| [게임의 달인 (Game no Tatsujin)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/gamenotatsujin-sfc-v1.0) | v1.0 | 167.74 KiB |
 | [그란히스토리아 환사세계기 (Granhistoria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/granhistoria-sfc-v1.1) | v1.1 | 504.95 KiB |
 | [길 잃은 바이킹 2 (The Lost Vikings II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings2-sfc-final) | Final | 434.33 KiB |
 | [다크 로우 ~Meaning of Death~ (Dark Law)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/darklaw-sfc-v1.0) | v1.0 | 540.97 KiB |
