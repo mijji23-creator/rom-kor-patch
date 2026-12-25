@@ -4,11 +4,11 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (130개)
+## 기종별 배포 목록 (131개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
-[3DS](#3ds) · [DC](#dc) · [DSI](#dsi) · [FC](#fc) · [GBA](#gba) · [GBC](#gbc) · [GG](#gg) · [MD](#md) · [NDS](#nds) · [NGC](#ngc) · [PCE](#pce) · [PS1](#ps1) · [PS2](#ps2) · [SCD](#scd) · [SFC](#sfc) · [SS](#ss) · [XBOX360](#xbox360)
+[3DS](#3ds) · [DC](#dc) · [DSI](#dsi) · [FC](#fc) · [GBA](#gba) · [GBC](#gbc) · [GG](#gg) · [MD](#md) · [NDS](#nds) · [NGC](#ngc) · [PCE](#pce) · [PS1](#ps1) · [PS2](#ps2) · [SCD](#scd) · [SFC](#sfc) · [SS](#ss) · [XBOX360](#xbox360) · [기타](#기타)
 
 ## 3DS
 
@@ -224,6 +224,12 @@
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
 | [메리다와 마법의 숲 (Brave: The Video Game)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/brave-xbox360-v1.0) | v1.0 | 8.12 MiB |
+
+## 기타
+
+| 게임 | 버전 | 파일 크기 |
+| --- | --- | ---: |
+| [아이 오브 비홀더 (SFC)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/eyeofthebeholder-sfc-v1.0) | v1.0 | 564.91 KiB |
 
 ## 오류 제보 및 문의
 
