@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/shinmomotaro-sfc-v1.0/ShinMomotaro_SFC_KoreanPatch_v1.0.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/shinmomotaro-sfc-v1.1/ShinMomotaro_SFC_KoreanPatch_v1.1.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | SFC 신 모모타로 전설 (Shin Momotarou Densetsu) 한글패치 |
-| 버전 | v1.0 |
+| 버전 | v1.1 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-shin-momotarou-densetsu-korean-patch.html) |
-| 실제 파일명 | `ShinMomotaro_SFC_KoreanPatch_v1.0.zip` |
-| 표시 이름 | `ShinMomotaro_SFC_한글패치_v1.0.zip` |
-| 파일 크기 | 734.67 KiB (752,298 bytes) |
+| 실제 파일명 | `ShinMomotaro_SFC_KoreanPatch_v1.1.zip` |
+| 표시 이름 | `ShinMomotaro_SFC_한글패치_v1.1.zip` |
+| 파일 크기 | 732.21 KiB (749,778 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`dcf80535b2074cae02a1f2771cf0d8fe1574d49f696cd1d871614198a417d212`
+`a890209c731f07cec632dbc051abd1b27ca3651aa47e5bce94718a794f570825`
 
 </details>
 
@@ -60,7 +60,7 @@
 2. 롬 크기와 CRC32를 먼저 봅니다. 이 게임은 옛 복사기 형식(인터리브)으로 뜬 롬도 돌아다니기 때문에, 크기가 같아도 내용이 다를 수 있습니다.
 3. CRC32가 68AEA5B8 이면 ShinMomotaro_SFC_한글.bps 를 적용합니다. 크기가 2,097,664바이트(앞에 512바이트 헤더)면 ShinMomotaro_SFC_한글_헤더있는롬용.ips 를 씁니다.
 4. CRC32가 62F1D274 인 인터리브 롬이면 ShinMomotaro_SFC_한글_인터리브롬용.bps 를 적용합니다. 어느 쪽에서 만들어도 결과는 같은 롬이 됩니다.
-5. 한글 글꼴과 대사를 넣느라 롬이 4MB로 늘어납니다. 다 된 롬의 CRC32는 481D566B 입니다.
+5. 한글 글꼴과 대사를 넣느라 롬이 4MB로 늘어납니다. 다 된 롬의 CRC32는 9B0CE942 입니다.
 
 롬을 직접 고치기 싫으면 RetroArch처럼 자동 패치를 지원하는 에뮬레이터를 쓰셔도 됩니다. 롬과 같은 폴더에 롬과 같은 이름으로 패치 파일을 두면 됩니다. 예를 들어 ShinMomotaro.sfc 옆에 ShinMomotaro.bps 를 두는 식입니다.
 
@@ -79,6 +79,17 @@ ShinMomotaro_SFC_한글.bps, ShinMomotaro_SFC_한글.ips, ShinMomotaro_SFC_한�
 예전 저장 파일 원판에서 만든 저장 파일은 이름이 일본어로 남아 있어서, 한글 롬에서 새로 시작하시는 것을 권합니다.
 
 배포 ZIP의 동봉 설명서도 확인해 주세요.
+
+## 오류 제보
+
+게임명, 문제 상황, 사용 버전을 jby5114@gmail.com으로 보내 주세요.
+
+## 수정 내역
+
+2026-12-26 · v1.1 · 대사 500곳 이상을 원문과 다시 대조해 어색한 문장과 뜻이 다른 문장을 고쳤습니다.
+2026-12-26 · v1.1 · 사람·선인·땅·물건·술법 이름이 장면마다 다르게 나오던 것을 한 가지 표기로 통일했습니다.
+2026-12-26 · v1.1 · 아수라의 세 가지 노래 수수께끼와 별의 우물의 칼 이름이 서로 맞지 않던 것을 고쳤습니다.
+2026-12-26 · v1.1 · 동물 동료의 기본 이름과 능력 창, 전투 문구의 표현을 맞췄습니다.
 
 ## 오류 제보
 
