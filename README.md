@@ -188,7 +188,7 @@
 | [아레사2 아레사Ⅱ 아리엘의 신비한 여행 (Aretha II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aretha-ii-sfc-v1.0) | v1.0 | 761.14 KiB |
 | [아쿠스 스피리츠 (Arcus Spirits)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/arcusspirits-sfc-v1.0) | v1.0 | 166.43 KiB |
 | [에메랄드 드래곤 (Emerald Dragon)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/emeralddragon-sfc-v1.8) | v1.8 | 809.27 KiB |
-| [엘나드 (Elnard The 7th Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elnard-sfc-final) | Final | 204.97 KiB |
+| [엘나드 (Elnard The 7th Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elnard-sfc-final) | Final | 204.67 KiB |
 | [엘파리아 (Elfaria)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria-sfc-v1.1) | v1.1 | 215.75 KiB |
 | [엘파리아2 (Elfaria II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria2-sfc-v1.0) | v1.0 | 525.02 KiB |
 | [영원의 피레나 (Eien no Filena)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/filena-sfc-v1.1) | v1.1 | 773.51 KiB |
