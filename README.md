@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (130개)
+## 기종별 배포 목록 (131개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -76,6 +76,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
+| [그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaparalleltrippers-gbc-v1.1) | v1.1 | 226.30 KiB |
 | [샨테 (Shantae)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shantae-gbc-v1.0) | v1.0 | 126.84 KiB |
 
 ## GG
@@ -154,7 +155,7 @@
 | [드래곤 나이트 4 (Dragon Knight 4)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonknight4-sfc-v1.0) | v1.0 | 1.23 MiB |
 | [드래곤즈 어스 (Dragon's Earth)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonsearth-sfc-v1.0) | v1.0 | 112.00 KiB |
 | [라이트 판타지 (Light Fantasy)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lightfantasy-sfc-v1.0) | v1.0 | 321.36 KiB |
-| [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.2) | v1.2 | 651.47 KiB |
+| [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.3) | v1.3 | 656.63 KiB |
 | [레너스 ~고대기계의 기억~ (Lennus)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus-sfc-v1.2) | v1.2 | 200.24 KiB |
 | [레이디 스토커 ~과거로부터의 도전~ (Lady Stalker)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ladystalker-sfc-v1.3) | v1.3 | 245.12 KiB |
 | [로스트 바이킹 (The Lost Vikings)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings-sfc-final) | Final | 368.53 KiB |
