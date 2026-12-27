@@ -156,7 +156,7 @@
 | [드래곤즈 어스 (Dragon's Earth)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/dragonsearth-sfc-v1.0) | v1.0 | 112.00 KiB |
 | [라이트 판타지 (Light Fantasy)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lightfantasy-sfc-v1.0) | v1.0 | 321.36 KiB |
 | [레너스 2 ~봉인의 사도~ (Lennus II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus2-sfc-v1.3) | v1.3 | 656.63 KiB |
-| [레너스 ~고대기계의 기억~ (Lennus)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus-sfc-v1.2) | v1.2 | 200.24 KiB |
+| [레너스 ~고대기계의 기억~ (Lennus)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lennus-sfc-v1.3) | v1.3 | 289.55 KiB |
 | [레이디 스토커 ~과거로부터의 도전~ (Lady Stalker)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ladystalker-sfc-v1.3) | v1.3 | 245.12 KiB |
 | [로스트 바이킹 (The Lost Vikings)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings-sfc-final) | Final | 368.53 KiB |
 | [리틀 마스터 ~무지개색의 마석~ (Little Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/littlemaster-sfc-v1.0) | v1.0 | 1003.86 KiB |
@@ -233,4 +233,4 @@
 
 ## 오류 제보 및 문의
 
-게임명, 사용 버전, 오류가 발생한 상황을 **jby5114@gmail.com**으로 보내 주세요.
+게임명, 사용 버전, 오류가 발생한 상황은 [문의 페이지](https://rom-kor-patch.blogspot.com/p/contact.html)에 남겨 주세요.
