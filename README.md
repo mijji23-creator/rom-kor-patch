@@ -50,7 +50,7 @@
 | [코스모 폴리스 갈리반 (Cosmo Police Galivan)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cosmopolicegalivan-fc-v1.0) | v1.0 | 83.65 KiB |
 | [킥 마스터 (Kick Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/kickmaster-fc-v1.1) | v1.1 | 93.03 KiB |
 | [플라잉 워리어즈 (Flying Warriors)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/flyingwarriors-fc-v1.3) | v1.3 | 161.05 KiB |
-| [헤라클레스의 영광 2 ~타이탄의 멸망~ (Heracles no Eikou II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/heracles2-fc-v1.1) | v1.1 | 110.53 KiB |
+| [헤라클레스의 영광 2 ~타이탄의 멸망~ (Heracles no Eikou II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/heracles2-fc-v1.2) | v1.2 | 181.04 KiB |
 | [헤라클레스의 영광 ~투인마경전~ (Heracles no Eikou)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/heracles-fc-v1.1) | v1.1 | 99.17 KiB |
 
 ## GBA
