@@ -161,7 +161,7 @@
 | [로스트 바이킹 (The Lost Vikings)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/lostvikings-sfc-final) | Final | 368.53 KiB |
 | [리틀 마스터 ~무지개색의 마석~ (Little Master)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/littlemaster-sfc-v1.0) | v1.0 | 1003.86 KiB |
 | [마녀들의 잠 (Majotachi no Nemuri)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majotachinonemuri-sfc-v1.0) | v1.0 | 1003.90 KiB |
-| [마신전생 (Majin Tensei)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei-sfc-final) | Final | 573.04 KiB |
+| [마신전생 (Majin Tensei)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei-sfc-final) | Final | 570.78 KiB |
 | [마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei2-sfc-v1.3) | v1.3 | 644.92 KiB |
 | [마이트 앤 매직 2 (Might and Magic II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightandmagic2-sfc-v1.0) | v1.0 | 208.65 KiB |
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.5) | v1.5 | 275.83 KiB |
