@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (130개)
+## 기종별 배포 목록 (131개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -76,6 +76,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
+| [그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaparalleltrippers-gbc-v1.1) | v1.1 | 226.30 KiB |
 | [샨테 (Shantae)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shantae-gbc-v1.0) | v1.0 | 126.84 KiB |
 
 ## GG
@@ -165,7 +166,7 @@
 | [마이트 앤 매직 2 (Might and Magic II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightandmagic2-sfc-v1.0) | v1.0 | 208.65 KiB |
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.5) | v1.5 | 275.83 KiB |
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v2.0) | v2.0 | 474.60 KiB |
-| [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
+| [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.3) | v1.3 | 414.60 KiB |
 | [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 647.13 KiB |
 | [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.1) | v1.1 | 342.55 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
