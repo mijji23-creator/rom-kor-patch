@@ -197,7 +197,7 @@
 | [위저드리 VI 금단의 마필 (Wizardry VI Bane of the Cosmic Forge)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/wizardry6-sfc-v1.0) | v1.0 | 311.82 KiB |
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
-| [진 여신전생 if... (Shin Megami Tensei if...)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmegamitenseiif-sfc-v1.0) | v1.0 | 353.58 KiB |
+| [진 여신전생 if... (Shin Megami Tensei if...)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmegamitenseiif-sfc-v1.1) | v1.1 | 353.80 KiB |
 | [토이 스토리 (Disney's Toy Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/toystory-sfc-v1.0) | v1.0 | 321.19 KiB |
 | [파랜드 스토리 (Farland Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/farlandstory-sfc-v1.0) | v1.0 | 278.61 KiB |
 | [파랜드 스토리 2 (Farland Story 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/farlandstory2-sfc-v1.0) | v1.0 | 222.96 KiB |
