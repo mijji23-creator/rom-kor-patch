@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.4/FrontMission2_PS1_KoreanPatch_v2.4.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.5/FrontMission2_PS1_KoreanPatch_v2.5.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
-| 버전 | v2.4 |
+| 버전 | v2.5 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html) |
-| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.4.zip` |
-| 표시 이름 | `FrontMission2_PS1_한글패치_v2.4.zip` |
-| 파일 크기 | 23.77 MiB (24,926,000 bytes) |
+| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.5.zip` |
+| 표시 이름 | `FrontMission2_PS1_한글패치_v2.5.zip` |
+| 파일 크기 | 23.77 MiB (24,926,014 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`9205533486e40a4549db7fce8828e933f917980fb456d07e7f517cf8830c0d1f`
+`bf0503a0379beb1a8aa2983c9c00e95747777151f01c5913fd0e47879a0b6cae`
 
 </details>
 
@@ -81,7 +81,7 @@
 
 배포 파일에는 패치와 적용기만 들어 있습니다.
 
-배포 ZIP의 동봉 설명서도 확인해 주세요.
+
 
 ### 이전 수정 내역
 
@@ -96,9 +96,17 @@
 2026-12-23 · v2.3 · 대사 중간에 잠깐 멈추는 자리에서 띄어쓰기가 빠져 앞뒤 낱말이 붙던 곳을 고쳤습니다.
 2026-12-23 · v2.3 · 뜻이 다르거나 말투가 어색한 대사와 지명 표기를 다듬었습니다.
 
-## 수정 내역
+### v2.4 수정 내역
 
 2026-12-25 · v2.4 · 사유리의 대사를 비롯해 모든 대사에서 CIU의 U가 떨어져 보이던 문제를 고쳤습니다. 대문자 I의 위아래에 가로획을 넣고, 소문자 i와 l, 숫자 1도 글자 간격이 고르게 보이도록 다듬었습니다.
+
+## 수정 내역
+
+2026-12-27 · v2.5 · 지명 노툰쿠밀라를 게임 안 영문 표기(NOTUN COMILLA)에 맞춰 노툰 코밀라로 고쳤습니다. 쿠밀라도 코밀라로 맞췄습니다.
+2026-12-27 · v2.5 · 대사와 병기 설명의 라이선스를 라이센스로 바꿨습니다.
+2026-12-27 · v2.5 · 미사일 방어 스킬 설명이 공격할 때의 효과로 읽히던 문장을 바로잡았습니다.
+2026-12-27 · v2.5 · 전투 결과의 수리비를 유지비로 고쳤습니다. 설정의 도움말 이름과 일부 인물, 장소 메뉴 이름도 바로잡았습니다.
+2026-12-27 · v2.5 · 회사 이름과 무기 분류 이름, 띄어쓰기, 말줄임표, 말투가 서로 다르던 곳을 통일했습니다.
 
 ## 오류 제보
 
