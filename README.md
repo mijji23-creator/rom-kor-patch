@@ -165,7 +165,7 @@
 | [마신전생2 ~스파이럴 네메시스~ (Majin Tensei II Spiral Nemesis)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/majintensei2-sfc-v1.3) | v1.3 | 644.92 KiB |
 | [마이트 앤 매직 2 (Might and Magic II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mightandmagic2-sfc-v1.0) | v1.0 | 208.65 KiB |
 | [마천전설 전율의 오파츠 (Maten Densetsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/matendensetsu-sfc-v1.5) | v1.5 | 275.83 KiB |
-| [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.8) | v1.8 | 317.47 KiB |
+| [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v1.9) | v1.9 | 474.24 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.2) | v1.2 | 415.49 KiB |
 | [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 647.13 KiB |
 | [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.1) | v1.1 | 342.55 KiB |
@@ -233,4 +233,4 @@
 
 ## 오류 제보 및 문의
 
-게임명, 사용 버전, 오류가 발생한 상황은 [문의 페이지](https://rom-kor-patch.blogspot.com/p/contact.html)에 남겨 주세요.
+게임명, 사용 버전, 오류가 발생한 상황을 **jby5114@gmail.com**으로 보내 주세요.
