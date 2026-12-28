@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bountysword-sfc-v1.1/BountySword_SFC_KoreanPatch_v1.1.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/bountysword-sfc-v1.2/BountySword_SFC_KoreanPatch_v1.2.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | SFC 바운티 소드 (Bounty Sword) 한글패치 |
-| 버전 | v1.1 |
+| 버전 | v1.2 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-bounty-sword.html) |
-| 실제 파일명 | `BountySword_SFC_KoreanPatch_v1.1.zip` |
-| 표시 이름 | `BountySword_SFC_한글패치_v1.1.zip` |
-| 파일 크기 | 342.55 KiB (350,767 bytes) |
+| 실제 파일명 | `BountySword_SFC_KoreanPatch_v1.2.zip` |
+| 표시 이름 | `BountySword_SFC_한글패치_v1.2.zip` |
+| 파일 크기 | 342.62 KiB (350,847 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`4f7c88cf7e24492ca5f7289507cdcfbe473341b277e60734a22ef84fccd79f46`
+`fd3aeb210e26393702edd1481c3ab66d1d86b1bc9f60099eebf47d19898c7596`
 
 </details>
 
@@ -71,13 +71,9 @@ HTML 적용은 브라우저 안에서 진행됩니다. 인터넷 연결이나 �
 
 ## 수정 내역
 
-2026-12-23 · v1.1 · 전직 비교 화면에서 능력치 글자의 오른쪽이 잘리던 문제를 고쳤습니다.
-2026-12-23 · v1.1 · 전직 물건을 쓸 때 나오는 안내 문구가 단어 중간에서 갈라지지 않습니다.
-2026-12-23 · v1.1 · 파우스트가 말하는 악기 이름을 실제 물건 이름인 ‘류트’로 맞췄습니다.
-2026-12-23 · v1.1 · 아프로디테 링의 이름을 대사와 물건 목록에서 하나로 통일했습니다.
-2026-12-23 · v1.1 · 파도바 아가씨의 대사 줄바꿈을 자연스럽게 다듬었습니다.
-2026-12-23 · v1.1 · 이동 지시 중 부대와 땅 가운데 하나를 고르는 창의 글자가 깨지던 문제를 고쳤습니다.
-2026-12-23 · v1.1 · 물건 교환 창에서 동료 이름의 끝 글자가 잘리던 문제를 고쳤습니다.
+2026-12-28 · v1.2 · 아테나와 루네를 남매로 잘못 옮긴 부분을 원작대로 자매로 바로잡았습니다. 아테나가 루네를 부르는 ‘오빠’, ‘오라버니’를 모두 ‘언니’로 고쳤습니다.
+2026-12-28 · v1.2 · 아테나가 동료가 되는 장면의 테티스와 소드 대사에 나오는 ‘오빠’, ‘친오빠’도 ‘언니’, ‘친언니’로 고쳤습니다.
+2026-12-28 · v1.2 · 전투 중 아테나의 대사에서 빠져 있던 ‘언니’라는 말을 되살리고, 루네가 고향 이야기를 하는 대사도 원문에 맞게 다듬었습니다.
 
 ## 오류 제보
 
