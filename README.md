@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (131개)
+## 기종별 배포 목록 (130개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -76,7 +76,6 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
-| [그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaparalleltrippers-gbc-v1.1) | v1.1 | 226.30 KiB |
 | [샨테 (Shantae)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shantae-gbc-v1.0) | v1.0 | 126.84 KiB |
 
 ## GG
@@ -168,7 +167,7 @@
 | [메탈맥스 리턴즈 (Metal Max Returns)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmaxreturns-sfc-v2.0) | v2.0 | 474.60 KiB |
 | [메탈맥스2 (Metal Max 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/metalmax2-sfc-v1.4) | v1.4 | 414.91 KiB |
 | [미스틱 아크 (Mystic Ark)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/mysticark-sfc-final) | Final | 647.13 KiB |
-| [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.1) | v1.1 | 342.55 KiB |
+| [바운티 소드 (Bounty Sword)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/bountysword-sfc-v1.2) | v1.2 | 342.62 KiB |
 | [브라이 팔옥의 용사전설 (Burai)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/burai-sfc-v1.0) | v1.0 | 275.57 KiB |
 | [사이버 나이트 (Cyber Knight)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknight-sfc-v1.0) | v1.0 | 178.45 KiB |
 | [사이버 나이트 2 ~지구 제국의 야망~ (Cyber Knight II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/cyberknightii-sfc-v1.0) | v1.0 | 443.26 KiB |
@@ -206,7 +205,7 @@
 | [페다 엠블렘 오브 저스티스 (Feda The Emblem of Justice)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/feda-sfc-v1.7) | v1.7 | 589.32 KiB |
 | [프론트 미션 (Front Mission)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission-sfc-final) | Final | 445.41 KiB |
 | [피노키오 (Pinocchio)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/pinocchio-sfc-v1.0) | v1.0 | 203.03 KiB |
-| [헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hercules3-sfc-final) | Final | 478.46 KiB |
+| [헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hercules3-sfc-final) | Final | 469.33 KiB |
 | [환수여단 (Genjuu Ryodan)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/genjuuryodan-sfc-v1.1) | v1.1 | 216.04 KiB |
 | [힘내라 고에몽 유키 공주 구출기 (Ganbare Goemon)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ganbare-goemon-sfc-v1.1) | v1.1 | 577.16 KiB |
 
