@@ -11,7 +11,7 @@
 | 게임 | PS1 더 킹 오브 파이터즈 '99 (The King of Fighters '99) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-99-king-of-fighters-99.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ps1-99-king-of-fighters-99.html) |
 | 실제 파일명 | `KOF99_PS1_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `KOF99_PS1_한글패치_v1.0.zip` |
 | 파일 크기 | 164.93 KiB (168,888 bytes) |

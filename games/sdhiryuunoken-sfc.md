@@ -11,7 +11,7 @@
 | 게임 | SFC SD 비룡의 권 (SD Hiryuu no Ken) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-sd-sd-hiryuu-no-ken.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-sd-sd-hiryuu-no-ken.html) |
 | 실제 파일명 | `SDHiryuuNoKen_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `SDHiryuuNoKen_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 169.32 KiB (173,382 bytes) |

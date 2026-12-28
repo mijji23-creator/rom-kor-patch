@@ -11,7 +11,7 @@
 | 게임 | FC 비룡의 권 2 (Hiryuu no Ken II Dragon no Tsubasa) 한글패치 |
 | 버전 | v1.4 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-2-hiryuu-no-ken-ii-dragon-no-tsubasa.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/fc-2-hiryuu-no-ken-ii-dragon-no-tsubasa.html) |
 | 실제 파일명 | `HiryuuNoKen2_FC_KoreanPatch_v1.4.zip` |
 | 표시 이름 | `HiryuuNoKen2_FC_한글패치_v1.4.zip` |
 | 파일 크기 | 59.06 KiB (60,474 bytes) |

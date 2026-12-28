@@ -11,7 +11,7 @@
 | 게임 | FC 플라잉 워리어즈 (Flying Warriors) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-flying-warriors.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/fc-flying-warriors.html) |
 | 실제 파일명 | `FlyingWarriors_FC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `FlyingWarriors_FC_한글패치_v1.3.zip` |
 | 파일 크기 | 161.05 KiB (164,917 bytes) |

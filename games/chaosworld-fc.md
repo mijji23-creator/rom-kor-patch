@@ -11,7 +11,7 @@
 | 게임 | FC 카오스 월드 (Chaos World) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/fc-chaos-world.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/fc-chaos-world.html) |
 | 실제 파일명 | `ChaosWorld_FC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `ChaosWorld_FC_한글패치_v1.0.zip` |
 | 파일 크기 | 120.10 KiB (122,981 bytes) |

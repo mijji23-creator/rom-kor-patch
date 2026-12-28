@@ -11,7 +11,7 @@
 | 게임 | SFC 힘내라 고에몽 유키 공주 구출기 (Ganbare Goemon) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-ganbare-goemon.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-ganbare-goemon.html) |
 | 실제 파일명 | `Ganbare_Goemon_SFC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `Ganbare_Goemon_SFC_한글패치_v1.1.zip` |
 | 파일 크기 | 577.16 KiB (591,012 bytes) |

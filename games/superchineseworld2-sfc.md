@@ -11,7 +11,7 @@
 | 게임 | SFC 슈퍼 차이니즈 월드 2 우주 제일 무도회 (Super Chinese World 2) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-2-super-chinese-world-2.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-2-super-chinese-world-2.html) |
 | 실제 파일명 | `SuperChineseWorld2_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `SuperChineseWorld2_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 402.86 KiB (412,531 bytes) |

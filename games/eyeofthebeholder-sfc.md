@@ -11,7 +11,7 @@
 | 게임 | 아이 오브 비홀더 (SFC) |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/) |
 | 실제 파일명 | `EyeOfTheBeholder_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `EyeOfTheBeholder_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 564.92 KiB (578,479 bytes) |

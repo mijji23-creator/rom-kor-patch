@@ -11,7 +11,7 @@
 | 게임 | PS1 여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona) 한글패치 |
 | 버전 | v1.8 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-1-be-your-true-mind-megami-ibunroku.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ps1-1-be-your-true-mind-megami-ibunroku.html) |
 | 실제 파일명 | `Persona1_PS1_KoreanPatch_v1.8.zip` |
 | 표시 이름 | `Persona1_PS1_한글패치_v1.8.zip` |
 | 파일 크기 | 118.06 MiB (123,796,160 bytes) |

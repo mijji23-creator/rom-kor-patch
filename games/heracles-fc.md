@@ -11,7 +11,7 @@
 | 게임 | FC 헤라클레스의 영광 ~투인마경전~ (Heracles no Eikou) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/v10-fc.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/v10-fc.html) |
 | 실제 파일명 | `Heracles_FC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `Heracles_FC_한글패치_v1.1.zip` |
 | 파일 크기 | 99.17 KiB (101,548 bytes) |

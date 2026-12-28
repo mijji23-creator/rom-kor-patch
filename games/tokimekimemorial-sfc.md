@@ -11,7 +11,7 @@
 | 게임 | SFC 두근두근 메모리얼 전설의 나무 아래서 (Tokimeki Memorial) 한글패치 |
 | 버전 | v1.01 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-v10-tokimeki-memorial.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-v10-tokimeki-memorial.html) |
 | 실제 파일명 | `TokimekiMemorial_SFC_KoreanPatch_v1.01.zip` |
 | 표시 이름 | `TokimekiMemorial_SFC_한글패치_v1.01.zip` |
 | 파일 크기 | 1.04 MiB (1,093,389 bytes) |

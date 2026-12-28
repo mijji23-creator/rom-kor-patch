@@ -11,7 +11,7 @@
 | 게임 | SFC 길 잃은 바이킹 2 (The Lost Vikings II) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-2-2-lost-vikings-ii.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-2-2-lost-vikings-ii.html) |
 | 실제 파일명 | `LostVikings2_SFC_KoreanPatch_Final.zip` |
 | 표시 이름 | `LostVikings2_SFC_한글패치_Final.zip` |
 | 파일 크기 | 434.33 KiB (444,755 bytes) |

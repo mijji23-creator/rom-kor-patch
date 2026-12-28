@@ -11,7 +11,7 @@
 | 게임 | SFC 이스5 잃어버린 모래도시 케핀 (Ys V) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-ys5-korean-patch-v1.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-ys5-korean-patch-v1.html) |
 | 실제 파일명 | `Ys5_SFC_KoreanPatch_Final.zip` |
 | 표시 이름 | `Ys5_SFC_한글패치_Final.zip` |
 | 파일 크기 | 641.09 KiB (656,481 bytes) |

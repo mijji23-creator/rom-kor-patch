@@ -11,7 +11,7 @@
 | 게임 | GG 여신전생 외전 라스트 바이블 스페셜 (Megami Tensei Gaiden Last Bible Special) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gg-megami-tensei-gaiden-last-bible.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/gg-megami-tensei-gaiden-last-bible.html) |
 | 실제 파일명 | `LastBibleSpecial_GG_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `LastBibleSpecial_GG_한글패치_v1.2.zip` |
 | 파일 크기 | 199.45 KiB (204,235 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | DC 그란디아 2 (Grandia II) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/dc-22-grandia-ii.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/dc-22-grandia-ii.html) |
 | 실제 파일명 | `GrandiaII_DC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `GrandiaII_DC_한글패치_v1.3.zip` |
 | 파일 크기 | 5.73 MiB (6,008,393 bytes) |

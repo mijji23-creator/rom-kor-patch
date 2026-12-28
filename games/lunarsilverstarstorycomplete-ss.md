@@ -11,7 +11,7 @@
 | 게임 | SS 루나 실버스타 스토리 컴플리트 (Lunar Silver Star Story Complete) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ss-lunar-silver-star-story-complete.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ss-lunar-silver-star-story-complete.html) |
 | 실제 파일명 | `LunarSilverStarStoryComplete_SS_KoreanPatch_Final.zip` |
 | 표시 이름 | `LunarSilverStarStoryComplete_SS_한글패치_Final.zip` |
 | 파일 크기 | 60.44 MiB (63,378,215 bytes) |

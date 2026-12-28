@@ -11,7 +11,7 @@
 | 게임 | GBA 진 여신전생 데빌 칠드런 빛의 서 (Shin Megami Tensei Devil Children Hikari no Sho) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gba-shin-megami-tensei-devil-children.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/gba-shin-megami-tensei-devil-children.html) |
 | 실제 파일명 | `DevilChildrenHikari_GBA_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `DevilChildrenHikari_GBA_한글패치_v1.2.zip` |
 | 파일 크기 | 616.34 KiB (631,133 bytes) |

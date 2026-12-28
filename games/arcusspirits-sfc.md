@@ -11,7 +11,7 @@
 | 게임 | SFC 아쿠스 스피리츠 (Arcus Spirits) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-arcus-spirits.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-arcus-spirits.html) |
 | 실제 파일명 | `ArcusSpirits_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `ArcusSpirits_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 166.43 KiB (170,420 bytes) |

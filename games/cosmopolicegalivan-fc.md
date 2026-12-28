@@ -11,7 +11,7 @@
 | 게임 | FC 코스모 폴리스 갈리반 (Cosmo Police Galivan) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/) |
 | 실제 파일명 | `CosmoPoliceGalivan_FC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `CosmoPoliceGalivan_FC_한글패치_v1.0.zip` |
 | 파일 크기 | 83.65 KiB (85,654 bytes) |

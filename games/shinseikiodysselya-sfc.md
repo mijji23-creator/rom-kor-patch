@@ -11,7 +11,7 @@
 | 게임 | SFC 신성기 오딧세리아 (Shinseiki Odysselya) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-shinseiki-odysselya.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-shinseiki-odysselya.html) |
 | 실제 파일명 | `ShinseikiOdysselya_SFC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `ShinseikiOdysselya_SFC_한글패치_v1.1.zip` |
 | 파일 크기 | 493.53 KiB (505,375 bytes) |

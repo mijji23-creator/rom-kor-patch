@@ -11,7 +11,7 @@
 | 게임 | DC 가이아 마스터 결전! 세기왕 전설 (Gaia Master) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/dc-gaia-master.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/dc-gaia-master.html) |
 | 실제 파일명 | `GaiaMaster_DC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `GaiaMaster_DC_한글패치_v1.0.zip` |
 | 파일 크기 | 4.91 MiB (5,149,920 bytes) |

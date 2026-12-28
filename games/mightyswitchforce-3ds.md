@@ -11,7 +11,7 @@
 | 게임 | 3DS 마이티 스위치 포스! (Mighty Switch Force!) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-mighty-switch-force-3ds.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/3ds-mighty-switch-force-3ds.html) |
 | 실제 파일명 | `MightySwitchForce_3DS_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `MightySwitchForce_3DS_한글패치_v1.1.zip` |
 | 파일 크기 | 0.63 MiB (656,100 bytes) |

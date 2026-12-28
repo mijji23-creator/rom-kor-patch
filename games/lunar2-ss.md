@@ -11,7 +11,7 @@
 | 게임 | SS 루나2 이터널 블루 (Lunar2 Eternal Blue) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ss-2-lunar2-eternal-blue.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/ss-2-lunar2-eternal-blue.html) |
 | 실제 파일명 | `Lunar2_SS_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `Lunar2_SS_한글패치_v1.2.zip` |
 | 파일 크기 | 8.30 MiB (8,700,620 bytes) |

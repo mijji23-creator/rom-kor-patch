@@ -11,7 +11,7 @@
 | 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
 | 버전 | v2.5 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-2-front-mission-2.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/ps1-2-front-mission-2.html) |
 | 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.5.zip` |
 | 표시 이름 | `FrontMission2_PS1_한글패치_v2.5.zip` |
 | 파일 크기 | 23.77 MiB (24,926,014 bytes) |

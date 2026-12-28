@@ -11,7 +11,7 @@
 | 게임 | FC 비룡의 권 스페셜 파이팅 워즈 (Hiryuu no Ken Special Fighting Wars) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-hiryuu-no-ken-special-fighting-wars.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/fc-hiryuu-no-ken-special-fighting-wars.html) |
 | 실제 파일명 | `HiryuuNoKenSpecial_FC_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `HiryuuNoKenSpecial_FC_한글패치_v1.2.zip` |
 | 파일 크기 | 141.60 KiB (145,002 bytes) |

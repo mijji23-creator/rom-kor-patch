@@ -11,7 +11,7 @@
 | 게임 | SFC 진 여신전생 if... (Shin Megami Tensei if...) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-if-if-shin-megami-tensei-if.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-if-if-shin-megami-tensei-if.html) |
 | 실제 파일명 | `ShinMegamiTenseiIf_SFC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `ShinMegamiTenseiIf_SFC_한글패치_v1.1.zip` |
 | 파일 크기 | 353.80 KiB (362,287 bytes) |

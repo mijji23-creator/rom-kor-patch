@@ -11,7 +11,7 @@
 | 게임 | FC 킥 마스터 (Kick Master) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/fc-kick-master.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/fc-kick-master.html) |
 | 실제 파일명 | `KickMaster_FC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `KickMaster_FC_한글패치_v1.1.zip` |
 | 파일 크기 | 93.03 KiB (95,264 bytes) |

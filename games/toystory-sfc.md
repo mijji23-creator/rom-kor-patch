@@ -11,7 +11,7 @@
 | 게임 | SFC 토이 스토리 (Disney's Toy Story) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-disneys-toy-story.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-disneys-toy-story.html) |
 | 실제 파일명 | `ToyStory_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `ToyStory_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 321.19 KiB (328,895 bytes) |

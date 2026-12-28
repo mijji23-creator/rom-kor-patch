@@ -11,7 +11,7 @@
 | 게임 | GBA 나니아 연대기 사자, 마녀 그리고 옷장 (The Chronicles of Narnia: The Lion, the Witch and the Wardrobe) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/gba-chronicles-of-narnia-lion-witch-and.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/gba-chronicles-of-narnia-lion-witch-and.html) |
 | 실제 파일명 | `Narnia_GBA_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Narnia_GBA_한글패치_v1.0.zip` |
 | 파일 크기 | 272.27 KiB (278,807 bytes) |

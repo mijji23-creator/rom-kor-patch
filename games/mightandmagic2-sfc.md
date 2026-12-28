@@ -11,7 +11,7 @@
 | 게임 | SFC 마이트 앤 매직 2 (Might and Magic II) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/) |
 | 실제 파일명 | `MightAndMagic2_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `MightAndMagic2_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 208.65 KiB (213,654 bytes) |

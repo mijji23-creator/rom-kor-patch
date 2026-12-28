@@ -11,7 +11,7 @@
 | 게임 | FC 메탈맥스 (Metal Max) 한글패치 |
 | 버전 | v1.4 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/fc-v10-metal-max.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/fc-v10-metal-max.html) |
 | 실제 파일명 | `MetalMax_FC_KoreanPatch_v1.4.zip` |
 | 표시 이름 | `MetalMax_FC_한글패치_v1.4.zip` |
 | 파일 크기 | 892.26 KiB (913,670 bytes) |

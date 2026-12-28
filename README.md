@@ -2,7 +2,7 @@
 
 레트로 게임 한글화 프로젝트의 공식 배포 저장소입니다. 게임별 최신 패치, 적용 방법, 지원 정보와 변경 내역은 각 배포 페이지에 정리했습니다.
 
-**[게임 한글화 블로그](https://rom-kor-patch.blogspot.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
+**[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
 ## 기종별 배포 목록 (131개)
 

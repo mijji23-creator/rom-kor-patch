@@ -11,7 +11,7 @@
 | 게임 | SS 참마초오의 발홀리언 (Valhollian) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ss-valhollian.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/ss-valhollian.html) |
 | 실제 파일명 | `Valhollian_SS_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Valhollian_SS_한글패치_v1.0.zip` |
 | 파일 크기 | 1.23 MiB (1,286,705 bytes) |

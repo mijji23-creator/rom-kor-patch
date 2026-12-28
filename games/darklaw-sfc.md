@@ -11,7 +11,7 @@
 | 게임 | SFC 다크 로우 ~Meaning of Death~ (Dark Law) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-meaning-of-death-dark-law.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-meaning-of-death-dark-law.html) |
 | 실제 파일명 | `DarkLaw_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `DarkLaw_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 540.97 KiB (553,956 bytes) |

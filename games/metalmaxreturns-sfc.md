@@ -11,7 +11,7 @@
 | 게임 | SFC 메탈맥스 리턴즈 (Metal Max Returns) 한글패치 |
 | 버전 | v2.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html) |
 | 실제 파일명 | `MetalMaxReturns_SFC_KoreanPatch_v2.0.zip` |
 | 표시 이름 | `MetalMaxReturns_SFC_한글패치_v2.0.zip` |
 | 파일 크기 | 474.60 KiB (485,993 bytes) |
@@ -61,7 +61,7 @@ SHA-256 122e696ec14f85663f0a6ebae0fe504246e8d85e46a5f2cdf958660f03586ed7
 한글화 범위는 대사, 메뉴, 장비와 전차 이름, 전투, 수배 정보, 이름 입력, 엔딩 등입니다.
 일부 배경 그림과 영문 표기는 원작의 그림을 사용합니다.
 글꼴 Galmuri11·Galmuri7의 라이선스는 Galmuri-LICENSE.txt에 있습니다.
-오류 제보는 https://rom-kor-patch.blogspot.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html 에서 받습니다.
+오류 제보는 https://www.hanretro.com/2026/10/sfc-metal-max-returns-korean-patch-v1.html 에서 받습니다.
 
 ## 이전 변경 내역
 

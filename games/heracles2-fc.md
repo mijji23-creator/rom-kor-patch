@@ -11,7 +11,7 @@
 | 게임 | FC 헤라클레스의 영광 2 ~타이탄의 멸망~ (Heracles no Eikou II) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/fc-2-v10.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/fc-2-v10.html) |
 | 실제 파일명 | `Heracles2_FC_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `Heracles2_FC_한글패치_v1.2.zip` |
 | 파일 크기 | 181.04 KiB (185,381 bytes) |

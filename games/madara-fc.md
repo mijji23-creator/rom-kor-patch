@@ -11,7 +11,7 @@
 | 게임 | FC 망량전기 마다라 (Mouryou Senki Madara) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/fc-madara-mouryou-senki-madara.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/fc-madara-mouryou-senki-madara.html) |
 | 실제 파일명 | `Madara_FC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `Madara_FC_한글패치_v1.1.zip` |
 | 파일 크기 | 132.00 KiB (135,167 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | PS1 페르소나 2 벌 (Eternal Punishment Persona 2 Batsu) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-2-eternal-punishment-persona-2-batsu.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ps1-2-eternal-punishment-persona-2-batsu.html) |
 | 실제 파일명 | `Persona2_Batsu_PS1_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `Persona2_Batsu_PS1_한글패치_v1.1.zip` |
 | 파일 크기 | 27.57 MiB (28,909,539 bytes) |

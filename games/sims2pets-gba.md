@@ -11,7 +11,7 @@
 | 게임 | GBA 심즈 2 펫츠 (The Sims 2: Pets) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/gba-2-2-2-sims-2-pets.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/gba-2-2-2-sims-2-pets.html) |
 | 실제 파일명 | `Sims2Pets_GBA_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Sims2Pets_GBA_한글패치_v1.0.zip` |
 | 파일 크기 | 293.86 KiB (300,917 bytes) |

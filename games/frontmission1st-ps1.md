@@ -11,7 +11,7 @@
 | 게임 | PS1 프론트 미션 1st (Front Mission 1st) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/ps1-1st-front-mission-1st.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/ps1-1st-front-mission-1st.html) |
 | 실제 파일명 | `FrontMission1st_PS1_KoreanPatch_Final.zip` |
 | 표시 이름 | `FrontMission1st_PS1_한글패치_Final.zip` |
 | 파일 크기 | 1.49 MiB (1,562,028 bytes) |

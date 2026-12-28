@@ -11,7 +11,7 @@
 | 게임 | SFC 마천전설 전율의 오파츠 (Maten Densetsu) 한글패치 |
 | 버전 | v1.5 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/sfc-maten-densetsu.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/sfc-maten-densetsu.html) |
 | 실제 파일명 | `MatenDensetsu_SFC_KoreanPatch_v1.5.zip` |
 | 표시 이름 | `MatenDensetsu_SFC_한글패치_v1.5.zip` |
 | 파일 크기 | 275.83 KiB (282,453 bytes) |

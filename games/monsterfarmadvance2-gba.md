@@ -11,7 +11,7 @@
 | 게임 | GBA 몬스터팜 어드밴스 2 (Monster Farm Advance 2) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/gba-2-monster-farm-advance-2.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/gba-2-monster-farm-advance-2.html) |
 | 실제 파일명 | `MonsterFarmAdvance2_GBA_KoreanPatch_Final.zip` |
 | 표시 이름 | `MonsterFarmAdvance2_GBA_한글패치_Final.zip` |
 | 파일 크기 | 479.65 KiB (491,162 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | PS1 아콩카과 (Aconcagua) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps1-aconcagua.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/ps1-aconcagua.html) |
 | 실제 파일명 | `Aconcagua_PS1_KoreanPatch_Final.zip` |
 | 표시 이름 | `Aconcagua_PS1_한글패치_Final.zip` |
 | 파일 크기 | 64.20 MiB (67,323,336 bytes) |

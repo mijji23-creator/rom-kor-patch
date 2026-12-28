@@ -11,7 +11,7 @@
 | 게임 | 3DS 스팀월드 디그 2 (SteamWorld Dig 2) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-2-steamworld-dig-2-3ds.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/3ds-2-steamworld-dig-2-3ds.html) |
 | 실제 파일명 | `SteamWorldDig2_3DS_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `SteamWorldDig2_3DS_한글패치_v1.1.zip` |
 | 파일 크기 | 6.19 MiB (6,491,463 bytes) |

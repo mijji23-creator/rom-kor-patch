@@ -11,7 +11,7 @@
 | 게임 | PS1 뱀파이어 헌터 D (Vampire Hunter D) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-d-d-vampire-hunter-d.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ps1-d-d-vampire-hunter-d.html) |
 | 실제 파일명 | `VampireHunterD_PS1_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `VampireHunterD_PS1_한글패치_v1.0.zip` |
 | 파일 크기 | 44.35 MiB (46,500,026 bytes) |

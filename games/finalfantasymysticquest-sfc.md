@@ -11,7 +11,7 @@
 | 게임 | SFC 파이널 판타지 USA 미스틱 퀘스트 (Final Fantasy USA: Mystic Quest) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-usa-final-fantasy-usa-mystic-quest.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-usa-final-fantasy-usa-mystic-quest.html) |
 | 실제 파일명 | `FinalFantasyMysticQuest_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `FinalFantasyMysticQuest_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 203.09 KiB (207,961 bytes) |

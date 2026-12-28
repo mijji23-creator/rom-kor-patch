@@ -11,7 +11,7 @@
 | 게임 | SFC 페다 엠블렘 오브 저스티스 (Feda The Emblem of Justice) 한글패치 |
 | 버전 | v1.7 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-feda-emblem-of-justice.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-feda-emblem-of-justice.html) |
 | 실제 파일명 | `Feda_SFC_KoreanPatch_v1.7.zip` |
 | 표시 이름 | `Feda_SFC_한글패치_v1.7.zip` |
 | 파일 크기 | 589.32 KiB (603,461 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | 3DS 룬 팩토리 4 (Rune Factory 4) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/3ds-4-rune-factory-4-3ds.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/3ds-4-rune-factory-4-3ds.html) |
 | 실제 파일명 | `RuneFactory4_3DS_KoreanPatch_Final.zip` |
 | 표시 이름 | `RuneFactory4_3DS_한글패치_Final.zip` |
 | 파일 크기 | 76.73 MiB (80,455,673 bytes) |

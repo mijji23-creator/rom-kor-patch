@@ -11,7 +11,7 @@
 | 게임 | PS1 어드밴스드 V.G. 2 (Advanced VG2) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps1-advanced-vg2-korean-patch-v1.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/ps1-advanced-vg2-korean-patch-v1.html) |
 | 실제 파일명 | `AVG2_PS1_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `AVG2_PS1_한글패치_v1.0.zip` |
 | 파일 크기 | 10.89 MiB (11,422,036 bytes) |

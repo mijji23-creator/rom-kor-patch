@@ -11,7 +11,7 @@
 | 게임 | SFC 아레사 (ARETHA) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc.html) |
 | 실제 파일명 | `Aretha_SFC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `Aretha_SFC_한글패치_v1.3.zip` |
 | 파일 크기 | 787.70 KiB (806,604 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | SFC 레너스 ~고대기계의 기억~ (Lennus) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-lennus.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-lennus.html) |
 | 실제 파일명 | `Lennus_SFC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `Lennus_SFC_한글패치_v1.3.zip` |
 | 파일 크기 | 289.55 KiB (296,498 bytes) |
@@ -55,4 +55,4 @@
 
 ## 오류 제보
 
-게임명, 사용 버전과 문제 상황은 [블로그 문의 페이지](https://rom-kor-patch.blogspot.com/p/contact.html)에 남겨 주세요.
+게임명, 사용 버전과 문제 상황은 [블로그 문의 페이지](https://www.hanretro.com/p/contact.html)에 남겨 주세요.

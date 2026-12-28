@@ -11,7 +11,7 @@
 | 게임 | SFC 레이디 스토커 ~과거로부터의 도전~ (Lady Stalker) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-lady-stalker.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-lady-stalker.html) |
 | 실제 파일명 | `LadyStalker_SFC_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `LadyStalker_SFC_한글패치_v1.3.zip` |
 | 파일 크기 | 245.12 KiB (251,007 bytes) |

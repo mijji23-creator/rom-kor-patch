@@ -11,7 +11,7 @@
 | 게임 | DSi 샨테 리스키의 복수 (Shantae: Risky's Revenge) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/dsi-shantae-riskys-revenge-dsi.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/dsi-shantae-riskys-revenge-dsi.html) |
 | 실제 파일명 | `ShantaeRiskysRevenge_DSI_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `ShantaeRiskysRevenge_DSI_한글패치_v1.2.zip` |
 | 파일 크기 | 3.17 MiB (3,323,916 bytes) |

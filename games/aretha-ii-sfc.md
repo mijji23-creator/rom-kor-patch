@@ -11,7 +11,7 @@
 | 게임 | SFC 아레사2 아레사Ⅱ 아리엘의 신비한 여행 (Aretha II) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-2-aretha-ii.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-2-aretha-ii.html) |
 | 실제 파일명 | `Aretha_II_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Aretha_II_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 761.14 KiB (779,409 bytes) |

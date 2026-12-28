@@ -11,7 +11,7 @@
 | 게임 | GBA 마리오 골프 GBA 투어 (Mario Golf Advance Tour) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gba-gba-mario-golf-advance-tour.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/gba-gba-mario-golf-advance-tour.html) |
 | 실제 파일명 | `MarioGolf_GBATour_GBA_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `MarioGolf_GBATour_GBA_한글패치_v1.1.zip` |
 | 파일 크기 | 713.80 KiB (730,935 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | PS1 페르소나 2 죄 (Innocent Sin Persona 2 Tsumi) 한글패치 |
 | 버전 | v1.3 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/ps1-2-innocent-sin-persona-2-tsumi.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/ps1-2-innocent-sin-persona-2-tsumi.html) |
 | 실제 파일명 | `Persona2_Tsumi_PS1_KoreanPatch_v1.3.zip` |
 | 표시 이름 | `Persona2_Tsumi_PS1_한글패치_v1.3.zip` |
 | 파일 크기 | 24.57 MiB (25,762,497 bytes) |

@@ -11,7 +11,7 @@
 | 게임 | SFC 마신전생 (Majin Tensei) 한글패치 |
 | 버전 | Final |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-majin-tensei.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-majin-tensei.html) |
 | 실제 파일명 | `MajinTensei_SFC_KoreanPatch_Final.zip` |
 | 표시 이름 | `MajinTensei_SFC_한글패치_Final.zip` |
 | 파일 크기 | 570.78 KiB (584,483 bytes) |

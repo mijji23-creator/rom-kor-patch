@@ -11,7 +11,7 @@
 | 게임 | SFC 섀도우런 (Shadowrun) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/sfc-shadowrun.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/sfc-shadowrun.html) |
 | 실제 파일명 | `Shadowrun_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `Shadowrun_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 547.53 KiB (560,669 bytes) |

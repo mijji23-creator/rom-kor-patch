@@ -11,7 +11,7 @@
 | 게임 | SFC 메탈맥스2 (Metal Max 2) 한글패치 |
 | 버전 | v1.4 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/sfc-2-metal-max-2.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/sfc-2-metal-max-2.html) |
 | 실제 파일명 | `MetalMax2_SFC_KoreanPatch_v1.4.zip` |
 | 표시 이름 | `MetalMax2_SFC_한글패치_v1.4.zip` |
 | 파일 크기 | 414.91 KiB (424,871 bytes) |

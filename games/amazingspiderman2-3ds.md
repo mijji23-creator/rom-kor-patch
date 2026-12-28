@@ -11,7 +11,7 @@
 | 게임 | 3DS 어메이징 스파이더맨 2 (The Amazing Spider-Man 2) 한글패치 |
 | 버전 | v1.2 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/3ds-2-amazing-spider-man-2-3ds.html) |
 | 실제 파일명 | `AmazingSpiderMan2_3DS_KoreanPatch_v1.2.zip` |
 | 표시 이름 | `AmazingSpiderMan2_3DS_한글패치_v1.2.zip` |
 | 파일 크기 | 16.61 MiB (17,416,154 bytes) |

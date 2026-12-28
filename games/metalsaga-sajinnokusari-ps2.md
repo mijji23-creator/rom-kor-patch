@@ -11,7 +11,7 @@
 | 게임 | PS2 메탈 사가 ~모래먼지의 사슬~ (Metal Saga) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/10/ps2-metal-saga-sajin-no-kusari-korean.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/10/ps2-metal-saga-sajin-no-kusari-korean.html) |
 | 실제 파일명 | `MetalSaga_SajinNoKusari_PS2_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `MetalSaga_SajinNoKusari_PS2_한글패치_v1.1.zip` |
 | 파일 크기 | 2.49 MiB (2,608,421 bytes) |

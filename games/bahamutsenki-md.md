@@ -11,7 +11,7 @@
 | 게임 | MD 바하무트 전기 (War History in BAHAMUT Bahamut Senki) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/12/md-war-history-in-bahamut-bahamut-senki.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/12/md-war-history-in-bahamut-bahamut-senki.html) |
 | 실제 파일명 | `BahamutSenki_MD_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `BahamutSenki_MD_한글패치_v1.1.zip` |
 | 파일 크기 | 255.37 KiB (261,496 bytes) |

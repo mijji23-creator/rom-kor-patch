@@ -11,7 +11,7 @@
 | 게임 | SFC 드래곤 나이트 4 (Dragon Knight 4) 한글패치 |
 | 버전 | v1.0 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/) |
 | 실제 파일명 | `DragonKnight4_SFC_KoreanPatch_v1.0.zip` |
 | 표시 이름 | `DragonKnight4_SFC_한글패치_v1.0.zip` |
 | 파일 크기 | 1.23 MiB (1,285,032 bytes) |

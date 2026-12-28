@@ -11,7 +11,7 @@
 | 게임 | GBC 그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers) 한글패치 |
 | 버전 | v1.1 |
 | 제작·번역 | 미지23 |
-| 게임 소개 | [블로그 글 보기](https://rom-kor-patch.blogspot.com/2026/11/gbc-grandia-parallel-trippers.html) |
+| 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/gbc-grandia-parallel-trippers.html) |
 | 실제 파일명 | `GrandiaParallelTrippers_GBC_KoreanPatch_v1.1.zip` |
 | 표시 이름 | `GrandiaParallelTrippers_GBC_한글패치_v1.1.zip` |
 | 파일 크기 | 226.30 KiB (231,728 bytes) |
