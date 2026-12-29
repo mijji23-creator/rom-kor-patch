@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (130개)
+## 기종별 배포 목록 (132개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -76,6 +76,7 @@
 
 | 게임 | 버전 | 파일 크기 |
 | --- | --- | ---: |
+| [그란디아 패러렐 트리퍼스 (Grandia Parallel Trippers)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/grandiaparalleltrippers-gbc-v1.1) | v1.1 | 226.30 KiB |
 | [샨테 (Shantae)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shantae-gbc-v1.0) | v1.0 | 126.84 KiB |
 
 ## GG
@@ -192,10 +193,11 @@
 | [엘파리아2 (Elfaria II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/elfaria2-sfc-v1.0) | v1.0 | 525.02 KiB |
 | [영원의 피레나 (Eien no Filena)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/filena-sfc-v1.1) | v1.1 | 773.51 KiB |
 | [용기병단 단잘브 (Ryuukihei Dan Danzarb)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/danzarb-sfc-v1.0) | v1.0 | 1.03 MiB |
-| [울티마 공룡제국 (Ultima: The Savage Empire)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ultimakyouryuuteikoku-sfc-v1.0) | v1.0 | 409.05 KiB |
+| [울티마 공룡제국 (Ultima: The Savage Empire)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ultimakyouryuuteikoku-sfc-v1.0) | v1.0 | 915.89 KiB |
 | [위저드리 VI 금단의 마필 (Wizardry VI Bane of the Cosmic Forge)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/wizardry6-sfc-v1.0) | v1.0 | 311.82 KiB |
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
+| [제독의 결단 (Teitoku no Ketsudan)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/teitokunoketsudan-sfc-v1.0) | v1.0 | 284.63 KiB |
 | [진 여신전생 if... (Shin Megami Tensei if...)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmegamitenseiif-sfc-v1.1) | v1.1 | 353.80 KiB |
 | [토이 스토리 (Disney's Toy Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/toystory-sfc-v1.0) | v1.0 | 321.19 KiB |
 | [파랜드 스토리 (Farland Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/farlandstory-sfc-v1.0) | v1.0 | 278.61 KiB |
@@ -205,7 +207,7 @@
 | [페다 엠블렘 오브 저스티스 (Feda The Emblem of Justice)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/feda-sfc-v1.7) | v1.7 | 589.32 KiB |
 | [프론트 미션 (Front Mission)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission-sfc-final) | Final | 445.41 KiB |
 | [피노키오 (Pinocchio)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/pinocchio-sfc-v1.0) | v1.0 | 203.03 KiB |
-| [헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hercules3-sfc-final) | Final | 469.33 KiB |
+| [헤라클레스의 영광3 ~신들의 침묵~ (Heracles 3)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/hercules3-sfc-final) | Final | 469.54 KiB |
 | [환수여단 (Genjuu Ryodan)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/genjuuryodan-sfc-v1.1) | v1.1 | 216.04 KiB |
 | [힘내라 고에몽 유키 공주 구출기 (Ganbare Goemon)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ganbare-goemon-sfc-v1.1) | v1.1 | 577.16 KiB |
 
