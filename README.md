@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (132개)
+## 기종별 배포 목록 (133개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -198,6 +198,7 @@
 | [이스5 잃어버린 모래도시 케핀 (Ys V)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ys5-sfc-final) | Final | 641.09 KiB |
 | [이하토보 이야기 (Ihatovo Monogatari)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/ihatovomonogatari-sfc-v1.0) | v1.0 | 396.49 KiB |
 | [제독의 결단 (Teitoku no Ketsudan)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/teitokunoketsudan-sfc-v1.0) | v1.0 | 284.63 KiB |
+| [제독의 결단 2 (Teitoku no Ketsudan II)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/teitokunoketsudan2-sfc-v1.0) | v1.0 | 360.59 KiB |
 | [진 여신전생 if... (Shin Megami Tensei if...)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/shinmegamitenseiif-sfc-v1.1) | v1.1 | 353.80 KiB |
 | [토이 스토리 (Disney's Toy Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/toystory-sfc-v1.0) | v1.0 | 321.19 KiB |
 | [파랜드 스토리 (Farland Story)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/farlandstory-sfc-v1.0) | v1.0 | 278.61 KiB |
