@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (133개)
+## 기종별 배포 목록 (132개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -69,7 +69,6 @@
 | [어브즈 심즈 인 더 시티 (The Urbz Sims in the City)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/theurbz-gba-v1.0) | v1.0 | 733.08 KiB |
 | [조이드 사가 (Zoids Saga)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/zoidssaga-gba-v1.0) | v1.0 | 2.86 MiB |
 | [진 여신전생 데빌 칠드런 빛의 서 (Shin Megami Tensei Devil Children Hikari no Sho)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/devilchildrenhikari-gba-v1.2) | v1.2 | 616.34 KiB |
-| [해리 포터와 마법사의 돌 (Harry Potter and the Philosopher’s Stone)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/harrypotterphilosophersstone-gba-v1.0) | v1.0 | 243.38 KiB |
 | [호빗의 모험 (The Hobbit)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/thehobbit-gba-v1.0) | v1.0 | 492.69 KiB |
 
 ## GBC
@@ -125,7 +124,7 @@
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.1) | v1.1 | 27.57 MiB |
 | [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.3) | v1.3 | 24.57 MiB |
 | [프론트 미션 1st (Front Mission 1st)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission1st-ps1-final) | Final | 1.49 MiB |
-| [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.5) | v2.5 | 23.77 MiB |
+| [프론트 미션 2 (Front Mission 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/frontmission2-ps1-v2.6) | v2.6 | 23.77 MiB |
 
 ## PS2
 
