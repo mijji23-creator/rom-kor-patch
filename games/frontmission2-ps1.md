@@ -4,22 +4,22 @@
 
 ## 배포 자료
 
-**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.6/FrontMission2_PS1_KoreanPatch_v2.6.zip)**
+**[📥 한글 패치 ZIP 내려받기](https://github.com/mijji23-creator/rom-kor-patch/releases/download/frontmission2-ps1-v2.7/FrontMission2_PS1_KoreanPatch_v2.7.zip)**
 
 | 항목 | 내용 |
 | --- | --- |
 | 게임 | PS1 프론트 미션 2 (Front Mission 2) 한글패치 |
-| 버전 | v2.6 |
+| 버전 | v2.7 |
 | 제작·번역 | 미지23 |
 | 게임 소개 | [블로그 글 보기](https://www.hanretro.com/2026/11/ps1-2-front-mission-2.html) |
-| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.6.zip` |
-| 표시 이름 | `FrontMission2_PS1_한글패치_v2.6.zip` |
-| 파일 크기 | 23.77 MiB (24,926,185 bytes) |
+| 실제 파일명 | `FrontMission2_PS1_KoreanPatch_v2.7.zip` |
+| 표시 이름 | `FrontMission2_PS1_한글패치_v2.7.zip` |
+| 파일 크기 | 23.77 MiB (24,925,958 bytes) |
 
 <details>
 <summary>파일 무결성 확인 · SHA-256</summary>
 
-`ef744d8b9f18c6b4754bd425a0d265480ece35a9d20059a80c2dae91508362ff`
+`fa21a63c91672a16bbce0a4c43ef6be3f82e0b1680a9982bf5af10d082fc4f25`
 
 </details>
 
@@ -104,9 +104,13 @@
 2026-12-27 · v2.5 · 전투 결과의 수리비를 유지비로 고쳤습니다. 설정의 도움말 이름과 일부 인물, 장소 메뉴 이름도 바로잡았습니다.
 2026-12-27 · v2.5 · 회사 이름과 무기 분류 이름, 띄어쓰기, 말줄임표, 말투가 서로 다르던 곳을 통일했습니다.
 
-## 수정 내역
+### v2.6 수정 내역
 
 2026-12-31 · v2.6 · 미션 21에서 화물을 지키라고 명령하는 인물의 이름을 셸도 대장에서 셀도 대장으로 고쳤습니다. 술집과 투기장, 인물 자료에 나오는 미셀, 셀던, 셀리, 세릴, 센바크 등의 이름도 같은 기준으로 맞췄습니다. 대피소와 지원 포드 설명, 기체 중량에 따른 이동 속도 안내를 다듬었습니다.
+
+## 수정 내역
+
+2027-01-02 · v2.7 · 엔딩에서 사리바슈가 꽃밭에 있는 딸을 릴라라고 부르던 두 대사를 리라로 고쳤습니다. 리라를 소개하는 대사도 다듬었습니다.
 
 ## 오류 제보
 
