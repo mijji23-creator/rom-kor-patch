@@ -4,7 +4,7 @@
 
 **[게임 한글화 블로그](https://www.hanretro.com/) · [전체 Releases](https://github.com/mijji23-creator/rom-kor-patch/releases)**
 
-## 기종별 배포 목록 (133개)
+## 기종별 배포 목록 (134개)
 
 게임 이름을 누르면 해당 패치의 다운로드 및 상세 안내 페이지가 열립니다. 지원 원본의 파일명과 정확한 바이트 크기, 판본 정보도 각 배포 페이지에서 확인할 수 있습니다.
 
@@ -121,6 +121,7 @@
 | [아콩카과 (Aconcagua)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/aconcagua-ps1-final) | Final | 64.20 MiB |
 | [어드밴스드 V.G. 2 (Advanced VG2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/avg2-ps1-v1.0) | v1.0 | 10.89 MiB |
 | [여신이문록 페르소나 (Be Your True Mind Megami Ibunroku Persona)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona1-ps1-v1.8) | v1.8 | 118.06 MiB |
+| [원피스 그랜드 배틀! 2 (One Piece Grand Battle! 2)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/onepiecegrandbattle2-ps1-v1.0) | v1.0 | 10.14 MiB |
 | [파이팅 일루전 K-1 GP 2000 (Fighting Illusion K-1 GP 2000)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/k1gp2000-ps1-v1.0) | v1.0 | 6.55 MiB |
 | [페르소나 2 벌 (Eternal Punishment Persona 2 Batsu)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-batsu-ps1-v1.1) | v1.1 | 27.57 MiB |
 | [페르소나 2 죄 (Innocent Sin Persona 2 Tsumi)](https://github.com/mijji23-creator/rom-kor-patch/releases/tag/persona2-tsumi-ps1-v1.3) | v1.3 | 24.57 MiB |
